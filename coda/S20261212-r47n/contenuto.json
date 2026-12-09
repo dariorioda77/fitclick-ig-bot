@@ -1,0 +1,26 @@
+{
+  "spec": {
+    "layout": "centered",
+    "sfondo": "cornice",
+    "animazione": "sale",
+    "parolaChiave": "",
+    "confronto": null,
+    "kicker": "Consiglio pratico",
+    "titolo": [
+      "SCRIVI LE TUE",
+      "REGOLE DI",
+      "DISDETTA"
+    ],
+    "paroleVerdi": [
+      "DISDETTA"
+    ],
+    "testo": [
+      "Decidi entro quando si disdice.",
+      "Mettilo per iscritto, per tutti."
+    ],
+    "righe": [],
+    "nota": "FitClick: annullamenti automatici",
+    "cta": "PROVA 14 GIORNI"
+  },
+  "didascalia": ""
+}

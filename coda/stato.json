@@ -5,7 +5,7 @@
       "tipo": "storia",
       "quando": "2026-12-09T11:50:00.000Z",
       "etichetta": "mer 09/12 ore 12:50",
-      "stato": "in_attesa",
+      "stato": "scaduto",
       "tema": "problema",
       "layout": "domanda",
       "spec": {
@@ -38,11 +38,86 @@
       "richieste": [],
       "creato": "2026-12-09T11:47:23.507Z",
       "aggiornato": "2026-12-09T11:50:08.284Z"
+    },
+    {
+      "id": "S20261210-uc9j",
+      "tipo": "storia",
+      "quando": "2026-12-10T11:00:00.000Z",
+      "etichetta": "gio 10/12 ore 12:00",
+      "stato": "in_attesa",
+      "tema": "soluzione",
+      "layout": "parola",
+      "spec": {
+        "layout": "parola",
+        "sfondo": "alone-basso",
+        "animazione": "zoom",
+        "parolaChiave": "PORTALE",
+        "confronto": null,
+        "kicker": "Schede di allenamento",
+        "titolo": [
+          "SCHEDE PERSE",
+          "IN CHAT?"
+        ],
+        "paroleVerdi": [
+          "PERSE"
+        ],
+        "testo": [
+          "La scheda va nel suo portale.",
+          "Niente più PDF in chat."
+        ],
+        "righe": [],
+        "nota": "Il cliente la ritrova quando vuole",
+        "cta": "PROVA 14 GIORNI"
+      },
+      "didascalia": "",
+      "file": "coda/S20261210-uc9j/storia.mp4",
+      "versione": 1,
+      "richieste": [],
+      "creato": "2026-12-09T11:51:11.152Z",
+      "aggiornato": "2026-12-09T11:51:11.152Z"
+    },
+    {
+      "id": "S20261212-r47n",
+      "tipo": "storia",
+      "quando": "2026-12-12T11:00:00.000Z",
+      "etichetta": "sab 12/12 ore 12:00",
+      "stato": "in_attesa",
+      "tema": "consiglio",
+      "layout": "centered",
+      "spec": {
+        "layout": "centered",
+        "sfondo": "cornice",
+        "animazione": "sale",
+        "parolaChiave": "",
+        "confronto": null,
+        "kicker": "Consiglio pratico",
+        "titolo": [
+          "SCRIVI LE TUE",
+          "REGOLE DI",
+          "DISDETTA"
+        ],
+        "paroleVerdi": [
+          "DISDETTA"
+        ],
+        "testo": [
+          "Decidi entro quando si disdice.",
+          "Mettilo per iscritto, per tutti."
+        ],
+        "righe": [],
+        "nota": "FitClick: annullamenti automatici",
+        "cta": "PROVA 14 GIORNI"
+      },
+      "didascalia": "",
+      "file": "coda/S20261212-r47n/storia.mp4",
+      "versione": 1,
+      "richieste": [],
+      "creato": "2026-12-09T11:51:37.596Z",
+      "aggiornato": "2026-12-09T11:51:37.596Z"
     }
   ],
   "risposteLette": [],
   "contatori": {
     "post": 0,
-    "storia": 1
+    "storia": 3
   }
 }

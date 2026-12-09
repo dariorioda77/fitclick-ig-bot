@@ -1,0 +1,25 @@
+{
+  "spec": {
+    "layout": "parola",
+    "sfondo": "alone-basso",
+    "animazione": "zoom",
+    "parolaChiave": "PORTALE",
+    "confronto": null,
+    "kicker": "Schede di allenamento",
+    "titolo": [
+      "SCHEDE PERSE",
+      "IN CHAT?"
+    ],
+    "paroleVerdi": [
+      "PERSE"
+    ],
+    "testo": [
+      "La scheda va nel suo portale.",
+      "Niente più PDF in chat."
+    ],
+    "righe": [],
+    "nota": "Il cliente la ritrova quando vuole",
+    "cta": "PROVA 14 GIORNI"
+  },
+  "didascalia": ""
+}
