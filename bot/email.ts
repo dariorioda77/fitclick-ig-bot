@@ -118,7 +118,7 @@ export async function leggiRisposte(giaLette: Set<string>): Promise<Risposta[]> 
           if (giaLette.has(mid)) continue;
           const mittente = (m.envelope?.from?.[0]?.address ?? "").toLowerCase();
           const oggetto = m.envelope?.subject ?? "";
-          const match = oggetto.match(/FitClick #([PS]\d{8}-[a-z0-9]{4})/);
+          const match = oggetto.match(/FitClick #([PSR]\d{8}-[a-z0-9]{4})/);
           // Solo risposte (Re:) scritte da chi approva, non le email del bot stesso.
           if (!match || !/^\s*(re|r|ris|fw|i)\s*:/i.test(oggetto) || mittente !== destinatario().toLowerCase()) continue;
           const parsed = await simpleParser(m.source as Buffer);
