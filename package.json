@@ -1,0 +1,36 @@
+{
+  "name": "fitclick-ig-bot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Bot che crea, fa approvare via email e pubblica su Instagram post e storie FitClick",
+  "scripts": {
+    "tick": "tsx bot/tick.ts",
+    "verifica": "tsx bot/verifica.ts",
+    "studio": "remotion studio remotion/index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.18.0",
+    "@remotion/bundler": "4.0.540",
+    "@remotion/cli": "4.0.540",
+    "@remotion/fonts": "4.0.540",
+    "@remotion/media": "4.0.540",
+    "@remotion/renderer": "4.0.540",
+    "imapflow": "^1.0.0",
+    "mailparser": "^3.7.0",
+    "nodemailer": "^7.0.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.540",
+    "tsx": "^4.19.0",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/mailparser": "^3.4.0",
+    "@types/node": "^22.0.0",
+    "@types/nodemailer": "^6.4.0",
+    "@types/react": "19.3.0",
+    "typescript": "5.9.3"
+  }
+}

@@ -1,0 +1,245 @@
+// Un "giro" del bot. Gira ogni 30 minuti su GitHub Actions:
+// 1) legge le tue risposte email (SI / NO / modifiche)
+// 2) segna come scaduto quello che non hai approvato in tempo
+// 3) prepara i contenuti dei prossimi giorni e te li manda da approvare
+// 4) pubblica quelli approvati quando arriva la loro ora
+// 5) scrive tutto in coda/stato.json e REGISTRO.md
+import fs from "node:fs";
+import path from "node:path";
+import { CODA, codiceCasuale, leggiStato, registra, salvaStato, RADICE, type Stato, type Voce } from "./stato";
+import { etichetta, slotTra, type Config, type Slot } from "./tempo";
+import { generaPost, generaStoria, LAYOUT_POST, LAYOUT_STORIA, TEMI } from "./genera";
+import { renderPost, renderStoria } from "./render";
+import { avvisa, avvisoGenerico, interpreta, leggiRisposte, mandaDaApprovare } from "./email";
+import { instagramConfigurato, pubblica } from "./instagram";
+import { contenutoFinto } from "./finto";
+import { ANIMAZIONI, SFONDI, type PostSpec, type StoriaSpec } from "../remotion/tipi";
+
+// Sceglie l'elemento n-esimo di una lista rimescolata a ogni giro completo,
+// così l'ordine cambia e due contenuti di fila non hanno mai la stessa variante.
+function permuta(len: number, giro: number, sale: number) {
+  const idx = Array.from({ length: len }, (_, i) => i);
+  let seme = (giro + 1) * 2654435761 + sale * 97;
+  const rnd = () => ((seme = (seme * 1103515245 + 12345) % 2147483648) / 2147483648);
+  for (let i = len - 1; i > 0; i--) {
+    const j = Math.floor(rnd() * (i + 1));
+    [idx[i], idx[j]] = [idx[j], idx[i]];
+  }
+  return idx;
+}
+export function scegli<T>(lista: readonly T[], n: number, sale: number): T {
+  const len = lista.length;
+  const giro = Math.floor(n / len);
+  const perm = permuta(len, giro, sale);
+  if (giro > 0) {
+    const prima = permuta(len, giro - 1, sale);
+    if (perm[0] === prima[len - 1]) [perm[0], perm[1]] = [perm[1], perm[0]];
+  }
+  return lista[perm[n % len]];
+}
+
+const cfg: Config = JSON.parse(fs.readFileSync(path.join(import.meta.dirname, "config.json"), "utf8"));
+const ORA = process.env.BOT_ORA ? new Date(process.env.BOT_ORA) : new Date(); // BOT_ORA solo per le prove
+const FINTO = process.env.BOT_FINTO === "1"; // prove senza Claude
+const IG_FINTO = process.env.IG_FINTO === "1"; // prove senza Instagram
+
+const titoloDi = (v: Voce) => (v.spec as PostSpec | StoriaSpec).titolo.join(" ");
+
+async function creaContenuto(stato: Stato, slot: { tipo: Voce["tipo"]; quando: Date }, richieste: string[], vecchia?: Voce) {
+  const tipo = slot.tipo;
+  const n = vecchia ? stato.contatori[tipo] - 1 : stato.contatori[tipo];
+  const tema = (vecchia && TEMI.find((t) => t.nome === vecchia.tema)) || TEMI[((n % TEMI.length) + TEMI.length) % TEMI.length];
+  const layouts = tipo === "post" ? LAYOUT_POST : LAYOUT_STORIA;
+  const layout = vecchia ? (vecchia.layout as any) : scegli(layouts, n, tipo === "post" ? 1 : 2);
+  const sfondo = vecchia ? (vecchia.spec as PostSpec).sfondo : scegli(SFONDI, n, tipo === "post" ? 7 : 8);
+  const animazione = vecchia && tipo === "storia" ? (vecchia.spec as StoriaSpec).animazione : scegli(ANIMAZIONI, n, 13);
+  const precedenti = stato.voci
+    .filter((v) => v.tipo === tipo && v.id !== vecchia?.id)
+    .slice(-8)
+    .map(titoloDi);
+
+  const giorno = new Date(slot.quando).toISOString().slice(0, 10).replace(/-/g, "");
+  const id = `${tipo === "post" ? "P" : "S"}${giorno}-${codiceCasuale()}`;
+  const cartella = path.join(CODA, id);
+  fs.mkdirSync(cartella, { recursive: true });
+  const nomeFile = tipo === "post" ? "post.jpg" : "storia.mp4";
+
+  let spec: PostSpec | StoriaSpec;
+  let didascalia = "";
+  if (FINTO) {
+    ({ spec, didascalia } = contenutoFinto(tipo, layout, sfondo, animazione));
+  } else if (tipo === "post") {
+    ({ spec, didascalia } = await generaPost({ modello: cfg.modello, tema, layout, sfondo, precedenti, richieste }));
+  } else {
+    ({ spec, didascalia } = await generaStoria({ modello: cfg.modello, tema, layout, sfondo, animazione, precedenti, richieste }));
+  }
+
+  const file = path.join(cartella, nomeFile);
+  if (tipo === "post") await renderPost(spec as PostSpec, file);
+  else await renderStoria(spec as StoriaSpec, file);
+  fs.writeFileSync(path.join(cartella, "contenuto.json"), JSON.stringify({ spec, didascalia }, null, 2));
+
+  const adesso = new Date().toISOString();
+  const voce: Voce = {
+    id,
+    tipo,
+    quando: slot.quando.toISOString(),
+    etichetta: etichetta(slot.quando, cfg.fuso),
+    stato: "in_attesa",
+    tema: tema.nome,
+    layout,
+    spec,
+    didascalia,
+    file: path.relative(RADICE, file).split(path.sep).join("/"),
+    versione: (vecchia?.versione ?? 0) + 1,
+    richieste,
+    creato: adesso,
+    aggiornato: adesso,
+  };
+  if (!vecchia) stato.contatori[tipo]++;
+  stato.voci.push(voce);
+  await mandaDaApprovare(voce);
+  registra(`Creato ${tipo} ${id} per ${voce.etichetta} (tema ${tema.nome}, layout ${layout}, sfondo ${sfondo}${tipo === "storia" ? ", animazione " + animazione : ""}, versione ${voce.versione}): "${titoloDi(voce)}" – mandato da approvare`);
+  return voce;
+}
+
+async function leggiDecisioni(stato: Stato) {
+  const lette = new Set(stato.risposteLette);
+  const risposte = await leggiRisposte(lette);
+  for (const r of risposte) {
+    stato.risposteLette.push(r.messageId);
+    const v = stato.voci.find((x) => x.id === r.idVoce);
+    if (!v) {
+      registra(`Risposta a ${r.idVoce} ignorata: è una versione superata o non esiste più`);
+      continue;
+    }
+    if (!["in_attesa", "approvato"].includes(v.stato)) {
+      registra(`Risposta a ${v.id} ignorata: è già "${v.stato}"`);
+      continue;
+    }
+    const d = interpreta(r.testo);
+    v.aggiornato = new Date().toISOString();
+    if (d.tipo === "si") {
+      v.stato = "approvato";
+      registra(`Approvato ${v.id} (${v.etichetta})`);
+      await avvisa(v, `approvato, uscirà ${v.etichetta}${cfg.pubblicazioneAttiva ? "" : " (MODALITÀ PROVA: non verrà pubblicato davvero)"}`);
+    } else if (d.tipo === "no") {
+      v.stato = "scartato";
+      registra(`Scartato ${v.id} (${v.etichetta})`);
+    } else if (d.tipo === "modifica") {
+      if (new Date(v.quando) <= ORA) {
+        registra(`Richiesta di modifica per ${v.id} arrivata dopo l'ora di uscita: ignorata`);
+        continue;
+      }
+      if (v.versione >= 5) {
+        registra(`Troppe versioni per ${v.id}: non lo rifaccio più`);
+        await avvisa(v, "ho già fatto 5 versioni: rispondi SI o NO all'ultima");
+        continue;
+      }
+      v.stato = "scartato";
+      registra(`Rifaccio ${v.id} con la richiesta: "${d.richiesta}"`);
+      try {
+        await creaContenuto(stato, { tipo: v.tipo, quando: new Date(v.quando) }, [...v.richieste, d.richiesta], v);
+      } catch (e) {
+        v.stato = "in_attesa";
+        registra(`Errore nel rifare ${v.id}: ${(e as Error).message}`);
+        await avvisa(v, `non sono riuscito a rifarlo (${(e as Error).message}). La versione precedente resta valida: rispondi SI o NO.`);
+      }
+    }
+  }
+}
+
+async function pubblicaPronti(stato: Stato) {
+  for (const v of stato.voci) {
+    const quando = new Date(v.quando);
+    if (quando > ORA) continue;
+    if (v.stato === "in_attesa") {
+      v.stato = "scaduto";
+      registra(`Scaduto ${v.id} (${v.etichetta}): nessuna approvazione arrivata in tempo`);
+      await avvisa(v, "non approvato in tempo: non è stato pubblicato");
+      continue;
+    }
+    if (v.stato !== "approvato") continue;
+    if (ORA.getTime() - quando.getTime() > cfg.ritardoMassimoOre * 3600000) {
+      v.stato = "scaduto";
+      registra(`Scaduto ${v.id}: il bot non è riuscito a pubblicarlo entro ${cfg.ritardoMassimoOre} ore`);
+      await avvisa(v, `non pubblicato: troppo in ritardo (oltre ${cfg.ritardoMassimoOre} ore)`);
+      continue;
+    }
+    if (!cfg.pubblicazioneAttiva) {
+      v.stato = "pubblicato";
+      v.errore = "MODALITÀ PROVA: non inviato a Instagram";
+      registra(`[PROVA] ${v.id} sarebbe stato pubblicato ora (${v.etichetta}); pubblicazione disattivata in config.json`);
+      await avvisa(v, "MODALITÀ PROVA: sarebbe uscito adesso, ma la pubblicazione è spenta");
+      continue;
+    }
+    try {
+      let esito: { id: string; permalink?: string };
+      if (IG_FINTO) esito = { id: "finto-" + v.id, permalink: "https://www.instagram.com/" };
+      else if (!instagramConfigurato()) throw new Error("IG_USER_ID / IG_ACCESS_TOKEN mancanti");
+      else esito = await pubblica(v, cfg.graphApiVersione);
+      v.stato = "pubblicato";
+      v.igMediaId = esito.id;
+      v.permalink = esito.permalink;
+      v.errore = undefined;
+      registra(`PUBBLICATO ${v.tipo} ${v.id} (${v.etichetta}) – media ${esito.id}${esito.permalink ? " – " + esito.permalink : ""}`);
+      await avvisa(v, "pubblicato su Instagram");
+    } catch (e) {
+      v.errore = (e as Error).message;
+      registra(`Errore di pubblicazione ${v.id}: ${v.errore} (riprovo al prossimo giro)`);
+      // resta "approvato": riprova al giro successivo, fino al ritardo massimo
+    }
+  }
+}
+
+async function preparaProssimi(stato: Stato) {
+  const fine = new Date(ORA.getTime() + cfg.anticipoGiorni * 86400000);
+  const slots: Slot[] = slotTra(cfg, ORA, fine);
+  for (const s of slots) {
+    const esiste = stato.voci.some((v) => v.tipo === s.tipo && v.quando === s.quando.toISOString());
+    if (esiste) continue;
+    try {
+      await creaContenuto(stato, s, []);
+    } catch (e) {
+      const msg = (e as Error).message;
+      registra(`Errore nel creare ${s.tipo} per ${etichetta(s.quando, cfg.fuso)}: ${msg} (riprovo al prossimo giro)`);
+      const chiave = `errore-${s.tipo}-${s.quando.toISOString()}`;
+      if (!stato.risposteLette.includes(chiave)) {
+        stato.risposteLette.push(chiave);
+        await avvisoGenerico(`errore nel preparare ${s.tipo} del ${etichetta(s.quando, cfg.fuso)}`, msg);
+      }
+    }
+    salvaStato(stato);
+  }
+}
+
+async function main() {
+  if (!cfg.botAttivo) {
+    console.log("Bot spento (botAttivo=false in bot/config.json). Non faccio nulla.");
+    return;
+  }
+  if (!FINTO && !process.env.ANTHROPIC_API_KEY) {
+    console.log("Manca ANTHROPIC_API_KEY: il bot aspetta che finisci la configurazione. Non faccio nulla.");
+    return;
+  }
+  const stato = leggiStato();
+  try {
+    await leggiDecisioni(stato);
+  } catch (e) {
+    registra(`Errore nel leggere le email: ${(e as Error).message}`);
+  }
+  salvaStato(stato);
+  await pubblicaPronti(stato);
+  salvaStato(stato);
+  await preparaProssimi(stato);
+  salvaStato(stato);
+  console.log(
+    "Coda:",
+    stato.voci.filter((v) => new Date(v.quando) > new Date(ORA.getTime() - 86400000)).map((v) => `${v.id} ${v.stato} ${v.etichetta}`),
+  );
+}
+
+main().catch((e) => {
+  console.error(e);
+  process.exit(1);
+});

@@ -1,0 +1,63 @@
+name: Bot Instagram FitClick
+
+on:
+  schedule:
+    - cron: "7,37 * * * *" # ogni 30 minuti (GitHub può ritardare di qualche minuto)
+  workflow_dispatch: # pulsante "Run workflow" per lanciarlo a mano
+    inputs:
+      azione:
+        description: "giro = fa il giro normale; verifica = controlla chiavi, email e Instagram senza pubblicare"
+        type: choice
+        options: [giro, verifica]
+        default: giro
+
+concurrency:
+  group: bot-instagram
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  giro:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Font e librerie per il render
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq fonts-dejavu-core > /dev/null
+
+      - run: npm ci
+
+      - name: Browser di Remotion (cache)
+        uses: actions/cache@v4
+        with:
+          path: node_modules/.remotion
+          key: remotion-browser-${{ hashFiles('package-lock.json') }}
+
+      - name: Giro del bot
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          EMAIL_DESTINATARIO: ${{ secrets.EMAIL_DESTINATARIO }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+        run: npm run ${{ inputs.azione == 'verifica' && 'verifica' || 'tick' }}
+
+      - name: Salva coda e registro
+        if: always()
+        run: |
+          git config user.name "fitclick-bot"
+          git config user.email "fitclick-bot@users.noreply.github.com"
+          git add coda REGISTRO.md
+          if git diff --cached --quiet; then echo "niente di nuovo"; exit 0; fi
+          git commit -m "bot: aggiorna coda $(date -u +%Y-%m-%dT%H:%M)"
+          git pull --rebase --autostash
+          git push
