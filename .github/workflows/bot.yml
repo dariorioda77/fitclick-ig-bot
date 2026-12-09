@@ -2,7 +2,7 @@ name: Bot Instagram FitClick
 
 on:
   schedule:
-    - cron: "7,37 * * * *" # ogni 30 minuti (GitHub può ritardare di qualche minuto)
+    - cron: "11,41 * * * *" # ogni 30 minuti (GitHub può ritardare di qualche minuto)
   workflow_dispatch: # pulsante "Run workflow" per lanciarlo a mano
     inputs:
       azione:
