@@ -1,0 +1,27 @@
+{
+  "spec": {
+    "layout": "domanda",
+    "sfondo": "alone-destra",
+    "animazione": "tendina",
+    "parolaChiave": "",
+    "confronto": null,
+    "kicker": "Crediti e pacchetti",
+    "titolo": [
+      "SEGNI ANCORA",
+      "I CREDITI",
+      "A MANO?"
+    ],
+    "paroleVerdi": [
+      "MANO"
+    ],
+    "testo": [
+      "Il quaderno non torna mai.",
+      "E il cliente chiede sempre",
+      "quante lezioni gli restano."
+    ],
+    "righe": [],
+    "nota": "Con FitClick si scalano da soli.",
+    "cta": "PROVA 14 GIORNI"
+  },
+  "didascalia": ""
+}

@@ -1,0 +1,48 @@
+{
+  "voci": [
+    {
+      "id": "S20261212-o0wb",
+      "tipo": "storia",
+      "quando": "2026-12-12T11:00:00.000Z",
+      "etichetta": "sab 12/12 ore 12:00",
+      "stato": "in_attesa",
+      "tema": "problema",
+      "layout": "domanda",
+      "spec": {
+        "layout": "domanda",
+        "sfondo": "alone-destra",
+        "animazione": "tendina",
+        "parolaChiave": "",
+        "confronto": null,
+        "kicker": "Crediti e pacchetti",
+        "titolo": [
+          "SEGNI ANCORA",
+          "I CREDITI",
+          "A MANO?"
+        ],
+        "paroleVerdi": [
+          "MANO"
+        ],
+        "testo": [
+          "Il quaderno non torna mai.",
+          "E il cliente chiede sempre",
+          "quante lezioni gli restano."
+        ],
+        "righe": [],
+        "nota": "Con FitClick si scalano da soli.",
+        "cta": "PROVA 14 GIORNI"
+      },
+      "didascalia": "",
+      "file": "coda/S20261212-o0wb/storia.mp4",
+      "versione": 1,
+      "richieste": [],
+      "creato": "2026-12-09T11:47:23.507Z",
+      "aggiornato": "2026-12-09T11:47:23.507Z"
+    }
+  ],
+  "risposteLette": [],
+  "contatori": {
+    "post": 0,
+    "storia": 1
+  }
+}
