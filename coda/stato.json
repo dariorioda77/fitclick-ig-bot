@@ -3,8 +3,8 @@
     {
       "id": "S20261212-o0wb",
       "tipo": "storia",
-      "quando": "2026-12-12T11:00:00.000Z",
-      "etichetta": "sab 12/12 ore 12:00",
+      "quando": "2026-12-09T11:50:00.000Z",
+      "etichetta": "mer 09/12 ore 12:50",
       "stato": "in_attesa",
       "tema": "problema",
       "layout": "domanda",
@@ -37,7 +37,7 @@
       "versione": 1,
       "richieste": [],
       "creato": "2026-12-09T11:47:23.507Z",
-      "aggiornato": "2026-12-09T11:47:23.507Z"
+      "aggiornato": "2026-12-09T11:50:08.284Z"
     }
   ],
   "risposteLette": [],

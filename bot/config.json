@@ -1,9 +1,20 @@
 {
   "botAttivo": true,
-  "pubblicazioneAttiva": false,
+  "pubblicazioneAttiva": true,
   "fuso": "Europe/Rome",
-  "post": { "attivo": true, "giorniSettimana": ["martedi"], "ora": "12:00" },
-  "storie": { "attivo": true, "ogniGiorni": 2, "ora": "12:00", "dataPartenza": "2026-12-12" },
+  "post": {
+    "attivo": true,
+    "giorniSettimana": [
+      "martedi"
+    ],
+    "ora": "12:00"
+  },
+  "storie": {
+    "attivo": true,
+    "ogniGiorni": 2,
+    "ora": "12:00",
+    "dataPartenza": "2026-12-10"
+  },
   "anticipoGiorni": 3,
   "ritardoMassimoOre": 6,
   "modello": "claude-opus-5-5",
