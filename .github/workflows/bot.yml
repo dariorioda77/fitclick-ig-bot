@@ -59,11 +59,12 @@ jobs:
           path: out/
 
       - name: Salva coda e registro
-        if: always()
+        if: always() && inputs.azione != 'prova-render'
         run: |
           git config user.name "fitclick-bot"
           git config user.email "fitclick-bot@users.noreply.github.com"
-          git add coda REGISTRO.md
+          git add -A coda
+          if [ -f REGISTRO.md ]; then git add REGISTRO.md; fi
           if git diff --cached --quiet; then echo "niente di nuovo"; exit 0; fi
           git commit -m "bot: aggiorna coda $(date -u +%Y-%m-%dT%H:%M)"
           git pull --rebase --autostash
