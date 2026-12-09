@@ -10,7 +10,7 @@ import { CODA, codiceCasuale, leggiStato, registra, salvaStato, RADICE, type Sta
 import { etichetta, slotTra, type Config, type Slot } from "./tempo";
 import { generaPost, generaStoria, LAYOUT_POST, LAYOUT_STORIA, TEMI } from "./genera";
 import { renderPost, renderStoria } from "./render";
-import { avvisa, avvisoGenerico, interpreta, leggiRisposte, mandaDaApprovare } from "./email";
+import { avvisa, avvisoGenerico, emailConfigurata, interpreta, leggiRisposte, mandaDaApprovare } from "./email";
 import { instagramConfigurato, pubblica } from "./instagram";
 import { contenutoFinto } from "./finto";
 import { ANIMAZIONI, SFONDI, type PostSpec, type StoriaSpec } from "../remotion/tipi";
@@ -220,6 +220,10 @@ async function main() {
   }
   if (!FINTO && !process.env.ANTHROPIC_API_KEY) {
     console.log("Manca ANTHROPIC_API_KEY: il bot aspetta che finisci la configurazione. Non faccio nulla.");
+    return;
+  }
+  if (!FINTO && !emailConfigurata()) {
+    console.log("Mancano GMAIL_USER / GMAIL_APP_PASSWORD: senza email non posso chiederti l'approvazione. Non faccio nulla.");
     return;
   }
   const stato = leggiStato();
