@@ -47,7 +47,7 @@ Modifica `bot/config.json` (da GitHub: apri il file → matita → "Commit chang
 
 - **Pausa veloce**: in `bot/config.json` metti `"botAttivo": false`. Non crea, non manda email, non pubblica.
 - **Fermare solo la pubblicazione** (continua a prepararti i contenuti): `"pubblicazioneAttiva": false`.
-- **Spegnerlo del tutto**: su GitHub → repository → Actions → "Bot Instagram FitClick" → `...` → **Disable workflow**.
+- **Spegnerlo del tutto**: su GitHub → repository → Actions → "Sveglia del bot" → `...` → **Disable workflow** (è lei che lancia il giro ogni 30 minuti), e se vuoi anche "Bot Instagram FitClick".
   Per riaccenderlo: stesso menu → **Enable workflow**.
 
 ## Come lanciarlo a mano
