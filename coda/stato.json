@@ -121,7 +121,7 @@
       "tipo": "reel",
       "quando": "2026-12-10T11:00:00.000Z",
       "etichetta": "gio 10/12 ore 12:00",
-      "stato": "in_attesa",
+      "stato": "approvato",
       "tema": "Coach, che orari hai questa settimana?",
       "layout": "reel",
       "spec": {
@@ -136,14 +136,14 @@
       "versione": 1,
       "richieste": [],
       "creato": "2026-12-09T22:18:51.916Z",
-      "aggiornato": "2026-12-09T22:18:51.916Z"
+      "aggiornato": "2026-12-09T22:23:36.115Z"
     },
     {
       "id": "R20261212-0248",
       "tipo": "reel",
       "quando": "2026-12-12T11:00:00.000Z",
       "etichetta": "sab 12/12 ore 12:00",
-      "stato": "in_attesa",
+      "stato": "approvato",
       "tema": "Messaggi su messaggi tutto il giorno?",
       "layout": "reel",
       "spec": {
@@ -158,12 +158,14 @@
       "versione": 1,
       "richieste": [],
       "creato": "2026-12-09T22:18:53.244Z",
-      "aggiornato": "2026-12-09T22:18:53.244Z"
+      "aggiornato": "2026-12-09T22:23:34.754Z"
     }
   ],
   "risposteLette": [
     "<CAJ9R3sMz9yTD_GyQGUMnbJH4OeWj2RV=AycT71MK9OG+-6Rcug@mail.gmail.com>",
-    "<CAJ9R3sNFCAqOZKpgajTfQYGDQn=gpGYLquAd9gos-SfQQn4aAQ@mail.gmail.com>"
+    "<CAJ9R3sNFCAqOZKpgajTfQYGDQn=gpGYLquAd9gos-SfQQn4aAQ@mail.gmail.com>",
+    "<CAJ9R3sOQRGinECA4x0U2nUYwhS3cmEV72+Y+nt3Dg5QywJTOQw@mail.gmail.com>",
+    "<CAJ9R3sNMX814C3ExV2zN-bS39_PJheh24kr-u91JbmVdPtwQ7w@mail.gmail.com>"
   ],
   "contatori": {
     "post": 0,
