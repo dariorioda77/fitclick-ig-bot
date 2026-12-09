@@ -3,9 +3,9 @@
     {
       "id": "S20261212-o0wb",
       "tipo": "storia",
-      "quando": "2026-12-09T11:50:00.000Z",
+      "quando": "2026-12-09T11:52:00.000Z",
       "etichetta": "mer 09/12 ore 12:50",
-      "stato": "scaduto",
+      "stato": "approvato",
       "tema": "problema",
       "layout": "domanda",
       "spec": {
@@ -37,7 +37,7 @@
       "versione": 1,
       "richieste": [],
       "creato": "2026-12-09T11:47:23.507Z",
-      "aggiornato": "2026-12-09T11:50:08.284Z"
+      "aggiornato": "2026-12-09T11:52:24.485Z"
     },
     {
       "id": "S20261210-uc9j",
