@@ -8,7 +8,8 @@
     "tick": "tsx bot/tick.ts",
     "verifica": "tsx bot/verifica.ts",
     "studio": "remotion studio remotion/index.ts",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "prova-render": "tsx bot/prova-render.ts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.18.0",

@@ -6,9 +6,9 @@ on:
   workflow_dispatch: # pulsante "Run workflow" per lanciarlo a mano
     inputs:
       azione:
-        description: "giro = fa il giro normale; verifica = controlla chiavi, email e Instagram senza pubblicare"
+        description: "giro = giro normale; verifica = controlla chiavi, email e Instagram senza pubblicare; prova-render = crea solo grafiche di prova"
         type: choice
-        options: [giro, verifica]
+        options: [giro, verifica, prova-render]
         default: giro
 
 concurrency:
@@ -49,7 +49,14 @@ jobs:
           EMAIL_DESTINATARIO: ${{ secrets.EMAIL_DESTINATARIO }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
-        run: npm run ${{ inputs.azione == 'verifica' && 'verifica' || 'tick' }}
+        run: npm run ${{ inputs.azione == 'verifica' && 'verifica' || inputs.azione == 'prova-render' && 'prova-render' || 'tick' }}
+
+      - name: Anteprime della prova di render
+        if: inputs.azione == 'prova-render'
+        uses: actions/upload-artifact@v4
+        with:
+          name: prova-render
+          path: out/
 
       - name: Salva coda e registro
         if: always()
