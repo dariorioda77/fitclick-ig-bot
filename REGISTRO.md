@@ -10,3 +10,5 @@
 | 09/12/2026, 12:53:43 | PUBBLICATO storia S20261212-o0wb (mer 09/12 ore 12:50) – media 18105885347548016 – https://www.instagram.com/stories/fitclick_ita/4048318504049801293 |
 | 09/12/2026, 20:52:43 | Approvato S20261210-uc9j (gio 10/12 ore 12:00) |
 | 09/12/2026, 20:52:44 | Approvato S20261212-r47n (sab 12/12 ore 12:00) |
+| 09/12/2026, 23:18:53 | Preparato reel R20261210-4k89 per gio 10/12 ore 12:00: "Coach, che orari hai questa settimana?" (reel/001-orari, versione 1) – mandato da approvare |
+| 09/12/2026, 23:18:54 | Preparato reel R20261212-0248 per sab 12/12 ore 12:00: "Messaggi su messaggi tutto il giorno?" (reel/002-messaggi, versione 1) – mandato da approvare |
