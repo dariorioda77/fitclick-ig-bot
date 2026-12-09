@@ -16,7 +16,7 @@
     "dataPartenza": "2026-12-10"
   },
   "reel": {
-    "attivo": false,
+    "attivo": true,
     "giorniSettimana": [
       "giovedi",
       "sabato"
