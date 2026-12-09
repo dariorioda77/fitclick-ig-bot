@@ -1,0 +1,37 @@
+name: Sveglia del bot
+
+# GitHub su questo repository non fa partire i giri programmati (schedule).
+# Questa "sveglia" resta accesa: lancia il giro del bot ogni 30 minuti e,
+# dopo circa 5 ore e mezza, riavvia se stessa. Così il bot gira sempre,
+# anche con PC e telefono spenti. Per fermare tutto: Actions -> "Sveglia del bot" -> Disable workflow.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 */6 * * *" # riserva: se un giorno la programmazione di GitHub riparte, rimette in moto la sveglia
+
+concurrency:
+  group: sveglia
+  cancel-in-progress: false
+
+permissions:
+  actions: write
+  contents: read
+
+jobs:
+  sveglia:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Lancia il giro ogni 30 minuti
+        run: |
+          for i in $(seq 1 11); do
+            echo "Giro $i: $(date -u)"
+            gh workflow run bot.yml -f azione=giro || echo "lancio non riuscito, riprovo al prossimo"
+            sleep 1800
+          done
+      - name: Riavvia la sveglia
+        if: always()
+        run: gh workflow run sveglia.yml
