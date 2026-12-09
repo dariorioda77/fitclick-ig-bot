@@ -15,6 +15,14 @@
     "ora": "12:00",
     "dataPartenza": "2026-12-10"
   },
+  "reel": {
+    "attivo": false,
+    "giorniSettimana": [
+      "giovedi",
+      "sabato"
+    ],
+    "ora": "12:00"
+  },
   "anticipoGiorni": 3,
   "ritardoMassimoOre": 6,
   "modello": "claude-opus-5-5",

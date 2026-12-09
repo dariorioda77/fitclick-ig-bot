@@ -8,7 +8,8 @@ import fs from "node:fs";
 import path from "node:path";
 import { CODA, codiceCasuale, leggiStato, registra, salvaStato, RADICE, type Stato, type Voce } from "./stato";
 import { etichetta, slotTra, type Config, type Slot } from "./tempo";
-import { generaPost, generaStoria, LAYOUT_POST, LAYOUT_STORIA, TEMI } from "./genera";
+import { generaPost, generaStoria, riscriviDidascaliaReel, LAYOUT_POST, LAYOUT_STORIA, TEMI } from "./genera";
+import { elencaReel } from "./reel";
 import { renderPost, renderStoria } from "./render";
 import { avvisa, avvisoGenerico, emailConfigurata, interpreta, leggiRisposte, mandaDaApprovare } from "./email";
 import { instagramConfigurato, pubblica } from "./instagram";
@@ -45,7 +46,43 @@ const IG_FINTO = process.env.IG_FINTO === "1"; // prove senza Instagram
 
 const titoloDi = (v: Voce) => (v.spec as PostSpec | StoriaSpec).titolo.join(" ");
 
+// Reel: niente generazione, prende il prossimo video pronto nella cartella reel/ (a rotazione).
+async function creaReel(stato: Stato, quando: Date, richieste: string[], vecchia?: Voce) {
+  const pronti = elencaReel();
+  if (pronti.length === 0) throw new Error("nessun reel pronto nella cartella reel/ del repository");
+  const n = stato.contatori.reel ?? 0;
+  const r = vecchia ? pronti.find((p) => p.cartella === vecchia.cartellaReel) ?? pronti[n % pronti.length] : pronti[n % pronti.length];
+  let didascalia = vecchia ? vecchia.didascalia : r.didascalia;
+  if (richieste.length && !FINTO) didascalia = await riscriviDidascaliaReel({ modello: cfg.modello, titolo: r.titolo, didascalia, richieste });
+  const giorno = quando.toISOString().slice(0, 10).replace(/-/g, "");
+  const adesso = new Date().toISOString();
+  const voce: Voce = {
+    id: `R${giorno}-${codiceCasuale()}`,
+    tipo: "reel",
+    quando: quando.toISOString(),
+    etichetta: etichetta(quando, cfg.fuso),
+    stato: "in_attesa",
+    tema: r.titolo,
+    layout: "reel",
+    spec: { titolo: [r.titolo] } as any,
+    didascalia,
+    file: r.video,
+    copertina: r.copertina,
+    cartellaReel: r.cartella,
+    versione: (vecchia?.versione ?? 0) + 1,
+    richieste,
+    creato: adesso,
+    aggiornato: adesso,
+  };
+  if (!vecchia) stato.contatori.reel = n + 1;
+  stato.voci.push(voce);
+  await mandaDaApprovare(voce);
+  registra(`Preparato reel ${voce.id} per ${voce.etichetta}: "${r.titolo}" (${r.cartella}, versione ${voce.versione}) – mandato da approvare`);
+  return voce;
+}
+
 async function creaContenuto(stato: Stato, slot: { tipo: Voce["tipo"]; quando: Date }, richieste: string[], vecchia?: Voce) {
+  if (slot.tipo === "reel") return creaReel(stato, slot.quando, richieste, vecchia);
   const tipo = slot.tipo;
   const n = vecchia ? stato.contatori[tipo] - 1 : stato.contatori[tipo];
   const tema = (vecchia && TEMI.find((t) => t.nome === vecchia.tema)) || TEMI[((n % TEMI.length) + TEMI.length) % TEMI.length];

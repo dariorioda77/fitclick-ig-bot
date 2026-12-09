@@ -40,7 +40,7 @@ async function graph(versione: string, metodo: "GET" | "POST", percorso: string,
 }
 
 async function aspettaPronto(versione: string, container: string) {
-  for (let i = 0; i < 40; i++) {
+  for (let i = 0; i < 120; i++) {
     const s = await graph(versione, "GET", container, { fields: "status_code,status" });
     if (s.status_code === "FINISHED") return;
     if (s.status_code === "ERROR" || s.status_code === "EXPIRED") throw new Error(`Instagram ha rifiutato il file: ${s.status ?? s.status_code}`);
@@ -57,6 +57,16 @@ export const urlPubblico = (rel: string) => {
   return `https://raw.githubusercontent.com/${repo}/${ramo}/${rel.split(path.sep).join("/")}`;
 };
 
+async function caricaVideo(versione: string, container: string, uri: string | undefined, rel: string) {
+  const dati = fs.readFileSync(path.join(RADICE, rel));
+  const up = await fetch(uri ?? `https://rupload.facebook.com/ig-api-upload/${versione}/${container}`, {
+    method: "POST",
+    headers: { Authorization: `OAuth ${process.env.IG_ACCESS_TOKEN}`, offset: "0", file_size: String(dati.length) },
+    body: dati,
+  });
+  if (!up.ok) throw new Error(`Caricamento video fallito: ${up.status} ${await up.text()}`);
+}
+
 export async function pubblica(v: Voce, versione: string): Promise<{ id: string; permalink?: string }> {
   const ig = await idInstagram(versione);
   let container: string;
@@ -66,17 +76,25 @@ export async function pubblica(v: Voce, versione: string): Promise<{ id: string;
     const prova = await fetch(url, { method: "HEAD" });
     if (!prova.ok) throw new Error(`L'immagine non è ancora raggiungibile (${prova.status}): ${url}`);
     container = (await graph(versione, "POST", `${ig}/media`, { image_url: url, caption: v.didascalia })).id;
+  } else if (v.tipo === "reel") {
+    // Reel: video caricato direttamente, copertina da indirizzo pubblico.
+    const cover = urlPubblico(v.copertina!);
+    const prova = await fetch(cover, { method: "HEAD" });
+    if (!prova.ok) throw new Error(`La copertina non è ancora raggiungibile (${prova.status}): ${cover}`);
+    const sessione = await graph(versione, "POST", `${ig}/media`, {
+      media_type: "REELS",
+      upload_type: "resumable",
+      caption: v.didascalia,
+      cover_url: cover,
+      share_to_feed: "true",
+    });
+    container = sessione.id;
+    await caricaVideo(versione, container, sessione.uri, v.file);
   } else {
     // Storia video: caricamento diretto dei byte (non serve un indirizzo pubblico).
     const sessione = await graph(versione, "POST", `${ig}/media`, { media_type: "STORIES", upload_type: "resumable" });
     container = sessione.id;
-    const dati = fs.readFileSync(path.join(RADICE, v.file));
-    const up = await fetch(sessione.uri ?? `https://rupload.facebook.com/ig-api-upload/${versione}/${container}`, {
-      method: "POST",
-      headers: { Authorization: `OAuth ${process.env.IG_ACCESS_TOKEN}`, offset: "0", file_size: String(dati.length) },
-      body: dati,
-    });
-    if (!up.ok) throw new Error(`Caricamento video fallito: ${up.status} ${await up.text()}`);
+    await caricaVideo(versione, container, sessione.uri, v.file);
   }
 
   await aspettaPronto(versione, container);

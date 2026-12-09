@@ -6,13 +6,14 @@ export type Config = {
   fuso: string;
   post: { attivo: boolean; giorniSettimana: string[]; ora: string };
   storie: { attivo: boolean; ogniGiorni: number; ora: string; dataPartenza: string };
+  reel?: { attivo: boolean; giorniSettimana: string[]; ora: string };
   anticipoGiorni: number;
   ritardoMassimoOre: number;
   modello: string;
   graphApiVersione: string;
 };
 
-export type Slot = { tipo: "post" | "storia"; quando: Date; dataLocale: string };
+export type Slot = { tipo: "post" | "storia" | "reel"; quando: Date; dataLocale: string };
 
 const GIORNI = ["domenica", "lunedi", "martedi", "mercoledi", "giovedi", "venerdi", "sabato"];
 const GIORNI_BREVI = ["dom", "lun", "mar", "mer", "gio", "ven", "sab"];
@@ -61,6 +62,7 @@ export const etichetta = (d: Date, fuso: string) => {
 export function slotTra(cfg: Config, da: Date, a: Date): Slot[] {
   const out: Slot[] = [];
   const inizio = parti(new Date(da.getTime() - 86400000), cfg.fuso);
+  const giorniReel = new Set((cfg.reel?.giorniSettimana ?? []).map((g) => GIORNI.indexOf(norm(g))));
   const giorniPost = new Set(cfg.post.giorniSettimana.map((g) => GIORNI.indexOf(norm(g))));
   const [pY, pM, pD] = cfg.storie.dataPartenza.split("-").map(Number);
   const partenza = Date.UTC(pY, pM - 1, pD);
@@ -76,6 +78,7 @@ export function slotTra(cfg: Config, da: Date, a: Date): Slot[] {
       if (q > da && q <= a) out.push({ tipo, quando: q, dataLocale: dataLocale(q, cfg.fuso) });
     };
     if (cfg.post.attivo && giorniPost.has(wd)) aggiungi("post", cfg.post.ora);
+    if (cfg.reel?.attivo && giorniReel.has(wd)) aggiungi("reel", cfg.reel.ora);
     const diffGiorni = Math.round((giorno.getTime() - partenza) / 86400000);
     if (cfg.storie.attivo && diffGiorni >= 0 && diffGiorni % cfg.storie.ogniGiorni === 0) aggiungi("storia", cfg.storie.ora);
   }

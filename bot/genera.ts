@@ -318,3 +318,29 @@ ${contesto(opts.precedenti, opts.richieste)}`;
     didascalia: "",
   };
 }
+
+// ---------- reel ----------
+// La didascalia del reel la scriviamo a mano (reel/<cartella>/reel.json); Claude interviene
+// solo se rispondi alla mail con una modifica, e riscrive la didascalia seguendo le tue richieste.
+const SchemaDidascaliaReel = z.object({ didascalia: z.string(), hashtag: z.array(z.string()) });
+
+export async function riscriviDidascaliaReel(opts: { modello: string; titolo: string; didascalia: string; richieste: string[] }) {
+  const client = new Anthropic();
+  const out = await chiedi(
+    client,
+    opts.modello,
+    SchemaDidascaliaReel,
+    `Riscrivi la didascalia di un Reel FitClick intitolato "${opts.titolo}".\n\nDidascalia attuale:\n${opts.didascalia}\n\n` +
+      `Il titolare ha chiesto:\n- ${opts.richieste.join("\n- ")}\n\n` +
+      `Didascalia: 3-6 frasi brevi, tono sobrio, prima riga forte, una sola richiesta finale (es. "Prova 14 giorni dal link in bio."), al massimo 2 emoji. Hashtag a parte (3-5, senza #).`,
+    (r) => {
+      const e: string[] = [];
+      controllaTesto([r.didascalia], e);
+      if (r.didascalia.length > 900) e.push("Didascalia troppo lunga (max 900 caratteri).");
+      if (r.hashtag.length < 3 || r.hashtag.length > 5) e.push("Servono da 3 a 5 hashtag.");
+      return e;
+    },
+  );
+  const tag = out.hashtag.map((h) => "#" + h.replace(/^#/, "").replace(/\s+/g, "")).join(" ");
+  return `${out.didascalia.trim()}\n\n${tag}`;
+}

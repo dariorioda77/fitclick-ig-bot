@@ -4,6 +4,7 @@ import nodemailer from "nodemailer";
 import { ImapFlow } from "imapflow";
 import { simpleParser } from "mailparser";
 import { RADICE, type Voce } from "./stato";
+import { urlPubblico } from "./instagram";
 
 // Gmail: GMAIL_USER (l'indirizzo) e GMAIL_APP_PASSWORD (password per le app, non quella dell'account).
 // EMAIL_DESTINATARIO: chi approva (di default lo stesso indirizzo Gmail).
@@ -19,8 +20,16 @@ const trasporto = () =>
     auth: { user: utente(), pass: process.env.GMAIL_APP_PASSWORD },
   });
 
+const linkVideo = (rel: string) => {
+  try {
+    return urlPubblico(rel);
+  } catch {
+    return rel;
+  }
+};
+
 export const tagVoce = (v: Voce) => `[FitClick #${v.id}]`;
-const nomeTipo = (v: Voce) => (v.tipo === "post" ? "Post" : "Storia");
+const nomeTipo = (v: Voce) => (v.tipo === "post" ? "Post" : v.tipo === "reel" ? "Reel" : "Storia");
 
 async function invia(oggetto: string, testo: string, allegati: { filename: string; path: string }[] = []) {
   if (!emailConfigurata()) {
@@ -34,17 +43,22 @@ export async function mandaDaApprovare(v: Voce) {
   const testi = [
     `${nomeTipo(v)} per Instagram FitClick, in uscita ${v.etichetta}.`,
     v.versione > 1 ? `Versione ${v.versione}, rifatta con le tue richieste: ${v.richieste.join(" / ")}` : "",
-    `Tema: ${v.tema}. In allegato l'anteprima${v.tipo === "storia" ? " (video di 12 secondi)" : ""}.`,
-    v.tipo === "post" ? `\nDIDASCALIA:\n${v.didascalia}\n` : "",
+    v.tipo === "reel"
+      ? `Video "${v.tema}". È troppo grande per l'email: lo guardi qui ${linkVideo(v.file)} . In allegato la copertina.`
+      : `Tema: ${v.tema}. In allegato l'anteprima${v.tipo === "storia" ? " (video di 12 secondi)" : ""}.`,
+    v.tipo !== "storia" ? `\nDIDASCALIA:\n${v.didascalia}\n` : "",
     "COME RISPONDERE (basta rispondere a questa email):",
     "  SI   -> approvato: esce da solo all'ora indicata",
     "  NO   -> scartato: non esce nulla in quello spazio",
-    "  qualsiasi altra frase -> la rifaccio seguendo quello che scrivi (es. \"parla delle schede\", \"titolo più corto\")",
+    v.tipo === "reel"
+      ? "  qualsiasi altra frase -> riscrivo la DIDASCALIA seguendo quello che scrivi (il video resta quello)"
+      : "  qualsiasi altra frase -> la rifaccio seguendo quello che scrivi (es. \"parla delle schede\", \"titolo più corto\")",
     "",
     "Se non rispondi entro l'ora di uscita, non viene pubblicato nulla.",
   ];
+  const allegato = v.copertina ?? v.file;
   await invia(`${tagVoce(v)} ${nomeTipo(v)} da approvare – ${v.etichetta}`, testi.filter(Boolean).join("\n"), [
-    { filename: path.basename(v.file), path: path.join(RADICE, v.file) },
+    { filename: path.basename(allegato), path: path.join(RADICE, allegato) },
   ]);
 }
 

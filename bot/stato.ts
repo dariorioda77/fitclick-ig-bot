@@ -17,7 +17,7 @@ export type StatoVoce =
 
 export type Voce = {
   id: string; // es. S20261212-k3f9
-  tipo: "post" | "storia";
+  tipo: "post" | "storia" | "reel";
   quando: string; // ISO UTC dell'uscita
   etichetta: string; // "sab 12/12 ore 12:00"
   stato: StatoVoce;
@@ -33,12 +33,14 @@ export type Voce = {
   igMediaId?: string;
   permalink?: string;
   errore?: string;
+  copertina?: string; // solo reel
+  cartellaReel?: string; // solo reel
 };
 
 export type Stato = {
   voci: Voce[];
   risposteLette: string[]; // Message-ID delle email già lette
-  contatori: { post: number; storia: number };
+  contatori: { post: number; storia: number; reel?: number };
 };
 
 export function leggiStato(): Stato {
