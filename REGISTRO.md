@@ -14,3 +14,5 @@
 | 09/12/2026, 23:18:54 | Preparato reel R20261212-0248 per sab 12/12 ore 12:00: "Messaggi su messaggi tutto il giorno?" (reel/002-messaggi, versione 1) – mandato da approvare |
 | 09/12/2026, 23:23:34 | Approvato R20261212-0248 (sab 12/12 ore 12:00) |
 | 09/12/2026, 23:23:36 | Approvato R20261210-4k89 (gio 10/12 ore 12:00) |
+| 10/12/2026, 12:24:45 | PUBBLICATO storia S20261210-uc9j (gio 10/12 ore 12:00) – media 18119492093597906 – https://www.instagram.com/stories/fitclick_ita/4049028707907927179 |
+| 10/12/2026, 12:25:23 | PUBBLICATO reel R20261210-4k89 (gio 10/12 ore 12:00) – media 18045625259848995 – https://www.instagram.com/reel/DgxCmvxtSw7/ |

@@ -46,7 +46,7 @@
       "tipo": "storia",
       "quando": "2026-12-10T11:00:00.000Z",
       "etichetta": "gio 10/12 ore 12:00",
-      "stato": "approvato",
+      "stato": "pubblicato",
       "tema": "soluzione",
       "layout": "parola",
       "spec": {
@@ -76,7 +76,9 @@
       "versione": 1,
       "richieste": [],
       "creato": "2026-12-09T11:51:11.152Z",
-      "aggiornato": "2026-12-09T19:52:43.664Z"
+      "aggiornato": "2026-12-09T19:52:43.664Z",
+      "igMediaId": "18119492093597906",
+      "permalink": "https://www.instagram.com/stories/fitclick_ita/4049028707907927179"
     },
     {
       "id": "S20261212-r47n",
@@ -121,7 +123,7 @@
       "tipo": "reel",
       "quando": "2026-12-10T11:00:00.000Z",
       "etichetta": "gio 10/12 ore 12:00",
-      "stato": "approvato",
+      "stato": "pubblicato",
       "tema": "Coach, che orari hai questa settimana?",
       "layout": "reel",
       "spec": {
@@ -136,7 +138,9 @@
       "versione": 1,
       "richieste": [],
       "creato": "2026-12-09T22:18:51.916Z",
-      "aggiornato": "2026-12-09T22:23:36.115Z"
+      "aggiornato": "2026-12-09T22:23:36.115Z",
+      "igMediaId": "18045625259848995",
+      "permalink": "https://www.instagram.com/reel/DgxCmvxtSw7/"
     },
     {
       "id": "R20261212-0248",
