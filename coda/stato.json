@@ -169,7 +169,7 @@
       "tipo": "storia",
       "quando": "2026-12-14T11:00:00.000Z",
       "etichetta": "lun 14/12 ore 12:00",
-      "stato": "in_attesa",
+      "stato": "approvato",
       "tema": "funzione",
       "layout": "primadopo",
       "spec": {
@@ -215,14 +215,15 @@
       "versione": 1,
       "richieste": [],
       "creato": "2026-12-11T11:27:04.798Z",
-      "aggiornato": "2026-12-11T11:27:04.798Z"
+      "aggiornato": "2026-12-11T11:56:27.085Z"
     }
   ],
   "risposteLette": [
     "<CAJ9R3sMz9yTD_GyQGUMnbJH4OeWj2RV=AycT71MK9OG+-6Rcug@mail.gmail.com>",
     "<CAJ9R3sNFCAqOZKpgajTfQYGDQn=gpGYLquAd9gos-SfQQn4aAQ@mail.gmail.com>",
     "<CAJ9R3sOQRGinECA4x0U2nUYwhS3cmEV72+Y+nt3Dg5QywJTOQw@mail.gmail.com>",
-    "<CAJ9R3sNMX814C3ExV2zN-bS39_PJheh24kr-u91JbmVdPtwQ7w@mail.gmail.com>"
+    "<CAJ9R3sNMX814C3ExV2zN-bS39_PJheh24kr-u91JbmVdPtwQ7w@mail.gmail.com>",
+    "<CAJ9R3sM4iCafMOY+LEKbAUJ9E_Yq5my=GzgbkqyzUeVWf+xZpw@mail.gmail.com>"
   ],
   "contatori": {
     "post": 0,
