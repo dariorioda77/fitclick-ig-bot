@@ -1,0 +1,41 @@
+{
+  "spec": {
+    "layout": "primadopo",
+    "sfondo": "diagonale",
+    "animazione": "parola",
+    "parolaChiave": "",
+    "confronto": {
+      "colonnaPrima": "Nei messaggi",
+      "righe": [
+        {
+          "voce": "",
+          "prima": "Richieste perse in chat",
+          "conFitclick": "Form dal link in bio"
+        },
+        {
+          "voce": "",
+          "prima": "Dati chiesti a mano",
+          "conFitclick": "Il contatto compila da sé"
+        },
+        {
+          "voce": "",
+          "prima": "Risposte giorni dopo",
+          "conFitclick": "Richieste in dashboard"
+        }
+      ]
+    },
+    "kicker": "Form Instagram",
+    "titolo": [
+      "OGNI RICHIESTA",
+      "IN DASHBOARD"
+    ],
+    "paroleVerdi": [
+      "DASHBOARD"
+    ],
+    "testo": [],
+    "righe": [],
+    "nota": "Nessun contatto perso tra i messaggi",
+    "cta": "PROVA 14 GIORNI"
+  },
+  "didascalia": ""
+}

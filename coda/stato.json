@@ -163,6 +163,59 @@
       "richieste": [],
       "creato": "2026-12-09T22:18:53.244Z",
       "aggiornato": "2026-12-09T22:23:34.754Z"
+    },
+    {
+      "id": "S20261214-1il4",
+      "tipo": "storia",
+      "quando": "2026-12-14T11:00:00.000Z",
+      "etichetta": "lun 14/12 ore 12:00",
+      "stato": "in_attesa",
+      "tema": "funzione",
+      "layout": "primadopo",
+      "spec": {
+        "layout": "primadopo",
+        "sfondo": "diagonale",
+        "animazione": "parola",
+        "parolaChiave": "",
+        "confronto": {
+          "colonnaPrima": "Nei messaggi",
+          "righe": [
+            {
+              "voce": "",
+              "prima": "Richieste perse in chat",
+              "conFitclick": "Form dal link in bio"
+            },
+            {
+              "voce": "",
+              "prima": "Dati chiesti a mano",
+              "conFitclick": "Il contatto compila da sé"
+            },
+            {
+              "voce": "",
+              "prima": "Risposte giorni dopo",
+              "conFitclick": "Richieste in dashboard"
+            }
+          ]
+        },
+        "kicker": "Form Instagram",
+        "titolo": [
+          "OGNI RICHIESTA",
+          "IN DASHBOARD"
+        ],
+        "paroleVerdi": [
+          "DASHBOARD"
+        ],
+        "testo": [],
+        "righe": [],
+        "nota": "Nessun contatto perso tra i messaggi",
+        "cta": "PROVA 14 GIORNI"
+      },
+      "didascalia": "",
+      "file": "coda/S20261214-1il4/storia.mp4",
+      "versione": 1,
+      "richieste": [],
+      "creato": "2026-12-11T11:27:04.798Z",
+      "aggiornato": "2026-12-11T11:27:04.798Z"
     }
   ],
   "risposteLette": [
@@ -173,7 +226,7 @@
   ],
   "contatori": {
     "post": 0,
-    "storia": 3,
+    "storia": 4,
     "reel": 2
   }
 }
