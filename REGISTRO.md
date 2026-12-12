@@ -21,3 +21,4 @@
 | 12/12/2026, 12:29:04 | PUBBLICATO storia S20261212-r47n (sab 12/12 ore 12:00) – media 18137020834704753 – https://www.instagram.com/stories/fitclick_ita/4050480397237418492 |
 | 12/12/2026, 12:29:40 | PUBBLICATO reel R20261212-0248 (sab 12/12 ore 12:00) – media 18119294705589379 – https://www.instagram.com/reel/Dg2Mr3aQ5gS/ |
 | 12/12/2026, 12:30:03 | Creato post P20261215-r44p per mar 15/12 ore 12:00 (tema problema, layout compare, sfondo alone-destra, versione 1): "QUANTE LEZIONI MI RIMANGONO?" – mandato da approvare |
+| 12/12/2026, 12:58:29 | Approvato P20261215-r44p (mar 15/12 ore 12:00) |
