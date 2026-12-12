@@ -1,0 +1,39 @@
+{
+  "spec": {
+    "layout": "compare",
+    "sfondo": "alone-destra",
+    "parolaChiave": "",
+    "kicker": "Domanda di ogni settimana",
+    "titolo": [
+      "QUANTE LEZIONI",
+      "MI RIMANGONO?"
+    ],
+    "paroleVerdi": [
+      "LEZIONI"
+    ],
+    "sottotitolo": "",
+    "voci": [],
+    "confronto": {
+      "colonnaPrima": "Quaderno e chat",
+      "righe": [
+        {
+          "voce": "",
+          "prima": "Crediti contati a mano",
+          "conFitclick": "Crediti scalati da soli"
+        },
+        {
+          "voce": "",
+          "prima": "Risposte in chat la sera",
+          "conFitclick": "Saldo visibile nel portale"
+        },
+        {
+          "voce": "",
+          "prima": "Pagamenti sul quaderno",
+          "conFitclick": "Pagamenti interi e a rate"
+        }
+      ]
+    },
+    "cta": "PROVA 14 GIORNI"
+  },
+  "didascalia": "\"Quante lezioni mi rimangono?\" Se te lo chiedono ogni settimana, il problema non è il cliente. È il quaderno. Contare i crediti a mano porta via tempo e lascia spazio agli errori. Con FitClick i crediti si scalano da soli a ogni prenotazione e il cliente vede il suo saldo nel portale. Prova 14 giorni dal link in bio.\n\n#personaltrainer #gestionalept #personaltrainingitalia #fitnessitalia"
+}

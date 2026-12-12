@@ -18,3 +18,6 @@
 | 10/12/2026, 12:25:23 | PUBBLICATO reel R20261210-4k89 (gio 10/12 ore 12:00) – media 18045625259848995 – https://www.instagram.com/reel/DgxCmvxtSw7/ |
 | 11/12/2026, 12:27:06 | Creato storia S20261214-1il4 per lun 14/12 ore 12:00 (tema funzione, layout primadopo, sfondo diagonale, animazione parola, versione 1): "OGNI RICHIESTA IN DASHBOARD" – mandato da approvare |
 | 11/12/2026, 12:56:27 | Approvato S20261214-1il4 (lun 14/12 ore 12:00) |
+| 12/12/2026, 12:29:04 | PUBBLICATO storia S20261212-r47n (sab 12/12 ore 12:00) – media 18137020834704753 – https://www.instagram.com/stories/fitclick_ita/4050480397237418492 |
+| 12/12/2026, 12:29:40 | PUBBLICATO reel R20261212-0248 (sab 12/12 ore 12:00) – media 18119294705589379 – https://www.instagram.com/reel/Dg2Mr3aQ5gS/ |
+| 12/12/2026, 12:30:03 | Creato post P20261215-r44p per mar 15/12 ore 12:00 (tema problema, layout compare, sfondo alone-destra, versione 1): "QUANTE LEZIONI MI RIMANGONO?" – mandato da approvare |
