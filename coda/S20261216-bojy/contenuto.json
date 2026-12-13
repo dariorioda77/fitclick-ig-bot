@@ -1,0 +1,35 @@
+{
+  "spec": {
+    "layout": "list",
+    "sfondo": "griglia",
+    "animazione": "zoom",
+    "parolaChiave": "",
+    "confronto": null,
+    "kicker": "Succede anche a te",
+    "titolo": [
+      "PRENOTAZIONI",
+      "ANCHE A CENA?"
+    ],
+    "paroleVerdi": [
+      "CENA?"
+    ],
+    "testo": [],
+    "righe": [
+      {
+        "titolo": "UN MESSAGGIO A SERA",
+        "descrizione": "Sposto martedì, puoi alle sette?"
+      },
+      {
+        "titolo": "CALENDARIO A MANO",
+        "descrizione": "Aggiorni tutto tu, dopo cena."
+      },
+      {
+        "titolo": "ORARI SOVRAPPOSTI",
+        "descrizione": "Due clienti, stessa ora, stesso posto."
+      }
+    ],
+    "nota": "Con FitClick prenotano da soli.",
+    "cta": "PROVA 14 GIORNI"
+  },
+  "didascalia": ""
+}
