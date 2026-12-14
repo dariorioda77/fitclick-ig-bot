@@ -173,7 +173,7 @@
       "tipo": "storia",
       "quando": "2026-12-14T11:00:00.000Z",
       "etichetta": "lun 14/12 ore 12:00",
-      "stato": "approvato",
+      "stato": "pubblicato",
       "tema": "funzione",
       "layout": "primadopo",
       "spec": {
@@ -219,7 +219,9 @@
       "versione": 1,
       "richieste": [],
       "creato": "2026-12-11T11:27:04.798Z",
-      "aggiornato": "2026-12-11T11:56:27.085Z"
+      "aggiornato": "2026-12-11T11:56:27.085Z",
+      "igMediaId": "18168556201451822",
+      "permalink": "https://www.instagram.com/stories/fitclick_ita/4051916756771082786"
     },
     {
       "id": "P20261215-r44p",
@@ -318,6 +320,28 @@
       "richieste": [],
       "creato": "2026-12-13T11:01:14.945Z",
       "aggiornato": "2026-12-13T11:01:14.945Z"
+    },
+    {
+      "id": "R20261217-2uvr",
+      "tipo": "reel",
+      "quando": "2026-12-17T11:00:00.000Z",
+      "etichetta": "gio 17/12 ore 12:00",
+      "stato": "in_attesa",
+      "tema": "Il lunedì medio di un personal trainer",
+      "layout": "reel",
+      "spec": {
+        "titolo": [
+          "Il lunedì medio di un personal trainer"
+        ]
+      },
+      "didascalia": "Il lunedì medio di un personal trainer: decine di messaggi e prenotazioni da incastrare. 😮‍💨\n\nNon è che non sei bravo. È che non hai un sistema.\n\nCon FitClick i clienti si prenotano da soli e comprano i pacchetti direttamente dall'app. Tu recuperi tempo per allenarli.\nNon è un costo: è un investimento per lavorare meglio.\n\n👉 Prova FitClick per 14 giorni: link in bio.\n\n#personaltrainer #gestionalepalestra #fitclick #pacchettilezioni #coach",
+      "file": "reel/003-lunedi/video.mp4",
+      "copertina": "reel/003-lunedi/copertina.jpg",
+      "cartellaReel": "reel/003-lunedi",
+      "versione": 1,
+      "richieste": [],
+      "creato": "2026-12-14T11:02:50.177Z",
+      "aggiornato": "2026-12-14T11:02:50.177Z"
     }
   ],
   "risposteLette": [
@@ -331,6 +355,6 @@
   "contatori": {
     "post": 1,
     "storia": 5,
-    "reel": 2
+    "reel": 3
   }
 }
