@@ -27,3 +27,4 @@
 | 14/12/2026, 12:02:51 | Preparato reel R20261217-2uvr per gio 17/12 ore 12:00: "Il lunedì medio di un personal trainer" (reel/003-lunedi, versione 1) – mandato da approvare |
 | 15/12/2026, 12:04:18 | PUBBLICATO post P20261215-r44p (mar 15/12 ore 12:00) – media 18141071968658360 – https://www.instagram.com/p/Dg94NJ5jvj4/ |
 | 15/12/2026, 12:04:56 | Creato storia S20261218-138m per ven 18/12 ore 12:00 (tema soluzione, layout minimal, sfondo alone-basso, animazione parola, versione 1): "CLIENTI CHE SALTANO L'ALLENAMENTO?" – mandato da approvare |
+| 15/12/2026, 12:34:05 | Approvato S20261218-138m (ven 18/12 ore 12:00) |
