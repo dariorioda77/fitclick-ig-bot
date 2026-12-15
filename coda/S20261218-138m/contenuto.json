@@ -1,0 +1,27 @@
+{
+  "spec": {
+    "layout": "minimal",
+    "sfondo": "alone-basso",
+    "animazione": "parola",
+    "parolaChiave": "",
+    "confronto": null,
+    "kicker": "Promemoria automatici",
+    "titolo": [
+      "CLIENTI CHE",
+      "SALTANO",
+      "L'ALLENAMENTO?"
+    ],
+    "paroleVerdi": [
+      "SALTANO"
+    ],
+    "testo": [
+      "FitClick invia i promemoria.",
+      "Il cliente non se ne dimentica.",
+      "Tu non scrivi più messaggi."
+    ],
+    "righe": [],
+    "nota": "Prova 14 giorni su fitclick.info",
+    "cta": "PROVA 14 GIORNI"
+  },
+  "didascalia": ""
+}

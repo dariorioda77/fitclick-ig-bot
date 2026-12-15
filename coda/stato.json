@@ -228,7 +228,7 @@
       "tipo": "post",
       "quando": "2026-12-15T11:00:00.000Z",
       "etichetta": "mar 15/12 ore 12:00",
-      "stato": "approvato",
+      "stato": "pubblicato",
       "tema": "problema",
       "layout": "compare",
       "spec": {
@@ -272,7 +272,9 @@
       "versione": 1,
       "richieste": [],
       "creato": "2026-12-12T11:30:01.651Z",
-      "aggiornato": "2026-12-12T11:58:29.516Z"
+      "aggiornato": "2026-12-12T11:58:29.516Z",
+      "igMediaId": "18141071968658360",
+      "permalink": "https://www.instagram.com/p/Dg94NJ5jvj4/"
     },
     {
       "id": "S20261216-bojy",
@@ -342,6 +344,45 @@
       "richieste": [],
       "creato": "2026-12-14T11:02:50.177Z",
       "aggiornato": "2026-12-14T11:02:50.177Z"
+    },
+    {
+      "id": "S20261218-138m",
+      "tipo": "storia",
+      "quando": "2026-12-18T11:00:00.000Z",
+      "etichetta": "ven 18/12 ore 12:00",
+      "stato": "in_attesa",
+      "tema": "soluzione",
+      "layout": "minimal",
+      "spec": {
+        "layout": "minimal",
+        "sfondo": "alone-basso",
+        "animazione": "parola",
+        "parolaChiave": "",
+        "confronto": null,
+        "kicker": "Promemoria automatici",
+        "titolo": [
+          "CLIENTI CHE",
+          "SALTANO",
+          "L'ALLENAMENTO?"
+        ],
+        "paroleVerdi": [
+          "SALTANO"
+        ],
+        "testo": [
+          "FitClick invia i promemoria.",
+          "Il cliente non se ne dimentica.",
+          "Tu non scrivi più messaggi."
+        ],
+        "righe": [],
+        "nota": "Prova 14 giorni su fitclick.info",
+        "cta": "PROVA 14 GIORNI"
+      },
+      "didascalia": "",
+      "file": "coda/S20261218-138m/storia.mp4",
+      "versione": 1,
+      "richieste": [],
+      "creato": "2026-12-15T11:04:55.106Z",
+      "aggiornato": "2026-12-15T11:04:55.106Z"
     }
   ],
   "risposteLette": [
@@ -354,7 +395,7 @@
   ],
   "contatori": {
     "post": 1,
-    "storia": 5,
+    "storia": 6,
     "reel": 3
   }
 }
