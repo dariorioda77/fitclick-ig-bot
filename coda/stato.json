@@ -389,7 +389,7 @@
       "tipo": "reel",
       "quando": "2026-12-19T11:00:00.000Z",
       "etichetta": "sab 19/12 ore 12:00",
-      "stato": "in_attesa",
+      "stato": "approvato",
       "tema": "Perché il cliente se ne va?",
       "layout": "reel",
       "spec": {
@@ -404,7 +404,7 @@
       "versione": 1,
       "richieste": [],
       "creato": "2026-12-16T11:06:07.305Z",
-      "aggiornato": "2026-12-16T11:06:07.305Z"
+      "aggiornato": "2026-12-16T11:36:35.454Z"
     }
   ],
   "risposteLette": [
@@ -414,7 +414,8 @@
     "<CAJ9R3sNMX814C3ExV2zN-bS39_PJheh24kr-u91JbmVdPtwQ7w@mail.gmail.com>",
     "<CAJ9R3sM4iCafMOY+LEKbAUJ9E_Yq5my=GzgbkqyzUeVWf+xZpw@mail.gmail.com>",
     "<CAJ9R3sPVt+kEshdvsZ1SANY80_ubwQGP5oJbX8_08vnUaTfjHA@mail.gmail.com>",
-    "<CAJ9R3sNfn04BMw_y1m9cD2Rtk8rGQi1Msu=djw5HVjhOL+9tZA@mail.gmail.com>"
+    "<CAJ9R3sNfn04BMw_y1m9cD2Rtk8rGQi1Msu=djw5HVjhOL+9tZA@mail.gmail.com>",
+    "<CAJ9R3sN3dXu2fk1pOkG=T7_Rj2KPKVSHNa7QLE7OS4F4Zsmd5A@mail.gmail.com>"
   ],
   "contatori": {
     "post": 1,
