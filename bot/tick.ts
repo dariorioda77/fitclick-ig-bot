@@ -1,5 +1,5 @@
 // Un "giro" del bot. Gira ogni 30 minuti su GitHub Actions:
-// 1) legge le tue risposte email (SI / NO / modifiche)
+// 1) legge le tue decisioni dal CRM (o, se il CRM non è configurato, le risposte email SI / NO / modifiche)
 // 2) segna come scaduto quello che non hai approvato in tempo
 // 3) prepara i contenuti dei prossimi giorni e te li manda da approvare
 // 4) pubblica quelli approvati quando arriva la loro ora
@@ -11,7 +11,8 @@ import { etichetta, slotTra, type Config, type Slot } from "./tempo";
 import { generaPost, generaStoria, riscriviDidascaliaReel, LAYOUT_POST, LAYOUT_STORIA, TEMI } from "./genera";
 import { elencaReel } from "./reel";
 import { renderPost, renderStoria } from "./render";
-import { avvisa, avvisoGenerico, emailConfigurata, interpreta, leggiRisposte, mandaDaApprovare } from "./email";
+import { avvisa, avvisoGenerico, emailConfigurata, interpreta, leggiRisposte, mandaDaApprovare, type Decisione } from "./email";
+import { crmConfigurato, sincronizzaCrm } from "./crm";
 import { instagramConfigurato, pubblica } from "./instagram";
 import { contenutoFinto } from "./finto";
 import { ANIMAZIONI, SFONDI, type PostSpec, type StoriaSpec } from "../remotion/tipi";
@@ -141,6 +142,23 @@ async function creaContenuto(stato: Stato, slot: { tipo: Voce["tipo"]; quando: D
 }
 
 async function leggiDecisioni(stato: Stato) {
+  if (crmConfigurato()) {
+    for (const r of await sincronizzaCrm(stato, ORA)) {
+      // ogni decisione si applica una volta sola: se rifare il contenuto non riesce, si aspetta una decisione nuova
+      const chiave = `crm:${r.id}:${r.versione}:${r.quando}`;
+      if (stato.risposteLette.includes(chiave)) continue;
+      stato.risposteLette.push(chiave);
+      const v = stato.voci.find((x) => x.id === r.id);
+      if (!v || v.versione !== r.versione) {
+        registra(`Decisione del CRM su ${r.id} ignorata: è una versione superata o non esiste più`);
+        continue;
+      }
+      if (v.stato !== "in_attesa") continue;
+      const d: Decisione = r.decisione === "modifica" ? { tipo: "modifica", richiesta: r.richiesta.slice(0, 500) } : { tipo: r.decisione };
+      await applica(stato, v, d, "dal CRM");
+    }
+    return;
+  }
   const lette = new Set(stato.risposteLette);
   const risposte = await leggiRisposte(lette);
   for (const r of risposte) {
@@ -154,24 +172,30 @@ async function leggiDecisioni(stato: Stato) {
       registra(`Risposta a ${v.id} ignorata: è già "${v.stato}"`);
       continue;
     }
-    const d = interpreta(r.testo);
+    await applica(stato, v, interpreta(r.testo), "via email");
+  }
+}
+
+async function applica(stato: Stato, v: Voce, d: Decisione, da: string) {
+  {
     v.aggiornato = new Date().toISOString();
     if (d.tipo === "si") {
       v.stato = "approvato";
-      registra(`Approvato ${v.id} (${v.etichetta})`);
+      v.errore = undefined;
+      registra(`Approvato ${v.id} (${v.etichetta}) ${da}`);
       await avvisa(v, `approvato, uscirà ${v.etichetta}${cfg.pubblicazioneAttiva ? "" : " (MODALITÀ PROVA: non verrà pubblicato davvero)"}`);
     } else if (d.tipo === "no") {
       v.stato = "scartato";
-      registra(`Scartato ${v.id} (${v.etichetta})`);
+      registra(`Scartato ${v.id} (${v.etichetta}) ${da}`);
     } else if (d.tipo === "modifica") {
       if (new Date(v.quando) <= ORA) {
         registra(`Richiesta di modifica per ${v.id} arrivata dopo l'ora di uscita: ignorata`);
-        continue;
+        return;
       }
       if (v.versione >= 5) {
         registra(`Troppe versioni per ${v.id}: non lo rifaccio più`);
         await avvisa(v, "ho già fatto 5 versioni: rispondi SI o NO all'ultima");
-        continue;
+        return;
       }
       v.stato = "scartato";
       registra(`Rifaccio ${v.id} con la richiesta: "${d.richiesta}"`);
@@ -179,6 +203,7 @@ async function leggiDecisioni(stato: Stato) {
         await creaContenuto(stato, { tipo: v.tipo, quando: new Date(v.quando) }, [...v.richieste, d.richiesta], v);
       } catch (e) {
         v.stato = "in_attesa";
+        v.errore = `Non sono riuscito a rifarlo (${(e as Error).message}): questa versione resta valida, approvala o scartala.`;
         registra(`Errore nel rifare ${v.id}: ${(e as Error).message}`);
         await avvisa(v, `non sono riuscito a rifarlo (${(e as Error).message}). La versione precedente resta valida: rispondi SI o NO.`);
       }
@@ -259,21 +284,29 @@ async function main() {
     console.log("Manca ANTHROPIC_API_KEY: il bot aspetta che finisci la configurazione. Non faccio nulla.");
     return;
   }
-  if (!FINTO && !emailConfigurata()) {
-    console.log("Mancano GMAIL_USER / GMAIL_APP_PASSWORD: senza email non posso chiederti l'approvazione. Non faccio nulla.");
+  if (!FINTO && !crmConfigurato() && !emailConfigurata()) {
+    console.log("Manca CRM_KEY (o GMAIL_USER / GMAIL_APP_PASSWORD): senza non posso chiederti l'approvazione. Non faccio nulla.");
     return;
   }
   const stato = leggiStato();
   try {
     await leggiDecisioni(stato);
   } catch (e) {
-    registra(`Errore nel leggere le email: ${(e as Error).message}`);
+    registra(`Errore nel leggere le decisioni ${crmConfigurato() ? "dal CRM" : "dalle email"}: ${(e as Error).message}`);
   }
   salvaStato(stato);
   await pubblicaPronti(stato);
   salvaStato(stato);
   await preparaProssimi(stato);
   salvaStato(stato);
+  if (crmConfigurato()) {
+    // manda al CRM i contenuti nuovi e gli stati aggiornati (approvato, pubblicato...)
+    try {
+      await sincronizzaCrm(stato, ORA);
+    } catch (e) {
+      registra(`Errore nel mandare la coda al CRM: ${(e as Error).message}`);
+    }
+  }
   console.log(
     "Coda:",
     stato.voci.filter((v) => new Date(v.quando) > new Date(ORA.getTime() - 86400000)).map((v) => `${v.id} ${v.stato} ${v.etichetta}`),

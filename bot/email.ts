@@ -5,6 +5,7 @@ import { ImapFlow } from "imapflow";
 import { simpleParser } from "mailparser";
 import { RADICE, type Voce } from "./stato";
 import { urlPubblico } from "./instagram";
+import { crmConfigurato } from "./crm";
 
 // Gmail: GMAIL_USER (l'indirizzo) e GMAIL_APP_PASSWORD (password per le app, non quella dell'account).
 // EMAIL_DESTINATARIO: chi approva (di default lo stesso indirizzo Gmail).
@@ -40,6 +41,7 @@ async function invia(oggetto: string, testo: string, allegati: { filename: strin
 }
 
 export async function mandaDaApprovare(v: Voce) {
+  if (crmConfigurato()) return; // si approva dal CRM, niente email
   const testi = [
     `${nomeTipo(v)} per Instagram FitClick, in uscita ${v.etichetta}.`,
     v.versione > 1 ? `Versione ${v.versione}, rifatta con le tue richieste: ${v.richieste.join(" / ")}` : "",
@@ -63,6 +65,7 @@ export async function mandaDaApprovare(v: Voce) {
 }
 
 export async function avvisa(v: Voce, cosa: string) {
+  if (crmConfigurato()) return; // lo stato si vede nel CRM
   await invia(`${tagVoce(v)} ${nomeTipo(v)} ${v.etichetta}: ${cosa}`, `${cosa}\n${v.permalink ? `\nLink: ${v.permalink}` : ""}${v.errore ? `\nDettaglio: ${v.errore}` : ""}`);
 }
 

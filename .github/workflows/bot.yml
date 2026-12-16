@@ -47,6 +47,8 @@ jobs:
           GMAIL_USER: ${{ secrets.GMAIL_USER }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
           EMAIL_DESTINATARIO: ${{ secrets.EMAIL_DESTINATARIO }}
+          CRM_KEY: ${{ secrets.CRM_KEY }}
+          CRM_URL: ${{ secrets.CRM_URL }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
         run: npm run ${{ inputs.azione == 'verifica' && 'verifica' || inputs.azione == 'prova-render' && 'prova-render' || 'tick' }}

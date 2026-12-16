@@ -12,7 +12,14 @@ telefono spenti.
 
 ## Come approvi
 
-Ti arriva un'email con oggetto `[FitClick #...] Post/Storia da approvare – <giorno e ora>` e
+**Dal CRM** (se su GitHub c'è il segreto `CRM_KEY`): apri il CRM di Dielle Consulting
+(https://ods-click.onrender.com/crm) → **FitClick** → scheda **Instagram**. Ogni contenuto ha
+anteprima, didascalia e tre bottoni: **Approva**, **Modifica** (scrivi cosa cambiare: il bot lo rifà e
+torna lì; nei reel cambia solo la didascalia) e **Scarta**. Il bot legge le decisioni a ogni giro
+(ogni 30 minuti). Con il CRM attivo non arrivano più email da approvare: solo un'email se qualcosa
+si rompe mentre prepara un contenuto.
+
+**Via email** (solo se `CRM_KEY` non c'è): ti arriva un'email con oggetto `[FitClick #...] Post/Storia da approvare – <giorno e ora>` e
 l'anteprima allegata. **Rispondi all'email**:
 
 | Rispondi | Cosa succede |
@@ -68,6 +75,8 @@ Repository → Settings → Secrets and variables → Actions:
 | `EMAIL_DESTINATARIO` | facoltativo: chi approva, se diverso da `GMAIL_USER` |
 | `IG_ACCESS_TOKEN` | token Meta con permesso di pubblicare su Instagram |
 | `IG_USER_ID` | facoltativo: il bot lo ricava dal token |
+| `CRM_KEY` | la chiave dei webhook del CRM (Impostazioni del CRM): con questa si approva dal CRM invece che via email |
+| `CRM_URL` | facoltativo: indirizzo del CRM, di default `https://ods-click.onrender.com` |
 
 ## Regole sui contenuti
 
