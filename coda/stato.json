@@ -281,7 +281,7 @@
       "tipo": "storia",
       "quando": "2026-12-16T11:00:00.000Z",
       "etichetta": "mer 16/12 ore 12:00",
-      "stato": "in_attesa",
+      "stato": "scaduto",
       "tema": "problema",
       "layout": "list",
       "spec": {
@@ -383,6 +383,28 @@
       "richieste": [],
       "creato": "2026-12-15T11:04:55.106Z",
       "aggiornato": "2026-12-15T11:34:05.118Z"
+    },
+    {
+      "id": "R20261219-axc7",
+      "tipo": "reel",
+      "quando": "2026-12-19T11:00:00.000Z",
+      "etichetta": "sab 19/12 ore 12:00",
+      "stato": "in_attesa",
+      "tema": "Perché il cliente se ne va?",
+      "layout": "reel",
+      "spec": {
+        "titolo": [
+          "Perché il cliente se ne va?"
+        ]
+      },
+      "didascalia": "Il cliente non torna più dopo due mesi? Spesso è perché non ha mai visto i suoi progressi. 📉\n\nCon FitClick tu e il cliente aggiornate i carichi di ogni esercizio e il grafico dell'andamento si costruisce da solo, settimana dopo settimana.\n\nQuando vede il grafico che sale, il cliente resta.\n\n👉 Prova FitClick per 14 giorni: link in bio.\n\n#personaltrainer #progressi #fitclick #coachonline #clienti",
+      "file": "reel/004-progressi/video.mp4",
+      "copertina": "reel/004-progressi/copertina.jpg",
+      "cartellaReel": "reel/004-progressi",
+      "versione": 1,
+      "richieste": [],
+      "creato": "2026-12-16T11:06:07.305Z",
+      "aggiornato": "2026-12-16T11:06:07.305Z"
     }
   ],
   "risposteLette": [
@@ -397,6 +419,6 @@
   "contatori": {
     "post": 1,
     "storia": 6,
-    "reel": 3
+    "reel": 4
   }
 }
