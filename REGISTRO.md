@@ -31,3 +31,5 @@
 | 16/12/2026, 12:06:05 | Scaduto S20261216-bojy (mer 16/12 ore 12:00): nessuna approvazione arrivata in tempo |
 | 16/12/2026, 12:06:08 | Preparato reel R20261219-axc7 per sab 19/12 ore 12:00: "Perché il cliente se ne va?" (reel/004-progressi, versione 1) – mandato da approvare |
 | 16/12/2026, 12:36:35 | Approvato R20261219-axc7 (sab 19/12 ore 12:00) |
+| 16/12/2026, 13:42:24 | Errore nel leggere le decisioni dal CRM: il CRM non riconosce la chiave (CRM_KEY diversa dalla chiave dei webhook?) |
+| 16/12/2026, 13:42:25 | Errore nel mandare la coda al CRM: il CRM non riconosce la chiave (CRM_KEY diversa dalla chiave dei webhook?) |
