@@ -8,7 +8,13 @@ import { urlPubblico } from "./instagram";
 import type { Stato, Voce } from "./stato";
 
 const BASE = () => (process.env.CRM_URL || "https://ods-click.onrender.com").replace(/\/+$/, "");
-export const crmConfigurato = () => Boolean(process.env.CRM_KEY);
+// Va bene anche l'indirizzo intero copiato dal CRM (".../webhook/lead?chiave=XYZ"): si prende solo la chiave.
+const chiave = () => {
+  const k = (process.env.CRM_KEY ?? "").trim();
+  const m = k.match(/chiave=([^&\s]+)/);
+  return decodeURIComponent(m ? m[1] : k).trim();
+};
+export const crmConfigurato = () => Boolean(chiave());
 
 export type DecisioneCrm = { id: string; versione: number; decisione: "si" | "no" | "modifica"; richiesta: string; quando: string };
 
@@ -61,7 +67,7 @@ export async function sincronizzaCrm(stato: Stato, ora: Date): Promise<Decisione
     try {
       const r = await fetch(`${BASE()}/api/crm/instagram/bot`, {
         method: "POST",
-        headers: { "Content-Type": "application/json", "X-CRM-Key": process.env.CRM_KEY ?? "" },
+        headers: { "Content-Type": "application/json", "X-CRM-Key": chiave() },
         body: JSON.stringify({ voci }),
         signal: AbortSignal.timeout(60000),
       });
