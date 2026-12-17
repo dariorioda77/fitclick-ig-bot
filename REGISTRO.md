@@ -38,3 +38,4 @@
 | 17/12/2026, 12:09:40 | Creato storia S20261220-vpr3 per dom 20/12 ore 12:00 (tema consiglio, layout primadopo, sfondo diagonale, animazione sale, versione 1): "FAI VEDERE I PROGRESSI" – mandato da approvare |
 | 17/12/2026, 14:57:40 | Approvato S20261220-vpr3 (dom 20/12 ore 12:00) dal CRM |
 | 17/12/2026, 14:58:25 | Creato storia S20261219-ub16 per sab 19/12 ore 12:00 (formato sondaggio, tema sondaggio, layout sondaggio, sfondo griglia, animazione tendina, versione 1): "I CREDITI DEI CLIENTI DOVE LI SEGNI?" – mandato da approvare |
+| 18/12/2026, 00:39:24 | Approvato S20261219-ub16 (sab 19/12 ore 12:00) dal CRM |
