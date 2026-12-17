@@ -9,7 +9,8 @@
     "verifica": "tsx bot/verifica.ts",
     "studio": "remotion studio remotion/index.ts",
     "typecheck": "tsc --noEmit",
-    "prova-render": "tsx bot/prova-render.ts"
+    "prova-render": "tsx bot/prova-render.ts",
+    "prova-storie": "tsx bot/prova-storie.ts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.18.0",

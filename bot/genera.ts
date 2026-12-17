@@ -30,6 +30,32 @@ export const TEMI = [
 
 export { LAYOUT_POST, LAYOUT_STORIA };
 
+// ---------- storie: un formato per giorno della settimana (vedi storie.formati in config.json) ----------
+// "reel" non passa da Claude: è un pezzo del reel che esce quel giorno.
+export const FORMATI_STORIA = {
+  consiglio: { tema: "consiglio", layouts: ["list"], guida: "CONSIGLIO DEL LUNEDÌ: 3 consigli pratici e collegati tra loro su UN aspetto della gestione dell'attività di PT, utili anche a chi non usa FitClick. Kicker tipo 'Consiglio del lunedì'." },
+  ritrovi: { tema: "problema", layouts: ["parola", "minimal", "domanda", "centered"], guida: "TI RITROVI?: una scena quotidiana e precisa in cui il PT si riconosce (l'ora, il messaggio, la situazione). Si parla del problema, non di FitClick, che compare solo nella nota finale. Kicker tipo 'Ti ritrovi?'." },
+  app: { tema: "funzione", layouts: ["app"], guida: "DENTRO L'APP: si vede una schermata VERA di FitClick nel telefono. Il titolo dice il vantaggio per il PT (non il nome della funzione). Kicker 'Dentro l'app'." },
+  reel: { tema: "reel", layouts: ["reel"], guida: "" },
+  chat: { tema: "soluzione", layouts: ["chat"], guida: "LA DOMANDA DEL CLIENTE: un cliente scrive al PT fuori orario una domanda pratica e frequente; poi si vede che con FitClick il cliente trova la risposta da solo o fa da solo. Kicker tipo 'Il cliente ti scrive'." },
+  sondaggio: { tema: "sondaggio", layouts: ["sondaggio"], guida: "TU COME FAI?: una domanda al PT su come gestisce una cosa precisa del lavoro, con 3 risposte realistiche e diverse tra loro (i modi in cui lo fanno davvero i PT). Niente risposta giusta, niente FitClick nelle opzioni: serve ad aprire una conversazione in DM. Kicker 'Tu come fai?'." },
+  primadopo: { tema: "soluzione", layouts: ["primadopo"], guida: "PRIMA / DOPO: come si fa oggi a mano e come si fa con FitClick, su UNA attività precisa. Finisce chiedendo di scrivere PROVA in DM." },
+} as const;
+export type FormatoStoria = keyof typeof FORMATI_STORIA;
+
+// Schermate vere dell'app (public/app), con dati DEMO. da/a = scorrimento dall'alto (0-1).
+export const SCHERMATE = [
+  { file: "app/app-clienti.png", da: 0.1, a: 0.26, descrizione: "Gestione clienti: link di registrazione da condividere (il cliente si iscrive da solo), ricerca, elenco dei clienti con lezioni rimaste e pacchetto." },
+  { file: "app/app-prenotati.png", da: 0, a: 0.25, descrizione: "Calendario della settimana con le sessioni prenotate e l'elenco di chi è prenotato a una sessione di gruppo, con i posti occupati." },
+  { file: "app/app-ultima.png", da: 0, a: 0.25, descrizione: "Scheda di allenamento del cliente: esercizi con serie e recupero, timer, bottone 'Inizia l'allenamento ora' e i carichi dell'ultima volta." },
+  { file: "app/app-rimanenti.png", da: 0, a: 0.25, descrizione: "Scheda del cliente: lezioni rimanenti e crediti, che si scalano da soli a ogni prenotazione." },
+  { file: "app/app-progressi.png", da: 0, a: 0.25, descrizione: "Progressi del cliente: misure del corpo registrate nel tempo e massimali con il grafico." },
+  { file: "app/app-pacchetto.png", da: 0, a: 0.25, descrizione: "Pacchetto del cliente: lezioni da usare entro una scadenza, storico delle lezioni aggiunte e pagamenti." },
+  { file: "app/app-andamento.png", da: 0, a: 0.25, descrizione: "Andamento dell'allenamento: grafici del volume per esercizio, il cliente vede quanto sta migliorando." },
+  { file: "app/app-storico.png", da: 0, a: 0.25, descrizione: "Storico di un esercizio: grafico del massimale e tutte le serie registrate, con la data." },
+] as const;
+export type Schermata = (typeof SCHERMATE)[number];
+
 const FATTI = fs.readFileSync(path.join(import.meta.dirname, "fatti-fitclick.md"), "utf8");
 
 const SISTEMA = `Sei il copywriter dei social di FitClick, gestionale in cloud per personal trainer italiani.
@@ -78,6 +104,9 @@ const SchemaStoria = z.object({
   colonnaPrima: z.string(),
   righeConfronto: z.array(z.object({ prima: z.string(), conFitclick: z.string() })),
   nota: z.string(),
+  messaggi: z.array(z.object({ da: z.enum(["cliente", "pt"]), testo: z.string() })),
+  ora: z.string(),
+  opzioni: z.array(z.string()),
 });
 
 // ---------- controlli ----------
@@ -243,7 +272,9 @@ ${contesto(opts.precedenti, opts.richieste)}`;
 
 export async function generaStoria(opts: {
   modello: string;
-  tema: (typeof TEMI)[number];
+  tema: { nome: string; guida: string };
+  formato?: FormatoStoria;
+  schermata?: Schermata;
   layout: (typeof LAYOUT_STORIA)[number];
   sfondo: Sfondo;
   animazione: Animazione;
@@ -263,10 +294,14 @@ export async function generaStoria(opts: {
       "Layout 'domanda': prima compare a tutto schermo una domanda (titolo, finisce con '?'), poi sotto la risposta: 'testo' di 2-3 righe (max 30 caratteri ciascuna) + 'nota' (max 34). 'righe' vuote.",
     primadopo:
       "Layout 'primadopo': prima scena 'come si fa oggi' (colonnaPrima = etichetta breve, es. 'Oggi', 'Su WhatsApp', max 16 caratteri; 3 righeConfronto.prima, max 26 caratteri, barrate), poi la scena 'Con FitClick' con il titolo (2 righe) e 3 righeConfronto.conFitclick (max 26 caratteri) + 'nota' (max 34). 'testo' e 'righe' vuoti.",
+    app: `Layout 'app': titolo (2 righe, max 14 caratteri) sopra; sotto, a sinistra del telefono, 'testo' = esattamente 3 righe brevissime (max 18 caratteri ciascuna) che dicono cosa si vede e cosa fa per il PT; 'nota' max 22 caratteri o vuota. La schermata mostra: ${opts.schermata?.descrizione ?? ""} Parla SOLO di quello che si vede, non citare i numeri o i nomi che compaiono nella schermata.`,
+    chat: "Layout 'chat': 'messaggi' = 1-3 messaggi WhatsApp realistici (max 46 caratteri ciascuno, scritti come scrive davvero un cliente, minuscole e frasi brevi; tutti da 'cliente', al massimo l'ultimo da 'pt'); 'ora' = un orario serale scomodo in formato HH:MM (es. 23:14). Poi la scena 'Con FitClick': titolo (2 righe) + 'testo' 1-2 righe (max 32 caratteri) + 'nota' (max 34). 'righe' vuote.",
+    sondaggio: "Layout 'sondaggio': titolo = la domanda (2-3 righe, finisce con '?'); 'opzioni' = esattamente 3 risposte brevi (max 24 caratteri, iniziale maiuscola, senza numeri davanti); 'nota' vuota. 'testo' e 'righe' vuoti.",
+    reel: "",
   }[opts.layout];
 
   const richiesta = `Scrivi una STORIA Instagram animata (12 secondi) per FitClick. Il testo compare a blocchi: deve leggersi in pochi secondi.
-Tema: ${opts.tema.nome}. ${opts.tema.guida}
+${opts.formato ? `Formato della storia: ${FORMATI_STORIA[opts.formato].guida}\n` : ""}Tema: ${opts.tema.nome}. ${opts.tema.guida}
 ${guidaLayout}
 
 ${contesto(opts.precedenti, opts.richieste)}`;
@@ -276,7 +311,8 @@ ${contesto(opts.precedenti, opts.richieste)}`;
     controllaTitolo(r.titolo, r.paroleVerdi, e, 16);
     controllaTesto(
       [r.kicker, ...r.titolo, ...r.testo, ...r.righe.flatMap((x) => [x.titolo, x.descrizione]), r.nota, r.parolaChiave,
-        r.colonnaPrima, ...r.righeConfronto.flatMap((x) => [x.prima, x.conFitclick])],
+        r.colonnaPrima, ...r.righeConfronto.flatMap((x) => [x.prima, x.conFitclick]),
+        ...(opts.layout === "chat" ? r.messaggi.map((m) => m.testo) : []), ...(opts.layout === "sondaggio" ? r.opzioni : [])],
       e,
     );
     lunghe([r.kicker], 28, "Kicker", e);
@@ -290,6 +326,21 @@ ${contesto(opts.precedenti, opts.richieste)}`;
       if (r.righeConfronto.length !== 3) e.push("Servono esattamente 3 righeConfronto.");
       lunghe(r.righeConfronto.flatMap((x) => [x.prima, x.conFitclick]), 28, "Riga prima/dopo", e);
       lunghe([r.colonnaPrima], 18, "colonnaPrima", e);
+    } else if (opts.layout === "app") {
+      if (r.testo.length !== 3) e.push("'testo' deve avere esattamente 3 righe.");
+      lunghe(r.testo, 18, "Riga di testo", e);
+      lunghe([r.nota], 22, "Nota", e);
+      if (r.titolo.length !== 2) e.push("Il titolo deve avere 2 righe.");
+    } else if (opts.layout === "chat") {
+      if (r.messaggi.length < 1 || r.messaggi.length > 3) e.push("Servono da 1 a 3 messaggi.");
+      lunghe(r.messaggi.map((m) => m.testo), 46, "Messaggio", e);
+      if (!/^([01]\d|2[0-3]):[0-5]\d$/.test(r.ora.trim())) e.push("'ora' deve essere nel formato HH:MM.");
+      if (r.testo.length < 1 || r.testo.length > 2) e.push("'testo' deve avere 1 o 2 righe.");
+      if (r.messaggi.slice(0, -1).some((m) => m.da === "pt")) e.push("Solo l'ultimo messaggio può essere del PT.");
+    } else if (opts.layout === "sondaggio") {
+      if (r.opzioni.length !== 3) e.push("Servono esattamente 3 opzioni.");
+      lunghe(r.opzioni, 24, "Opzione", e);
+      if (!r.titolo.join(" ").trim().endsWith("?")) e.push("Il titolo deve essere una domanda che finisce con '?'.");
     } else if (r.testo.length < 1 || r.testo.length > 3) e.push("'testo' deve avere da 1 a 3 righe.");
     if (opts.layout === "parola" && (!r.parolaChiave.trim() || r.parolaChiave.length > 11 || /\s/.test(r.parolaChiave.trim())))
       e.push("parolaChiave: una sola parola, max 11 caratteri.");
@@ -310,10 +361,13 @@ ${contesto(opts.precedenti, opts.richieste)}`;
       kicker: out.kicker,
       titolo: out.titolo.map((r) => r.toUpperCase()),
       paroleVerdi: out.paroleVerdi,
-      testo: opts.layout === "list" || opts.layout === "primadopo" ? [] : out.testo,
+      testo: ["list", "primadopo", "sondaggio"].includes(opts.layout) ? [] : out.testo,
       righe: opts.layout === "list" ? out.righe.map((x) => ({ ...x, titolo: x.titolo.toUpperCase() })) : [],
-      nota: out.nota,
-      cta: "PROVA 14 GIORNI",
+      nota: opts.layout === "sondaggio" ? "Scrivimi solo il numero" : out.nota,
+      cta: opts.layout === "sondaggio" ? "RISPONDIMI IN DM" : opts.formato === "primadopo" ? "SCRIVIMI PROVA IN DM" : "PROVA 14 GIORNI",
+      ...(opts.layout === "app" && opts.schermata ? { schermata: { file: opts.schermata.file, da: opts.schermata.da, a: opts.schermata.a } } : {}),
+      ...(opts.layout === "chat" ? { messaggi: out.messaggi, ora: out.ora.trim() } : {}),
+      ...(opts.layout === "sondaggio" ? { opzioni: out.opzioni } : {}),
     },
     didascalia: "",
   };

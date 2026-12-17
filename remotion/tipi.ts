@@ -11,7 +11,10 @@ export const ANIMAZIONI = ["sale", "tendina", "parola", "zoom"] as const;
 export type Animazione = (typeof ANIMAZIONI)[number];
 
 export const LAYOUT_POST = ["numbered", "compare", "hero", "domanda", "manifesto", "checklist"] as const;
-export const LAYOUT_STORIA = ["centered", "list", "minimal", "parola", "domanda", "primadopo"] as const;
+export const LAYOUT_STORIA = ["centered", "list", "minimal", "parola", "domanda", "primadopo", "app", "chat", "sondaggio", "reel"] as const;
+
+// Messaggio della chat (layout "chat"): "cliente" a sinistra in grigio, "pt" a destra in verde.
+export type Messaggio = { da: "cliente" | "pt"; testo: string };
 
 export type PostSpec = {
   layout: (typeof LAYOUT_POST)[number];
@@ -39,6 +42,11 @@ export type StoriaSpec = {
   confronto: { colonnaPrima: string; righe: RigaConfronto[] } | null; // solo primadopo
   nota: string; // frase verde finale
   cta: string;
+  schermata?: { file: string; da: number; a: number }; // app: immagine in public/, scorrimento (0-1) dall'alto
+  ora?: string; // chat: ora dei messaggi, es. "23:14"
+  messaggi?: Messaggio[]; // chat
+  opzioni?: string[]; // sondaggio: 3 risposte
+  video?: string; // reel: indirizzo del video del reel da mostrare
 };
 
 export const COLORI = {

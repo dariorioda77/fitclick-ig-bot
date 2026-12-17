@@ -35,6 +35,7 @@ export type Voce = {
   errore?: string;
   copertina?: string; // solo reel
   cartellaReel?: string; // solo reel
+  formato?: string; // solo storie: consiglio, ritrovi, app, reel, chat, sondaggio, primadopo
 };
 
 export type Stato = {

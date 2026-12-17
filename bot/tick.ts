@@ -7,13 +7,13 @@
 import fs from "node:fs";
 import path from "node:path";
 import { CODA, codiceCasuale, leggiStato, registra, salvaStato, RADICE, type Stato, type Voce } from "./stato";
-import { etichetta, slotTra, type Config, type Slot } from "./tempo";
-import { generaPost, generaStoria, riscriviDidascaliaReel, LAYOUT_POST, LAYOUT_STORIA, TEMI } from "./genera";
+import { etichetta, giornoSettimana, slotTra, type Config, type Slot } from "./tempo";
+import { generaPost, generaStoria, riscriviDidascaliaReel, FORMATI_STORIA, LAYOUT_POST, LAYOUT_STORIA, SCHERMATE, TEMI, type FormatoStoria } from "./genera";
 import { elencaReel } from "./reel";
 import { renderPost, renderStoria } from "./render";
 import { avvisa, avvisoGenerico, emailConfigurata, interpreta, leggiRisposte, mandaDaApprovare, type Decisione } from "./email";
 import { crmConfigurato, sincronizzaCrm } from "./crm";
-import { instagramConfigurato, pubblica } from "./instagram";
+import { instagramConfigurato, pubblica, urlPubblico } from "./instagram";
 import { contenutoFinto } from "./finto";
 import { ANIMAZIONI, SFONDI, type PostSpec, type StoriaSpec } from "../remotion/tipi";
 
@@ -82,17 +82,45 @@ async function creaReel(stato: Stato, quando: Date, richieste: string[], vecchia
   return voce;
 }
 
+// Formato della storia di quel giorno, da storie.formati in config.json (es. "lunedi": "consiglio").
+const formatoDelGiorno = (quando: Date): FormatoStoria | undefined => {
+  const f = cfg.storie.formati?.[giornoSettimana(quando, cfg.fuso)];
+  return f && f in FORMATI_STORIA ? (f as FormatoStoria) : undefined;
+};
+const stessoGiorno = (a: Date, b: Date) => etichetta(a, cfg.fuso).slice(0, 9) === etichetta(b, cfg.fuso).slice(0, 9);
+const TEMA_SONDAGGIO = { nome: "sondaggio", guida: "Coinvolgi il PT con una domanda vera sul suo modo di lavorare: deve venirgli voglia di rispondere." };
+
 async function creaContenuto(stato: Stato, slot: { tipo: Voce["tipo"]; quando: Date }, richieste: string[], vecchia?: Voce) {
   if (slot.tipo === "reel") return creaReel(stato, slot.quando, richieste, vecchia);
   const tipo = slot.tipo;
   const n = vecchia ? stato.contatori[tipo] - 1 : stato.contatori[tipo];
-  const tema = (vecchia && TEMI.find((t) => t.nome === vecchia.tema)) || TEMI[((n % TEMI.length) + TEMI.length) % TEMI.length];
-  const layouts = tipo === "post" ? LAYOUT_POST : LAYOUT_STORIA;
-  const layout = vecchia ? (vecchia.layout as any) : scegli(layouts, n, tipo === "post" ? 1 : 2);
+
+  // storie: formato del giorno; il giovedì è l'anteprima del reel che esce lo stesso giorno
+  let formato: FormatoStoria | undefined = tipo === "storia" ? ((vecchia?.formato as FormatoStoria) ?? formatoDelGiorno(slot.quando)) : undefined;
+  let reelDelGiorno: Voce | undefined;
+  if (formato === "reel") {
+    reelDelGiorno = stato.voci
+      .filter((v) => v.tipo === "reel" && v.stato !== "scartato" && stessoGiorno(new Date(v.quando), slot.quando))
+      .at(-1);
+    if (!reelDelGiorno) formato = "ritrovi"; // nessun reel quel giorno: storia normale
+  }
+  const fmt = formato ? FORMATI_STORIA[formato] : undefined;
+  const nf = formato ? stato.voci.filter((v) => v.tipo === "storia" && v.formato === formato && v.id !== vecchia?.id && v.versione === 1).length : n;
+
+  const tema =
+    (vecchia && TEMI.find((t) => t.nome === vecchia.tema)) ||
+    (fmt ? (fmt.tema === "sondaggio" ? TEMA_SONDAGGIO : fmt.tema === "reel" ? { nome: "reel", guida: "" } : TEMI.find((t) => t.nome === fmt.tema)!) : undefined) ||
+    TEMI[((n % TEMI.length) + TEMI.length) % TEMI.length];
+  const layouts = tipo === "post" ? LAYOUT_POST : fmt ? fmt.layouts : LAYOUT_STORIA;
+  const layout = vecchia ? (vecchia.layout as any) : fmt ? fmt.layouts[nf % fmt.layouts.length] : scegli(layouts, n, tipo === "post" ? 1 : 2);
   const sfondo = vecchia ? (vecchia.spec as PostSpec).sfondo : scegli(SFONDI, n, tipo === "post" ? 7 : 8);
   const animazione = vecchia && tipo === "storia" ? (vecchia.spec as StoriaSpec).animazione : scegli(ANIMAZIONI, n, 13);
+  const schermata =
+    layout === "app"
+      ? (vecchia && SCHERMATE.find((x) => x.file === (vecchia.spec as StoriaSpec).schermata?.file)) || SCHERMATE[nf % SCHERMATE.length]
+      : undefined;
   const precedenti = stato.voci
-    .filter((v) => v.tipo === tipo && v.id !== vecchia?.id)
+    .filter((v) => v.tipo === tipo && v.id !== vecchia?.id && (!formato || v.formato === formato))
     .slice(-8)
     .map(titoloDi);
 
@@ -104,12 +132,30 @@ async function creaContenuto(stato: Stato, slot: { tipo: Voce["tipo"]; quando: D
 
   let spec: PostSpec | StoriaSpec;
   let didascalia = "";
-  if (FINTO) {
+  if (formato === "reel" && reelDelGiorno) {
+    const titoloReel = (reelDelGiorno.spec as { titolo: string[] }).titolo.join(" ");
+    spec = {
+      layout: "reel",
+      sfondo,
+      animazione,
+      kicker: "Nuovo reel",
+      titolo: [titoloReel],
+      paroleVerdi: [],
+      parolaChiave: "",
+      testo: [],
+      righe: [],
+      confronto: null,
+      nota: "Lo trovi nel profilo",
+      cta: "GUARDA IL REEL",
+      video: urlPubblico(reelDelGiorno.file),
+    };
+  } else if (FINTO) {
     ({ spec, didascalia } = contenutoFinto(tipo, layout, sfondo, animazione));
+    if (schermata) (spec as StoriaSpec).schermata = { file: schermata.file, da: schermata.da, a: schermata.a };
   } else if (tipo === "post") {
-    ({ spec, didascalia } = await generaPost({ modello: cfg.modello, tema, layout, sfondo, precedenti, richieste }));
+    ({ spec, didascalia } = await generaPost({ modello: cfg.modello, tema: tema as (typeof TEMI)[number], layout, sfondo, precedenti, richieste }));
   } else {
-    ({ spec, didascalia } = await generaStoria({ modello: cfg.modello, tema, layout, sfondo, animazione, precedenti, richieste }));
+    ({ spec, didascalia } = await generaStoria({ modello: cfg.modello, tema, formato, schermata, layout, sfondo, animazione, precedenti, richieste }));
   }
 
   const file = path.join(cartella, nomeFile);
@@ -129,6 +175,8 @@ async function creaContenuto(stato: Stato, slot: { tipo: Voce["tipo"]; quando: D
     spec,
     didascalia,
     file: path.relative(RADICE, file).split(path.sep).join("/"),
+    ...(formato ? { formato } : {}),
+    ...(reelDelGiorno ? { cartellaReel: reelDelGiorno.cartellaReel } : {}),
     versione: (vecchia?.versione ?? 0) + 1,
     richieste,
     creato: adesso,
@@ -137,7 +185,7 @@ async function creaContenuto(stato: Stato, slot: { tipo: Voce["tipo"]; quando: D
   if (!vecchia) stato.contatori[tipo]++;
   stato.voci.push(voce);
   await mandaDaApprovare(voce);
-  registra(`Creato ${tipo} ${id} per ${voce.etichetta} (tema ${tema.nome}, layout ${layout}, sfondo ${sfondo}${tipo === "storia" ? ", animazione " + animazione : ""}, versione ${voce.versione}): "${titoloDi(voce)}" – mandato da approvare`);
+  registra(`Creato ${tipo} ${id} per ${voce.etichetta} (${formato ? `formato ${formato}, ` : ""}tema ${tema.nome}, layout ${layout}, sfondo ${sfondo}${tipo === "storia" ? ", animazione " + animazione : ""}, versione ${voce.versione}): "${titoloDi(voce)}" – mandato da approvare`);
   return voce;
 }
 
@@ -187,6 +235,13 @@ async function applica(stato: Stato, v: Voce, d: Decisione, da: string) {
     } else if (d.tipo === "no") {
       v.stato = "scartato";
       registra(`Scartato ${v.id} (${v.etichetta}) ${da}`);
+      // se scarti il reel, la storia che lo annuncia quel giorno non ha più senso
+      if (v.tipo === "reel")
+        for (const s of stato.voci.filter((x) => x.tipo === "storia" && x.formato === "reel" && x.cartellaReel === v.cartellaReel && x.quando === v.quando && ["in_attesa", "approvato"].includes(x.stato))) {
+          s.stato = "scartato";
+          s.errore = "Scartata perché hai scartato il reel che annunciava";
+          registra(`Scartato ${s.id}: annunciava il reel ${v.id}, scartato`);
+        }
     } else if (d.tipo === "modifica") {
       if (new Date(v.quando) <= ORA) {
         registra(`Richiesta di modifica per ${v.id} arrivata dopo l'ora di uscita: ignorata`);

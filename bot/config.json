@@ -11,9 +11,18 @@
   },
   "storie": {
     "attivo": true,
-    "ogniGiorni": 2,
+    "ogniGiorni": 1,
     "ora": "12:00",
-    "dataPartenza": "2026-12-10"
+    "dataPartenza": "2026-12-10",
+    "formati": {
+      "lunedi": "consiglio",
+      "martedi": "ritrovi",
+      "mercoledi": "app",
+      "giovedi": "reel",
+      "venerdi": "chat",
+      "sabato": "sondaggio",
+      "domenica": "primadopo"
+    }
   },
   "reel": {
     "attivo": true,

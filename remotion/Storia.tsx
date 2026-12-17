@@ -1,5 +1,5 @@
 import React from "react";
-import { AbsoluteFill, Easing, interpolate, Sequence, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
+import { AbsoluteFill, Easing, Img, interpolate, OffthreadVideo, Sequence, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { Audio } from "@remotion/media";
 import { BloccoParola, ConFont, misuraTitolo, Piastrella, RigaTitolo, SfondoVariabile, Spunta, stileBarlow } from "./comuni";
 import { ANTON } from "./font";
@@ -91,7 +91,7 @@ const Titolo: React.FC<{ spec: StoriaSpec; da: number; max?: number; centro?: bo
 const durataTitolo = (spec: StoriaSpec, stile: Animazione) =>
   stile === "parola" ? spec.titolo.join(" ").split(" ").length * 5 + 10 : spec.titolo.length * 7 + 14;
 
-const Cta: React.FC<{ testo: string; da: number; testuale?: boolean }> = ({ testo, da, testuale }) => {
+const Cta: React.FC<{ testo: string; da: number; testuale?: boolean; sotto?: string }> = ({ testo, da, testuale, sotto = "fitclick.info" }) => {
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
   const sp = spring({ frame: f - da, fps, config: { damping: 12, stiffness: 140 } });
@@ -101,7 +101,7 @@ const Cta: React.FC<{ testo: string; da: number; testuale?: boolean }> = ({ test
       <div style={{ position: "absolute", left: M, right: M, top: 1480, opacity: avanza(f, da) }}>
         <div style={{ fontFamily: ANTON, fontSize: 70, color: COLORI.verdeTesto }}>{testo} →</div>
         <div style={{ height: 6, width: `${avanza(f, da + 6, 20) * 100}%`, background: COLORI.verdeTesto, borderRadius: 3, marginTop: 6 }} />
-        <div style={{ ...stileBarlow(40, 700, COLORI.bianco), marginTop: 20 }}>fitclick.info</div>
+        <div style={{ ...stileBarlow(40, 700, COLORI.bianco), marginTop: 20 }}>{sotto}</div>
       </div>
     );
   }
@@ -124,7 +124,7 @@ const Cta: React.FC<{ testo: string; da: number; testuale?: boolean }> = ({ test
       >
         {testo}
       </div>
-      <div style={{ ...stileBarlow(40, 700, COLORI.bianco), textAlign: "center", marginTop: 26, opacity: avanza(f, da + 10) }}>fitclick.info</div>
+      <div style={{ ...stileBarlow(40, 700, COLORI.bianco), textAlign: "center", marginTop: 26, opacity: avanza(f, da + 10) }}>{sotto}</div>
     </div>
   );
 };
@@ -333,6 +333,231 @@ const PrimaDopo: Corpo = ({ spec }) => {
   );
 };
 
+
+// "Dentro l'app": schermata vera nel telefono che scorre piano, a sinistra 3 righe brevi.
+const TEL = { x: 520, y: 790, w: 470, h: 640 };
+const App: Corpo = ({ spec, stile }) => {
+  const f = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const sc = spec.schermata ?? { file: "app/app-clienti.png", da: 0, a: 0.3 };
+  const tTel = 16 + durataTitolo(spec, stile);
+  const entra = spring({ frame: f - tTel, fps, config: { damping: 16, stiffness: 90 } });
+  const largImg = TEL.w - 24;
+  const altImg = largImg * (2532 / 1170);
+  const finestra = TEL.h - 24;
+  const corsa = interpolate(f, [s(3), s(11)], [sc.da, sc.a], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.inOut(Easing.cubic) });
+  const top = Math.min(corsa * altImg, altImg - finestra);
+  return (
+    <>
+      <Blocco top={400}>
+        <Kicker testo={spec.kicker} da={8} />
+        <div style={{ marginTop: 30 }}>
+          <Titolo spec={spec} da={16} max={96} />
+        </div>
+      </Blocco>
+      <div
+        style={{
+          position: "absolute",
+          left: TEL.x,
+          top: TEL.y + (1 - entra) * 260,
+          width: TEL.w,
+          height: TEL.h,
+          borderRadius: 56,
+          background: "#1b2420",
+          padding: 12,
+          opacity: Math.min(1, entra * 1.4),
+          boxShadow: "0 30px 80px rgba(0,0,0,0.6), 0 0 0 3px #2c3a33",
+        }}
+      >
+        <div style={{ width: largImg, height: finestra, borderRadius: 44, overflow: "hidden", position: "relative", background: "#000" }}>
+          <Img src={staticFile(sc.file)} style={{ position: "absolute", left: 0, top: -top, width: largImg, height: altImg }} />
+        </div>
+      </div>
+      <div style={{ position: "absolute", left: M, top: TEL.y + 40, width: TEL.x - M - 30, display: "flex", flexDirection: "column", gap: 34 }}>
+        {spec.testo.slice(0, 3).map((r, i) => (
+          <Entra key={i} da={tTel + 18 + i * 14}>
+            <div style={{ display: "flex", gap: 16, alignItems: "flex-start" }}>
+              <div style={{ marginTop: 6 }}>
+                <Spunta ok size={36} />
+              </div>
+              <div style={{ ...stileBarlow(42, 600, COLORI.bianco), lineHeight: 1.12 }}>{r}</div>
+            </div>
+          </Entra>
+        ))}
+        <Nota testo={spec.nota} da={tTel + 70} />
+      </div>
+      <Cta testo={spec.cta} da={s(8.6)} />
+    </>
+  );
+};
+
+// Chat col cliente: i messaggi arrivano uno alla volta, poi la risposta di FitClick.
+const Puntini: React.FC<{ t: number }> = ({ t }) => (
+  <div style={{ display: "flex", gap: 10, padding: "26px 30px", background: "#1c2622", borderRadius: 34, width: "fit-content" }}>
+    {[0, 1, 2].map((i) => (
+      <div key={i} style={{ width: 16, height: 16, borderRadius: 8, background: COLORI.secondari, opacity: 0.4 + 0.6 * Math.abs(Math.sin(t / 5 + i)) }} />
+    ))}
+  </div>
+);
+
+const Chat: Corpo = ({ spec, stile }) => {
+  const f = useCurrentFrame();
+  const msg = (spec.messaggi ?? []).slice(0, 3);
+  const passo = s(1.25);
+  const inizio = s(0.9);
+  const tCambio = s(5.8);
+  const va = avanza(f, tCambio, 16);
+  const tTitolo = tCambio + 24;
+  const tTesto = tTitolo + durataTitolo(spec, stile);
+  return (
+    <>
+      <div style={{ position: "absolute", left: M, width: LARG, top: 440 - va * 120, opacity: 1 - va }}>
+        <Kicker testo={spec.kicker} da={6} />
+        <div style={{ marginTop: 40, background: COLORI.card, border: "2px solid #1c2622", borderRadius: 40, padding: "30px 34px 40px" }}>
+          <div style={{ display: "flex", alignItems: "center", gap: 20, paddingBottom: 24, borderBottom: "2px solid #1c2622" }}>
+            <div style={{ width: 76, height: 76, borderRadius: 38, background: "#24312b", display: "flex", alignItems: "center", justifyContent: "center", fontFamily: ANTON, fontSize: 38, color: COLORI.secondari }}>C</div>
+            <div>
+              <div style={{ ...stileBarlow(40, 700, COLORI.bianco) }}>Cliente</div>
+              <div style={{ ...stileBarlow(28, 500, COLORI.verdeTesto) }}>online</div>
+            </div>
+          </div>
+          <div style={{ ...stileBarlow(28, 600, COLORI.secondari), textAlign: "center", margin: "22px 0 10px" }}>{spec.ora ? `Oggi, ${spec.ora}` : "Oggi"}</div>
+          <div style={{ display: "flex", flexDirection: "column", gap: 18, minHeight: 360 }}>
+            {msg.map((m, i) => {
+              const tArriva = inizio + i * passo + s(0.55);
+              const scrive = f >= inizio + i * passo && f < tArriva;
+              const p = avanza(f, tArriva, 10);
+              const pt = m.da === "pt";
+              if (f < inizio + i * passo) return null;
+              return (
+                <div key={i} style={{ display: "flex", justifyContent: pt ? "flex-end" : "flex-start" }}>
+                  {scrive ? (
+                    <Puntini t={f} />
+                  ) : (
+                    <div
+                      style={{
+                        maxWidth: "82%",
+                        padding: "22px 30px",
+                        borderRadius: 34,
+                        borderBottomLeftRadius: pt ? 34 : 8,
+                        borderBottomRightRadius: pt ? 8 : 34,
+                        background: pt ? COLORI.verdeSuperfici : "#1c2622",
+                        ...stileBarlow(42, 500, COLORI.bianco),
+                        lineHeight: 1.15,
+                        opacity: p,
+                        transform: `translateY(${(1 - p) * 20}px) scale(${0.9 + p * 0.1})`,
+                        transformOrigin: pt ? "right bottom" : "left bottom",
+                      }}
+                    >
+                      {m.testo}
+                    </div>
+                  )}
+                </div>
+              );
+            })}
+          </div>
+        </div>
+      </div>
+      {f >= tCambio + 14 && (
+        <Blocco top={600}>
+          <Entra da={tCambio + 16}>
+            <div style={{ display: "inline-block", fontFamily: ANTON, fontSize: 46, padding: "6px 22px", borderRadius: 12, background: COLORI.verdeSuperfici, color: COLORI.bianco, textTransform: "uppercase" }}>
+              Con FitClick
+            </div>
+          </Entra>
+          <div style={{ marginTop: 34 }}>
+            <Titolo spec={spec} da={tTitolo} max={130} />
+          </div>
+          <Righe righe={spec.testo} da={tTesto} />
+          <Nota testo={spec.nota} da={tTesto + 26} />
+        </Blocco>
+      )}
+      <Cta testo={spec.cta} da={s(9.2)} />
+    </>
+  );
+};
+
+// Sondaggio: domanda + 3 risposte numerate, si risponde in DM col numero.
+const Sondaggio: Corpo = ({ spec, stile }) => {
+  const f = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const tOpz = 16 + durataTitolo(spec, stile) + 6;
+  return (
+    <>
+      <Blocco top={460}>
+        <Kicker testo={spec.kicker} da={8} />
+        <div style={{ marginTop: 34 }}>
+          <Titolo spec={spec} da={16} max={120} />
+        </div>
+        <div style={{ display: "flex", flexDirection: "column", gap: 24, marginTop: 50 }}>
+          {(spec.opzioni ?? []).slice(0, 3).map((o, i) => {
+            const sp = spring({ frame: f - (tOpz + i * 12), fps, config: { damping: 13, stiffness: 150 } });
+            return (
+              <div
+                key={i}
+                style={{
+                  display: "flex",
+                  alignItems: "center",
+                  gap: 28,
+                  padding: "18px 24px",
+                  borderRadius: 30,
+                  background: COLORI.card,
+                  border: "2px solid #1f2b25",
+                  opacity: Math.min(1, sp * 1.5),
+                  transform: `translateX(${(1 - sp) * -80}px)`,
+                }}
+              >
+                <div style={{ width: 92, height: 92, borderRadius: 24, background: COLORI.verdeSuperfici, display: "flex", alignItems: "center", justifyContent: "center", fontFamily: ANTON, fontSize: 58, color: COLORI.bianco, flexShrink: 0 }}>
+                  {i + 1}
+                </div>
+                <div style={{ ...stileBarlow(46, 600, COLORI.bianco) }}>{o}</div>
+              </div>
+            );
+          })}
+        </div>
+      </Blocco>
+      <Cta testo={spec.cta} da={s(7.4)} testuale sotto={spec.nota || "Scrivimi solo il numero"} />
+    </>
+  );
+};
+
+// Anteprima del reel del giorno: il reel vero in una cornice, poi "guarda il reel".
+const RC = { w: 606, h: 1077 };
+const ReelAnteprima: Corpo = ({ spec }) => {
+  const f = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const sp = spring({ frame: f - 4, fps, config: { damping: 18, stiffness: 100 } });
+  const pill = avanza(f, 14, 12);
+  return (
+    <>
+      <div
+        style={{
+          position: "absolute",
+          left: (1080 - RC.w) / 2,
+          top: 350,
+          width: RC.w,
+          height: RC.h,
+          borderRadius: 40,
+          overflow: "hidden",
+          background: "#000",
+          border: `4px solid ${COLORI.verdeSuperfici}`,
+          transform: `scale(${0.85 + 0.15 * sp})`,
+          opacity: Math.min(1, sp * 1.4),
+          boxShadow: "0 30px 90px rgba(0,0,0,0.7)",
+        }}
+      >
+        {spec.video ? <OffthreadVideo src={spec.video} volume={0.9} style={{ width: "100%", height: "100%", objectFit: "cover" }} /> : null}
+      </div>
+      <div style={{ position: "absolute", left: 0, right: 0, top: 322, display: "flex", justifyContent: "center", opacity: pill, transform: `translateY(${(1 - pill) * 20}px)` }}>
+        <div style={{ fontFamily: ANTON, fontSize: 44, padding: "8px 28px", borderRadius: 14, background: COLORI.verdeSuperfici, color: COLORI.bianco, textTransform: "uppercase" }}>
+          {spec.kicker || "Nuovo reel"}
+        </div>
+      </div>
+      <Cta testo={spec.cta} da={s(7.6)} sotto={spec.nota || "Lo trovi nel profilo"} />
+    </>
+  );
+};
+
 const LAYOUT: Record<StoriaSpec["layout"], Corpo> = {
   centered: Centered,
   list: Lista,
@@ -340,14 +565,19 @@ const LAYOUT: Record<StoriaSpec["layout"], Corpo> = {
   parola: Parola,
   domanda: Domanda,
   primadopo: PrimaDopo,
+  app: App,
+  chat: Chat,
+  sondaggio: Sondaggio,
+  reel: ReelAnteprima,
 };
 
 export const Storia: React.FC<{ spec: StoriaSpec }> = ({ spec }) => {
   const f = useCurrentFrame();
   const Corpo = LAYOUT[spec.layout] ?? Centered;
   const stile = spec.animazione ?? "sale";
-  const cambio = spec.layout === "domanda" ? s(4.2) : spec.layout === "primadopo" ? s(4.6) : 16 + durataTitolo(spec, stile);
-  const tCta = { centered: 6.2, list: 6.6, minimal: 6.4, parola: 7, domanda: 8.6, primadopo: 8.8 }[spec.layout] ?? 6.2;
+  const cambio = spec.layout === "domanda" ? s(4.2) : spec.layout === "primadopo" ? s(4.6) : spec.layout === "chat" ? s(5.8) : 16 + durataTitolo(spec, stile);
+  const tCta = { centered: 6.2, list: 6.6, minimal: 6.4, parola: 7, domanda: 8.6, primadopo: 8.8, app: 8.6, chat: 9.2, sondaggio: 7.4, reel: 7.6 }[spec.layout] ?? 6.2;
+  const suoni = spec.layout !== "reel"; // nel reel c'è già l'audio di Dario
   return (
     <ConFont>
       <Stile.Provider value={stile}>
@@ -355,14 +585,18 @@ export const Storia: React.FC<{ spec: StoriaSpec }> = ({ spec }) => {
           <SfondoVariabile tipo={spec.sfondo} w={1080} h={1920} t={f} />
           <Header />
           <Corpo spec={spec} stile={stile} />
-          <Sequence from={12}>
-            <Audio src={staticFile("suoni/whoosh.mp3")} volume={0.45} />
-          </Sequence>
-          <Sequence from={cambio - 2}>
-            <Audio src={staticFile("suoni/whoosh-piccolo.mp3")} volume={0.32} />
-          </Sequence>
+          {suoni && (
+            <>
+              <Sequence from={12}>
+                <Audio src={staticFile("suoni/whoosh.mp3")} volume={0.45} />
+              </Sequence>
+              <Sequence from={cambio - 2}>
+                <Audio src={staticFile("suoni/whoosh-piccolo.mp3")} volume={0.32} />
+              </Sequence>
+            </>
+          )}
           <Sequence from={s(tCta)}>
-            <Audio src={staticFile("suoni/pop.mp3")} volume={0.5} />
+            <Audio src={staticFile("suoni/pop.mp3")} volume={suoni ? 0.5 : 0.25} />
           </Sequence>
         </AbsoluteFill>
       </Stile.Provider>

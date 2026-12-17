@@ -5,7 +5,7 @@ export type Config = {
   pubblicazioneAttiva: boolean;
   fuso: string;
   post: { attivo: boolean; giorniSettimana: string[]; ora: string };
-  storie: { attivo: boolean; ogniGiorni: number; ora: string; dataPartenza: string };
+  storie: { attivo: boolean; ogniGiorni: number; ora: string; dataPartenza: string; formati?: Record<string, string> };
   reel?: { attivo: boolean; giorniSettimana: string[]; ora: string };
   anticipoGiorni: number;
   ritardoMassimoOre: number;
@@ -37,6 +37,12 @@ function parti(d: Date, fuso: string) {
 }
 
 // L'istante UTC che nel fuso corrisponde a data+ora locali.
+// Giorno della settimana (es. "lunedi") di un istante, nel fuso dato.
+export function giornoSettimana(d: Date, fuso: string) {
+  const p = parti(d, fuso);
+  return GIORNI[new Date(Date.UTC(p.y, p.m - 1, p.d)).getUTCDay()];
+}
+
 export function istanteLocale(y: number, m: number, d: number, h: number, min: number, fuso: string): Date {
   let t = Date.UTC(y, m - 1, d, h, min);
   for (let i = 0; i < 2; i++) {

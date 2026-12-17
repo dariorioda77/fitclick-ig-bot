@@ -7,6 +7,16 @@
 import { urlPubblico } from "./instagram";
 import type { Stato, Voce } from "./stato";
 
+const NOMI_FORMATO: Record<string, string> = {
+  consiglio: "Consiglio del lunedì",
+  ritrovi: "Ti ritrovi?",
+  app: "Dentro l'app",
+  reel: "Anteprima del reel",
+  chat: "La domanda del cliente",
+  sondaggio: "Tu come fai?",
+  primadopo: "Prima / Dopo",
+};
+
 const BASE = () => (process.env.CRM_URL || "https://ods-click.onrender.com").replace(/\/+$/, "");
 // Va bene anche l'indirizzo intero copiato dal CRM (".../webhook/lead?chiave=XYZ"): si prende solo la chiave.
 const chiave = () => {
@@ -45,7 +55,7 @@ function perIlCrm(v: Voce, sostituitaDa?: number) {
     quando: v.quando,
     etichetta: v.etichetta,
     stato: v.stato,
-    tema: reel ? v.tema : `${v.tema}${"titolo" in (v.spec ?? {}) ? " · " + (v.spec as { titolo: string[] }).titolo.join(" ") : ""}`,
+    tema: reel ? v.tema : `${v.formato ? NOMI_FORMATO[v.formato] ?? v.formato : v.tema}${"titolo" in (v.spec ?? {}) ? " · " + (v.spec as { titolo: string[] }).titolo.join(" ") : ""}`,
     didascalia: v.didascalia,
     anteprima: url(reel ? v.copertina : v.file),
     video: reel ? url(v.file) : "",

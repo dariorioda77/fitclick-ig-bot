@@ -7,8 +7,22 @@ telefono spenti.
 ## Cadenza attuale
 
 - **Post**: ogni martedì alle 12:00.
-- **Storie** (video animati di 12 s): ogni 2 giorni alle 12:00, a partire da sabato 12/12/2026.
-- I contenuti vengono preparati **3 giorni prima** e ti arrivano per email.
+- **Reel**: giovedì e sabato alle 12:00 (dalla cartella `reel/`).
+- **Storie** (video di 12 s): **ogni giorno** alle 12:00, ogni giorno un tipo diverso:
+
+| Giorno | Tipo | Cosa mostra |
+|---|---|---|
+| lunedì | Consiglio del lunedì | 3 consigli pratici di gestione |
+| martedì | Ti ritrovi? | un problema quotidiano del PT |
+| mercoledì | Dentro l'app | una schermata vera di FitClick (in `public/app/`, dati DEMO) |
+| giovedì | Anteprima del reel | 12 s del reel che esce quel giorno + "Guarda il reel" |
+| venerdì | La domanda del cliente | chat col cliente, poi come risponde FitClick |
+| sabato | Tu come fai? | domanda con 3 risposte: "rispondimi in DM col numero" |
+| domenica | Prima / Dopo | a mano contro FitClick + "scrivimi PROVA in DM" |
+
+  I tipi si cambiano in `bot/config.json` → `storie.formati`. Se scarti il reel del giovedì,
+  la storia che lo annuncia viene scartata da sola.
+- I contenuti vengono preparati **3 giorni prima** e li approvi dal CRM.
 
 ## Come approvi
 
@@ -42,7 +56,9 @@ Modifica `bot/config.json` (da GitHub: apri il file → matita → "Commit chang
 
 ```json
 "post":   { "attivo": true, "giorniSettimana": ["martedi"], "ora": "12:00" },
-"storie": { "attivo": true, "ogniGiorni": 2, "ora": "12:00", "dataPartenza": "2026-12-12" },
+"storie": { "attivo": true, "ogniGiorni": 1, "ora": "12:00", "dataPartenza": "2026-12-10",
+            "formati": { "lunedi": "consiglio", "martedi": "ritrovi", "mercoledi": "app", "giovedi": "reel",
+                         "venerdi": "chat", "sabato": "sondaggio", "domenica": "primadopo" } },
 "anticipoGiorni": 3
 ```
 
