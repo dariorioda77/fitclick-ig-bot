@@ -1,0 +1,41 @@
+{
+  "spec": {
+    "layout": "primadopo",
+    "sfondo": "diagonale",
+    "animazione": "sale",
+    "parolaChiave": "",
+    "confronto": {
+      "colonnaPrima": "Sul quaderno",
+      "righe": [
+        {
+          "voce": "",
+          "prima": "Misure sparse sul quaderno",
+          "conFitclick": "Peso e misure nel tempo"
+        },
+        {
+          "voce": "",
+          "prima": "Prestazioni non segnate",
+          "conFitclick": "Prestazioni sempre salvate"
+        },
+        {
+          "voce": "",
+          "prima": "Cliente senza riscontri",
+          "conFitclick": "Visibili nel suo portale"
+        }
+      ]
+    },
+    "kicker": "Consiglio pratico",
+    "titolo": [
+      "FAI VEDERE I",
+      "PROGRESSI"
+    ],
+    "paroleVerdi": [
+      "PROGRESSI"
+    ],
+    "testo": [],
+    "righe": [],
+    "nota": "Prova 14 giorni su fitclick.info",
+    "cta": "PROVA 14 GIORNI"
+  },
+  "didascalia": ""
+}

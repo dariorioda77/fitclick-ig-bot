@@ -328,7 +328,7 @@
       "tipo": "reel",
       "quando": "2026-12-17T11:00:00.000Z",
       "etichetta": "gio 17/12 ore 12:00",
-      "stato": "approvato",
+      "stato": "pubblicato",
       "tema": "Il lunedì medio di un personal trainer",
       "layout": "reel",
       "spec": {
@@ -343,7 +343,9 @@
       "versione": 1,
       "richieste": [],
       "creato": "2026-12-14T11:02:50.177Z",
-      "aggiornato": "2026-12-16T13:06:15.715Z"
+      "aggiornato": "2026-12-16T13:06:15.715Z",
+      "igMediaId": "18112196504341287",
+      "permalink": "https://www.instagram.com/reel/DhDCTC9Oq9v/"
     },
     {
       "id": "S20261218-138m",
@@ -405,6 +407,59 @@
       "richieste": [],
       "creato": "2026-12-16T11:06:07.305Z",
       "aggiornato": "2026-12-16T11:36:35.454Z"
+    },
+    {
+      "id": "S20261220-vpr3",
+      "tipo": "storia",
+      "quando": "2026-12-20T11:00:00.000Z",
+      "etichetta": "dom 20/12 ore 12:00",
+      "stato": "in_attesa",
+      "tema": "consiglio",
+      "layout": "primadopo",
+      "spec": {
+        "layout": "primadopo",
+        "sfondo": "diagonale",
+        "animazione": "sale",
+        "parolaChiave": "",
+        "confronto": {
+          "colonnaPrima": "Sul quaderno",
+          "righe": [
+            {
+              "voce": "",
+              "prima": "Misure sparse sul quaderno",
+              "conFitclick": "Peso e misure nel tempo"
+            },
+            {
+              "voce": "",
+              "prima": "Prestazioni non segnate",
+              "conFitclick": "Prestazioni sempre salvate"
+            },
+            {
+              "voce": "",
+              "prima": "Cliente senza riscontri",
+              "conFitclick": "Visibili nel suo portale"
+            }
+          ]
+        },
+        "kicker": "Consiglio pratico",
+        "titolo": [
+          "FAI VEDERE I",
+          "PROGRESSI"
+        ],
+        "paroleVerdi": [
+          "PROGRESSI"
+        ],
+        "testo": [],
+        "righe": [],
+        "nota": "Prova 14 giorni su fitclick.info",
+        "cta": "PROVA 14 GIORNI"
+      },
+      "didascalia": "",
+      "file": "coda/S20261220-vpr3/storia.mp4",
+      "versione": 1,
+      "richieste": [],
+      "creato": "2026-12-17T11:09:40.329Z",
+      "aggiornato": "2026-12-17T11:09:40.329Z"
     }
   ],
   "risposteLette": [
@@ -420,7 +475,7 @@
   ],
   "contatori": {
     "post": 1,
-    "storia": 6,
+    "storia": 7,
     "reel": 4
   }
 }
