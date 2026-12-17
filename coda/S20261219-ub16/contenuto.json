@@ -1,0 +1,28 @@
+{
+  "spec": {
+    "layout": "sondaggio",
+    "sfondo": "griglia",
+    "animazione": "tendina",
+    "parolaChiave": "",
+    "confronto": null,
+    "kicker": "Tu come fai?",
+    "titolo": [
+      "I CREDITI DEI",
+      "CLIENTI DOVE",
+      "LI SEGNI?"
+    ],
+    "paroleVerdi": [
+      "CREDITI"
+    ],
+    "testo": [],
+    "righe": [],
+    "nota": "Scrivimi solo il numero",
+    "cta": "RISPONDIMI IN DM",
+    "opzioni": [
+      "Su un quaderno",
+      "Su un foglio Excel",
+      "Me li ricordo a mente"
+    ]
+  },
+  "didascalia": ""
+}

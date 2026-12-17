@@ -413,7 +413,7 @@
       "tipo": "storia",
       "quando": "2026-12-20T11:00:00.000Z",
       "etichetta": "dom 20/12 ore 12:00",
-      "stato": "in_attesa",
+      "stato": "approvato",
       "tema": "consiglio",
       "layout": "primadopo",
       "spec": {
@@ -459,7 +459,48 @@
       "versione": 1,
       "richieste": [],
       "creato": "2026-12-17T11:09:40.329Z",
-      "aggiornato": "2026-12-17T11:09:40.329Z"
+      "aggiornato": "2026-12-17T13:57:40.349Z"
+    },
+    {
+      "id": "S20261219-ub16",
+      "tipo": "storia",
+      "quando": "2026-12-19T11:00:00.000Z",
+      "etichetta": "sab 19/12 ore 12:00",
+      "stato": "in_attesa",
+      "tema": "sondaggio",
+      "layout": "sondaggio",
+      "spec": {
+        "layout": "sondaggio",
+        "sfondo": "griglia",
+        "animazione": "tendina",
+        "parolaChiave": "",
+        "confronto": null,
+        "kicker": "Tu come fai?",
+        "titolo": [
+          "I CREDITI DEI",
+          "CLIENTI DOVE",
+          "LI SEGNI?"
+        ],
+        "paroleVerdi": [
+          "CREDITI"
+        ],
+        "testo": [],
+        "righe": [],
+        "nota": "Scrivimi solo il numero",
+        "cta": "RISPONDIMI IN DM",
+        "opzioni": [
+          "Su un quaderno",
+          "Su un foglio Excel",
+          "Me li ricordo a mente"
+        ]
+      },
+      "didascalia": "",
+      "file": "coda/S20261219-ub16/storia.mp4",
+      "formato": "sondaggio",
+      "versione": 1,
+      "richieste": [],
+      "creato": "2026-12-17T13:58:25.035Z",
+      "aggiornato": "2026-12-17T13:58:25.035Z"
     }
   ],
   "risposteLette": [
@@ -471,11 +512,12 @@
     "<CAJ9R3sPVt+kEshdvsZ1SANY80_ubwQGP5oJbX8_08vnUaTfjHA@mail.gmail.com>",
     "<CAJ9R3sNfn04BMw_y1m9cD2Rtk8rGQi1Msu=djw5HVjhOL+9tZA@mail.gmail.com>",
     "<CAJ9R3sN3dXu2fk1pOkG=T7_Rj2KPKVSHNa7QLE7OS4F4Zsmd5A@mail.gmail.com>",
-    "crm:R20261217-2uvr:1:2026-12-16T13:49:18+01:00"
+    "crm:R20261217-2uvr:1:2026-12-16T13:49:18+01:00",
+    "crm:S20261220-vpr3:1:2026-12-17T14:39:49+01:00"
   ],
   "contatori": {
     "post": 1,
-    "storia": 7,
+    "storia": 8,
     "reel": 4
   }
 }
