@@ -1,0 +1,35 @@
+{
+  "spec": {
+    "layout": "list",
+    "sfondo": "cornice",
+    "animazione": "parola",
+    "parolaChiave": "",
+    "confronto": null,
+    "kicker": "Consiglio del lunedì",
+    "titolo": [
+      "REGOLE CHIARE",
+      "MENO DISDETTE"
+    ],
+    "paroleVerdi": [
+      "DISDETTE"
+    ],
+    "testo": [],
+    "righe": [
+      {
+        "titolo": "SCRIVI LA REGOLA",
+        "descrizione": "Fissa entro quando si può disdire"
+      },
+      {
+        "titolo": "CONDIVIDILA SUBITO",
+        "descrizione": "Mettila per iscritto al primo incontro"
+      },
+      {
+        "titolo": "APPLICALA SEMPRE",
+        "descrizione": "Uguale per tutti, senza eccezioni"
+      }
+    ],
+    "nota": "Promemoria automatici con FitClick",
+    "cta": "PROVA 14 GIORNI"
+  },
+  "didascalia": ""
+}

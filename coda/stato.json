@@ -352,7 +352,7 @@
       "tipo": "storia",
       "quando": "2026-12-18T11:00:00.000Z",
       "etichetta": "ven 18/12 ore 12:00",
-      "stato": "approvato",
+      "stato": "pubblicato",
       "tema": "soluzione",
       "layout": "minimal",
       "spec": {
@@ -384,7 +384,9 @@
       "versione": 1,
       "richieste": [],
       "creato": "2026-12-15T11:04:55.106Z",
-      "aggiornato": "2026-12-15T11:34:05.118Z"
+      "aggiornato": "2026-12-15T11:34:05.118Z",
+      "igMediaId": "18134183087479086",
+      "permalink": "https://www.instagram.com/stories/fitclick_ita/4054820102550548670"
     },
     {
       "id": "R20261219-axc7",
@@ -501,6 +503,54 @@
       "richieste": [],
       "creato": "2026-12-17T13:58:25.035Z",
       "aggiornato": "2026-12-17T23:39:24.272Z"
+    },
+    {
+      "id": "S20261221-fta1",
+      "tipo": "storia",
+      "quando": "2026-12-21T11:00:00.000Z",
+      "etichetta": "lun 21/12 ore 12:00",
+      "stato": "in_attesa",
+      "tema": "consiglio",
+      "layout": "list",
+      "spec": {
+        "layout": "list",
+        "sfondo": "cornice",
+        "animazione": "parola",
+        "parolaChiave": "",
+        "confronto": null,
+        "kicker": "Consiglio del lunedì",
+        "titolo": [
+          "REGOLE CHIARE",
+          "MENO DISDETTE"
+        ],
+        "paroleVerdi": [
+          "DISDETTE"
+        ],
+        "testo": [],
+        "righe": [
+          {
+            "titolo": "SCRIVI LA REGOLA",
+            "descrizione": "Fissa entro quando si può disdire"
+          },
+          {
+            "titolo": "CONDIVIDILA SUBITO",
+            "descrizione": "Mettila per iscritto al primo incontro"
+          },
+          {
+            "titolo": "APPLICALA SEMPRE",
+            "descrizione": "Uguale per tutti, senza eccezioni"
+          }
+        ],
+        "nota": "Promemoria automatici con FitClick",
+        "cta": "PROVA 14 GIORNI"
+      },
+      "didascalia": "",
+      "file": "coda/S20261221-fta1/storia.mp4",
+      "formato": "consiglio",
+      "versione": 1,
+      "richieste": [],
+      "creato": "2026-12-18T11:11:57.887Z",
+      "aggiornato": "2026-12-18T11:11:57.887Z"
     }
   ],
   "risposteLette": [
@@ -518,7 +568,7 @@
   ],
   "contatori": {
     "post": 1,
-    "storia": 8,
+    "storia": 9,
     "reel": 4
   }
 }
