@@ -41,3 +41,4 @@
 | 18/12/2026, 00:39:24 | Approvato S20261219-ub16 (sab 19/12 ore 12:00) dal CRM |
 | 18/12/2026, 12:11:19 | PUBBLICATO storia S20261218-138m (ven 18/12 ore 12:00) – media 18134183087479086 – https://www.instagram.com/stories/fitclick_ita/4054820102550548670 |
 | 18/12/2026, 12:11:57 | Creato storia S20261221-fta1 per lun 21/12 ore 12:00 (formato consiglio, tema consiglio, layout list, sfondo cornice, animazione parola, versione 1): "REGOLE CHIARE MENO DISDETTE" – mandato da approvare |
+| 18/12/2026, 21:12:33 | Approvato S20261221-fta1 (lun 21/12 ore 12:00) dal CRM |
