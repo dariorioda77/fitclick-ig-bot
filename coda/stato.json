@@ -393,7 +393,7 @@
       "tipo": "reel",
       "quando": "2026-12-19T11:00:00.000Z",
       "etichetta": "sab 19/12 ore 12:00",
-      "stato": "approvato",
+      "stato": "pubblicato",
       "tema": "Perché il cliente se ne va?",
       "layout": "reel",
       "spec": {
@@ -409,7 +409,8 @@
       "richieste": [],
       "creato": "2026-12-16T11:06:07.305Z",
       "aggiornato": "2026-12-16T11:36:35.454Z",
-      "errore": "Caricamento video fallito: 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+      "igMediaId": "18660339355041363",
+      "permalink": "https://www.instagram.com/reel/DhIP6xAsDB1/"
     },
     {
       "id": "S20261220-vpr3",

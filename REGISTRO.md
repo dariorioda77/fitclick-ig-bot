@@ -46,3 +46,4 @@
 | 19/12/2026, 12:14:51 | PUBBLICATO storia S20261219-ub16 (sab 19/12 ore 12:00) – media 17896009770456857 – https://www.instagram.com/stories/fitclick_ita/4055546689878730853 |
 | 19/12/2026, 12:15:16 | Creato post P20261222-cpas per mar 22/12 ore 12:00 (tema soluzione, layout checklist, sfondo alone-basso, versione 1): "RICHIESTE DA INSTAGRAM MAI PIÙ PERSE" – mandato da approvare |
 | 19/12/2026, 12:15:41 | Creato storia S20261222-cd1f per mar 22/12 ore 12:00 (formato ritrovi, tema problema, layout parola, sfondo alone-destra, animazione tendina, versione 1): "QUANTE LEZIONI MI RIMANGONO?" – mandato da approvare |
+| 19/12/2026, 12:44:16 | PUBBLICATO reel R20261219-axc7 (sab 19/12 ore 12:00) – media 18660339355041363 – https://www.instagram.com/reel/DhIP6xAsDB1/ |
