@@ -1,0 +1,34 @@
+{
+  "spec": {
+    "layout": "checklist",
+    "sfondo": "alone-basso",
+    "parolaChiave": "",
+    "kicker": "Form Instagram",
+    "titolo": [
+      "RICHIESTE DA",
+      "INSTAGRAM",
+      "MAI PIÙ PERSE"
+    ],
+    "paroleVerdi": [
+      "PERSE"
+    ],
+    "sottotitolo": "",
+    "voci": [
+      {
+        "titolo": "LINK DEL FORM IN BIO",
+        "descrizione": "Il nuovo contatto compila il form da solo."
+      },
+      {
+        "titolo": "RICHIESTE IN DASHBOARD",
+        "descrizione": "Arrivano tutte in un unico posto, non in chat."
+      },
+      {
+        "titolo": "NESSUN DM DA CERCARE",
+        "descrizione": "Rispondi quando puoi, senza scorrere i messaggi."
+      }
+    ],
+    "confronto": null,
+    "cta": "PROVA 14 GIORNI"
+  },
+  "didascalia": "Quante richieste da Instagram si perdono tra i messaggi? Con FitClick metti il link del form nella bio. Chi è interessato lo compila da solo, quando vuole. Le richieste arrivano nella tua dashboard, tutte nello stesso posto. Tu non devi più rincorrere i DM per ricostruire chi ti ha scritto. 📩 Prova 14 giorni dal link in bio.\n\n#personaltrainer #gestionalept #instagramperpt #clientipersonaltrainer"
+}

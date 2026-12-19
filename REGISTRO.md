@@ -42,3 +42,7 @@
 | 18/12/2026, 12:11:19 | PUBBLICATO storia S20261218-138m (ven 18/12 ore 12:00) – media 18134183087479086 – https://www.instagram.com/stories/fitclick_ita/4054820102550548670 |
 | 18/12/2026, 12:11:57 | Creato storia S20261221-fta1 per lun 21/12 ore 12:00 (formato consiglio, tema consiglio, layout list, sfondo cornice, animazione parola, versione 1): "REGOLE CHIARE MENO DISDETTE" – mandato da approvare |
 | 18/12/2026, 21:12:33 | Approvato S20261221-fta1 (lun 21/12 ore 12:00) dal CRM |
+| 19/12/2026, 12:14:19 | Errore di pubblicazione R20261219-axc7: Caricamento video fallito: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} (riprovo al prossimo giro) |
+| 19/12/2026, 12:14:51 | PUBBLICATO storia S20261219-ub16 (sab 19/12 ore 12:00) – media 17896009770456857 – https://www.instagram.com/stories/fitclick_ita/4055546689878730853 |
+| 19/12/2026, 12:15:16 | Creato post P20261222-cpas per mar 22/12 ore 12:00 (tema soluzione, layout checklist, sfondo alone-basso, versione 1): "RICHIESTE DA INSTAGRAM MAI PIÙ PERSE" – mandato da approvare |
+| 19/12/2026, 12:15:41 | Creato storia S20261222-cd1f per mar 22/12 ore 12:00 (formato ritrovi, tema problema, layout parola, sfondo alone-destra, animazione tendina, versione 1): "QUANTE LEZIONI MI RIMANGONO?" – mandato da approvare |

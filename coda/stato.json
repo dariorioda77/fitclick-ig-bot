@@ -408,7 +408,8 @@
       "versione": 1,
       "richieste": [],
       "creato": "2026-12-16T11:06:07.305Z",
-      "aggiornato": "2026-12-16T11:36:35.454Z"
+      "aggiornato": "2026-12-16T11:36:35.454Z",
+      "errore": "Caricamento video fallito: 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
     },
     {
       "id": "S20261220-vpr3",
@@ -468,7 +469,7 @@
       "tipo": "storia",
       "quando": "2026-12-19T11:00:00.000Z",
       "etichetta": "sab 19/12 ore 12:00",
-      "stato": "approvato",
+      "stato": "pubblicato",
       "tema": "sondaggio",
       "layout": "sondaggio",
       "spec": {
@@ -502,7 +503,9 @@
       "versione": 1,
       "richieste": [],
       "creato": "2026-12-17T13:58:25.035Z",
-      "aggiornato": "2026-12-17T23:39:24.272Z"
+      "aggiornato": "2026-12-17T23:39:24.272Z",
+      "igMediaId": "17896009770456857",
+      "permalink": "https://www.instagram.com/stories/fitclick_ita/4055546689878730853"
     },
     {
       "id": "S20261221-fta1",
@@ -551,6 +554,90 @@
       "richieste": [],
       "creato": "2026-12-18T11:11:57.887Z",
       "aggiornato": "2026-12-18T20:12:33.027Z"
+    },
+    {
+      "id": "P20261222-cpas",
+      "tipo": "post",
+      "quando": "2026-12-22T11:00:00.000Z",
+      "etichetta": "mar 22/12 ore 12:00",
+      "stato": "in_attesa",
+      "tema": "soluzione",
+      "layout": "checklist",
+      "spec": {
+        "layout": "checklist",
+        "sfondo": "alone-basso",
+        "parolaChiave": "",
+        "kicker": "Form Instagram",
+        "titolo": [
+          "RICHIESTE DA",
+          "INSTAGRAM",
+          "MAI PIÙ PERSE"
+        ],
+        "paroleVerdi": [
+          "PERSE"
+        ],
+        "sottotitolo": "",
+        "voci": [
+          {
+            "titolo": "LINK DEL FORM IN BIO",
+            "descrizione": "Il nuovo contatto compila il form da solo."
+          },
+          {
+            "titolo": "RICHIESTE IN DASHBOARD",
+            "descrizione": "Arrivano tutte in un unico posto, non in chat."
+          },
+          {
+            "titolo": "NESSUN DM DA CERCARE",
+            "descrizione": "Rispondi quando puoi, senza scorrere i messaggi."
+          }
+        ],
+        "confronto": null,
+        "cta": "PROVA 14 GIORNI"
+      },
+      "didascalia": "Quante richieste da Instagram si perdono tra i messaggi? Con FitClick metti il link del form nella bio. Chi è interessato lo compila da solo, quando vuole. Le richieste arrivano nella tua dashboard, tutte nello stesso posto. Tu non devi più rincorrere i DM per ricostruire chi ti ha scritto. 📩 Prova 14 giorni dal link in bio.\n\n#personaltrainer #gestionalept #instagramperpt #clientipersonaltrainer",
+      "file": "coda/P20261222-cpas/post.jpg",
+      "versione": 1,
+      "richieste": [],
+      "creato": "2026-12-19T11:15:16.484Z",
+      "aggiornato": "2026-12-19T11:15:16.484Z"
+    },
+    {
+      "id": "S20261222-cd1f",
+      "tipo": "storia",
+      "quando": "2026-12-22T11:00:00.000Z",
+      "etichetta": "mar 22/12 ore 12:00",
+      "stato": "in_attesa",
+      "tema": "problema",
+      "layout": "parola",
+      "spec": {
+        "layout": "parola",
+        "sfondo": "alone-destra",
+        "animazione": "tendina",
+        "parolaChiave": "QUADERNO",
+        "confronto": null,
+        "kicker": "Ti ritrovi?",
+        "titolo": [
+          "QUANTE LEZIONI",
+          "MI RIMANGONO?"
+        ],
+        "paroleVerdi": [
+          "LEZIONI"
+        ],
+        "testo": [
+          "È sera e cerchi il quaderno",
+          "per contare i crediti."
+        ],
+        "righe": [],
+        "nota": "Con FitClick lo vede nel portale.",
+        "cta": "PROVA 14 GIORNI"
+      },
+      "didascalia": "",
+      "file": "coda/S20261222-cd1f/storia.mp4",
+      "formato": "ritrovi",
+      "versione": 1,
+      "richieste": [],
+      "creato": "2026-12-19T11:15:41.947Z",
+      "aggiornato": "2026-12-19T11:15:41.947Z"
     }
   ],
   "risposteLette": [
@@ -568,8 +655,8 @@
     "crm:S20261221-fta1:1:2026-12-18T20:59:34+01:00"
   ],
   "contatori": {
-    "post": 1,
-    "storia": 9,
+    "post": 2,
+    "storia": 10,
     "reel": 4
   }
 }

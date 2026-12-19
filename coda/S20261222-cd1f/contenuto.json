@@ -1,0 +1,25 @@
+{
+  "spec": {
+    "layout": "parola",
+    "sfondo": "alone-destra",
+    "animazione": "tendina",
+    "parolaChiave": "QUADERNO",
+    "confronto": null,
+    "kicker": "Ti ritrovi?",
+    "titolo": [
+      "QUANTE LEZIONI",
+      "MI RIMANGONO?"
+    ],
+    "paroleVerdi": [
+      "LEZIONI"
+    ],
+    "testo": [
+      "È sera e cerchi il quaderno",
+      "per contare i crediti."
+    ],
+    "righe": [],
+    "nota": "Con FitClick lo vede nel portale.",
+    "cta": "PROVA 14 GIORNI"
+  },
+  "didascalia": ""
+}
