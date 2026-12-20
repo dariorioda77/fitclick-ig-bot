@@ -417,7 +417,7 @@
       "tipo": "storia",
       "quando": "2026-12-20T11:00:00.000Z",
       "etichetta": "dom 20/12 ore 12:00",
-      "stato": "approvato",
+      "stato": "pubblicato",
       "tema": "consiglio",
       "layout": "primadopo",
       "spec": {
@@ -463,7 +463,9 @@
       "versione": 1,
       "richieste": [],
       "creato": "2026-12-17T11:09:40.329Z",
-      "aggiornato": "2026-12-17T13:57:40.349Z"
+      "aggiornato": "2026-12-17T13:57:40.349Z",
+      "igMediaId": "18041025170662867",
+      "permalink": "https://www.instagram.com/stories/fitclick_ita/4056272205359054913"
     },
     {
       "id": "S20261219-ub16",
@@ -639,6 +641,50 @@
       "richieste": [],
       "creato": "2026-12-19T11:15:41.947Z",
       "aggiornato": "2026-12-19T11:15:41.947Z"
+    },
+    {
+      "id": "S20261223-67r4",
+      "tipo": "storia",
+      "quando": "2026-12-23T11:00:00.000Z",
+      "etichetta": "mer 23/12 ore 12:00",
+      "stato": "in_attesa",
+      "tema": "funzione",
+      "layout": "app",
+      "spec": {
+        "layout": "app",
+        "sfondo": "griglia",
+        "animazione": "sale",
+        "parolaChiave": "",
+        "confronto": null,
+        "kicker": "Dentro l'app",
+        "titolo": [
+          "ISCRIZIONI",
+          "IN UN LINK"
+        ],
+        "paroleVerdi": [
+          "LINK"
+        ],
+        "testo": [
+          "Condividi il link",
+          "Si iscrive da solo",
+          "Lezioni a vista"
+        ],
+        "righe": [],
+        "nota": "Ricerca in un attimo",
+        "cta": "PROVA 14 GIORNI",
+        "schermata": {
+          "file": "app/app-clienti.png",
+          "da": 0.1,
+          "a": 0.26
+        }
+      },
+      "didascalia": "",
+      "file": "coda/S20261223-67r4/storia.mp4",
+      "formato": "app",
+      "versione": 1,
+      "richieste": [],
+      "creato": "2026-12-20T11:17:12.075Z",
+      "aggiornato": "2026-12-20T11:17:12.075Z"
     }
   ],
   "risposteLette": [
@@ -657,7 +703,7 @@
   ],
   "contatori": {
     "post": 2,
-    "storia": 10,
+    "storia": 11,
     "reel": 4
   }
 }

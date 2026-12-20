@@ -1,0 +1,31 @@
+{
+  "spec": {
+    "layout": "app",
+    "sfondo": "griglia",
+    "animazione": "sale",
+    "parolaChiave": "",
+    "confronto": null,
+    "kicker": "Dentro l'app",
+    "titolo": [
+      "ISCRIZIONI",
+      "IN UN LINK"
+    ],
+    "paroleVerdi": [
+      "LINK"
+    ],
+    "testo": [
+      "Condividi il link",
+      "Si iscrive da solo",
+      "Lezioni a vista"
+    ],
+    "righe": [],
+    "nota": "Ricerca in un attimo",
+    "cta": "PROVA 14 GIORNI",
+    "schermata": {
+      "file": "app/app-clienti.png",
+      "da": 0.1,
+      "a": 0.26
+    }
+  },
+  "didascalia": ""
+}
