@@ -49,3 +49,6 @@
 | 19/12/2026, 12:44:16 | PUBBLICATO reel R20261219-axc7 (sab 19/12 ore 12:00) – media 18660339355041363 – https://www.instagram.com/reel/DhIP6xAsDB1/ |
 | 20/12/2026, 12:16:15 | PUBBLICATO storia S20261220-vpr3 (dom 20/12 ore 12:00) – media 18041025170662867 – https://www.instagram.com/stories/fitclick_ita/4056272205359054913 |
 | 20/12/2026, 12:17:12 | Creato storia S20261223-67r4 per mer 23/12 ore 12:00 (formato app, tema funzione, layout app, sfondo griglia, animazione sale, versione 1): "ISCRIZIONI IN UN LINK" – mandato da approvare |
+| 20/12/2026, 14:15:47 | Approvato P20261222-cpas (mar 22/12 ore 12:00) dal CRM |
+| 20/12/2026, 14:15:47 | Approvato S20261222-cd1f (mar 22/12 ore 12:00) dal CRM |
+| 20/12/2026, 14:15:47 | Approvato S20261223-67r4 (mer 23/12 ore 12:00) dal CRM |

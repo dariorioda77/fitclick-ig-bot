@@ -563,7 +563,7 @@
       "tipo": "post",
       "quando": "2026-12-22T11:00:00.000Z",
       "etichetta": "mar 22/12 ore 12:00",
-      "stato": "in_attesa",
+      "stato": "approvato",
       "tema": "soluzione",
       "layout": "checklist",
       "spec": {
@@ -602,14 +602,14 @@
       "versione": 1,
       "richieste": [],
       "creato": "2026-12-19T11:15:16.484Z",
-      "aggiornato": "2026-12-19T11:15:16.484Z"
+      "aggiornato": "2026-12-20T13:15:47.296Z"
     },
     {
       "id": "S20261222-cd1f",
       "tipo": "storia",
       "quando": "2026-12-22T11:00:00.000Z",
       "etichetta": "mar 22/12 ore 12:00",
-      "stato": "in_attesa",
+      "stato": "approvato",
       "tema": "problema",
       "layout": "parola",
       "spec": {
@@ -640,14 +640,14 @@
       "versione": 1,
       "richieste": [],
       "creato": "2026-12-19T11:15:41.947Z",
-      "aggiornato": "2026-12-19T11:15:41.947Z"
+      "aggiornato": "2026-12-20T13:15:47.324Z"
     },
     {
       "id": "S20261223-67r4",
       "tipo": "storia",
       "quando": "2026-12-23T11:00:00.000Z",
       "etichetta": "mer 23/12 ore 12:00",
-      "stato": "in_attesa",
+      "stato": "approvato",
       "tema": "funzione",
       "layout": "app",
       "spec": {
@@ -684,7 +684,7 @@
       "versione": 1,
       "richieste": [],
       "creato": "2026-12-20T11:17:12.075Z",
-      "aggiornato": "2026-12-20T11:17:12.075Z"
+      "aggiornato": "2026-12-20T13:15:47.324Z"
     }
   ],
   "risposteLette": [
@@ -699,7 +699,10 @@
     "crm:R20261217-2uvr:1:2026-12-16T13:49:18+01:00",
     "crm:S20261220-vpr3:1:2026-12-17T14:39:49+01:00",
     "crm:S20261219-ub16:1:2026-12-18T00:34:35+01:00",
-    "crm:S20261221-fta1:1:2026-12-18T20:59:34+01:00"
+    "crm:S20261221-fta1:1:2026-12-18T20:59:34+01:00",
+    "crm:P20261222-cpas:1:2026-12-20T13:59:38+01:00",
+    "crm:S20261222-cd1f:1:2026-12-20T13:59:55+01:00",
+    "crm:S20261223-67r4:1:2026-12-20T13:59:51+01:00"
   ],
   "contatori": {
     "post": 2,
