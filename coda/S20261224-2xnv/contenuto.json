@@ -1,0 +1,20 @@
+{
+  "spec": {
+    "layout": "reel",
+    "sfondo": "alone-basso",
+    "animazione": "zoom",
+    "kicker": "Nuovo reel",
+    "titolo": [
+      "Dove segni i carichi dei clienti?"
+    ],
+    "paroleVerdi": [],
+    "parolaChiave": "",
+    "testo": [],
+    "righe": [],
+    "confronto": null,
+    "nota": "Lo trovi nel profilo",
+    "cta": "GUARDA IL REEL",
+    "video": "https://raw.githubusercontent.com/dariorioda77/fitclick-ig-bot/main/reel/005-carichi/video.mp4"
+  },
+  "didascalia": ""
+}

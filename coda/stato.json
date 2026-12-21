@@ -515,7 +515,7 @@
       "tipo": "storia",
       "quando": "2026-12-21T11:00:00.000Z",
       "etichetta": "lun 21/12 ore 12:00",
-      "stato": "approvato",
+      "stato": "pubblicato",
       "tema": "consiglio",
       "layout": "list",
       "spec": {
@@ -556,7 +556,9 @@
       "versione": 1,
       "richieste": [],
       "creato": "2026-12-18T11:11:57.887Z",
-      "aggiornato": "2026-12-18T20:12:33.027Z"
+      "aggiornato": "2026-12-18T20:12:33.027Z",
+      "igMediaId": "18479960431138061",
+      "permalink": "https://www.instagram.com/stories/fitclick_ita/4056998221773607518"
     },
     {
       "id": "P20261222-cpas",
@@ -685,6 +687,62 @@
       "richieste": [],
       "creato": "2026-12-20T11:17:12.075Z",
       "aggiornato": "2026-12-20T13:15:47.324Z"
+    },
+    {
+      "id": "R20261224-8r6i",
+      "tipo": "reel",
+      "quando": "2026-12-24T11:00:00.000Z",
+      "etichetta": "gio 24/12 ore 12:00",
+      "stato": "in_attesa",
+      "tema": "Dove segni i carichi dei clienti?",
+      "layout": "reel",
+      "spec": {
+        "titolo": [
+          "Dove segni i carichi dei clienti?"
+        ]
+      },
+      "didascalia": "Excel? Carta e penna? O non li segni proprio? 🤔\n\nCon FitClick segni i carichi di ogni esercizio e monitori la progressione dei tuoi clienti in un grafico chiaro.\n\nTracciare i carichi in modo professionale fa la differenza, per te e per il cliente.\n\n👉 Prova FitClick per 14 giorni: link in bio.\n\n#personaltrainer #schedeallenamento #fitclick #gestionalepalestra #progressione",
+      "file": "reel/005-carichi/video.mp4",
+      "copertina": "reel/005-carichi/copertina.jpg",
+      "cartellaReel": "reel/005-carichi",
+      "versione": 1,
+      "richieste": [],
+      "creato": "2026-12-21T11:18:47.941Z",
+      "aggiornato": "2026-12-21T11:18:47.941Z"
+    },
+    {
+      "id": "S20261224-2xnv",
+      "tipo": "storia",
+      "quando": "2026-12-24T11:00:00.000Z",
+      "etichetta": "gio 24/12 ore 12:00",
+      "stato": "in_attesa",
+      "tema": "reel",
+      "layout": "reel",
+      "spec": {
+        "layout": "reel",
+        "sfondo": "alone-basso",
+        "animazione": "zoom",
+        "kicker": "Nuovo reel",
+        "titolo": [
+          "Dove segni i carichi dei clienti?"
+        ],
+        "paroleVerdi": [],
+        "parolaChiave": "",
+        "testo": [],
+        "righe": [],
+        "confronto": null,
+        "nota": "Lo trovi nel profilo",
+        "cta": "GUARDA IL REEL",
+        "video": "https://raw.githubusercontent.com/dariorioda77/fitclick-ig-bot/main/reel/005-carichi/video.mp4"
+      },
+      "didascalia": "",
+      "file": "coda/S20261224-2xnv/storia.mp4",
+      "formato": "reel",
+      "cartellaReel": "reel/005-carichi",
+      "versione": 1,
+      "richieste": [],
+      "creato": "2026-12-21T11:19:31.562Z",
+      "aggiornato": "2026-12-21T11:19:31.562Z"
     }
   ],
   "risposteLette": [
@@ -706,7 +764,7 @@
   ],
   "contatori": {
     "post": 2,
-    "storia": 11,
-    "reel": 4
+    "storia": 12,
+    "reel": 5
   }
 }
