@@ -62,3 +62,4 @@
 | 22/12/2026, 12:22:22 | Creato storia S20261225-0n9f per ven 25/12 ore 12:00 (formato chat, tema soluzione, layout chat, sfondo alone-destra, animazione tendina, versione 1): "I CREDITI LI VEDE DA SOLO" – mandato da approvare |
 | 22/12/2026, 13:21:21 | Rifaccio S20261225-0n9f con la richiesta: "cambia contnent, sempre crediti di lezioni parli" |
 | 22/12/2026, 13:22:01 | Creato storia S20261225-001w per ven 25/12 ore 12:00 (formato chat, tema soluzione, layout chat, sfondo alone-destra, animazione tendina, versione 2): "CREDITI GIÀ AGGIORNATI" – mandato da approvare |
+| 22/12/2026, 15:22:03 | Approvato S20261225-001w (ven 25/12 ore 12:00) dal CRM |
