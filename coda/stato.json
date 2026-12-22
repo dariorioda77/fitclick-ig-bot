@@ -693,7 +693,7 @@
       "tipo": "reel",
       "quando": "2026-12-24T11:00:00.000Z",
       "etichetta": "gio 24/12 ore 12:00",
-      "stato": "in_attesa",
+      "stato": "approvato",
       "tema": "Dove segni i carichi dei clienti?",
       "layout": "reel",
       "spec": {
@@ -708,14 +708,14 @@
       "versione": 1,
       "richieste": [],
       "creato": "2026-12-21T11:18:47.941Z",
-      "aggiornato": "2026-12-21T11:18:47.941Z"
+      "aggiornato": "2026-12-22T09:20:38.611Z"
     },
     {
       "id": "S20261224-2xnv",
       "tipo": "storia",
       "quando": "2026-12-24T11:00:00.000Z",
       "etichetta": "gio 24/12 ore 12:00",
-      "stato": "in_attesa",
+      "stato": "approvato",
       "tema": "reel",
       "layout": "reel",
       "spec": {
@@ -742,7 +742,7 @@
       "versione": 1,
       "richieste": [],
       "creato": "2026-12-21T11:19:31.562Z",
-      "aggiornato": "2026-12-21T11:19:31.562Z"
+      "aggiornato": "2026-12-22T09:20:38.635Z"
     }
   ],
   "risposteLette": [
@@ -760,7 +760,9 @@
     "crm:S20261221-fta1:1:2026-12-18T20:59:34+01:00",
     "crm:P20261222-cpas:1:2026-12-20T13:59:38+01:00",
     "crm:S20261222-cd1f:1:2026-12-20T13:59:55+01:00",
-    "crm:S20261223-67r4:1:2026-12-20T13:59:51+01:00"
+    "crm:S20261223-67r4:1:2026-12-20T13:59:51+01:00",
+    "crm:R20261224-8r6i:1:2026-12-22T10:03:27+01:00",
+    "crm:S20261224-2xnv:1:2026-12-22T10:03:25+01:00"
   ],
   "contatori": {
     "post": 2,

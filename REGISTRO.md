@@ -55,3 +55,5 @@
 | 21/12/2026, 12:18:47 | PUBBLICATO storia S20261221-fta1 (lun 21/12 ore 12:00) – media 18479960431138061 – https://www.instagram.com/stories/fitclick_ita/4056998221773607518 |
 | 21/12/2026, 12:18:47 | Preparato reel R20261224-8r6i per gio 24/12 ore 12:00: "Dove segni i carichi dei clienti?" (reel/005-carichi, versione 1) – mandato da approvare |
 | 21/12/2026, 12:19:31 | Creato storia S20261224-2xnv per gio 24/12 ore 12:00 (formato reel, tema reel, layout reel, sfondo alone-basso, animazione zoom, versione 1): "Dove segni i carichi dei clienti?" – mandato da approvare |
+| 22/12/2026, 10:20:38 | Approvato R20261224-8r6i (gio 24/12 ore 12:00) dal CRM |
+| 22/12/2026, 10:20:38 | Approvato S20261224-2xnv (gio 24/12 ore 12:00) dal CRM |
