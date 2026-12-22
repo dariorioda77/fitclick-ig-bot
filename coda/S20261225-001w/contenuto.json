@@ -1,0 +1,40 @@
+{
+  "spec": {
+    "layout": "chat",
+    "sfondo": "alone-destra",
+    "animazione": "tendina",
+    "parolaChiave": "",
+    "confronto": null,
+    "kicker": "Il cliente ti scrive",
+    "titolo": [
+      "CREDITI GIÀ",
+      "AGGIORNATI"
+    ],
+    "paroleVerdi": [
+      "AGGIORNATI"
+    ],
+    "testo": [
+      "Si scalano a ogni prenotazione.",
+      "Il cliente li vede nel portale."
+    ],
+    "righe": [],
+    "nota": "Tu non devi più ricontrollare.",
+    "cta": "PROVA 14 GIORNI",
+    "messaggi": [
+      {
+        "da": "cliente",
+        "testo": "ciao scusa l'orario"
+      },
+      {
+        "da": "cliente",
+        "testo": "mi hai segnato la lezione di martedì?"
+      },
+      {
+        "da": "cliente",
+        "testo": "non ricordo se ho ancora crediti"
+      }
+    ],
+    "ora": "22:47"
+  },
+  "didascalia": ""
+}
