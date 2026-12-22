@@ -565,7 +565,7 @@
       "tipo": "post",
       "quando": "2026-12-22T11:00:00.000Z",
       "etichetta": "mar 22/12 ore 12:00",
-      "stato": "approvato",
+      "stato": "pubblicato",
       "tema": "soluzione",
       "layout": "checklist",
       "spec": {
@@ -604,14 +604,16 @@
       "versione": 1,
       "richieste": [],
       "creato": "2026-12-19T11:15:16.484Z",
-      "aggiornato": "2026-12-20T13:15:47.296Z"
+      "aggiornato": "2026-12-20T13:15:47.296Z",
+      "igMediaId": "18426749764158783",
+      "permalink": "https://www.instagram.com/p/DhP7uFQmsvx/"
     },
     {
       "id": "S20261222-cd1f",
       "tipo": "storia",
       "quando": "2026-12-22T11:00:00.000Z",
       "etichetta": "mar 22/12 ore 12:00",
-      "stato": "approvato",
+      "stato": "pubblicato",
       "tema": "problema",
       "layout": "parola",
       "spec": {
@@ -642,7 +644,9 @@
       "versione": 1,
       "richieste": [],
       "creato": "2026-12-19T11:15:41.947Z",
-      "aggiornato": "2026-12-20T13:15:47.324Z"
+      "aggiornato": "2026-12-20T13:15:47.324Z",
+      "igMediaId": "18077573516619745",
+      "permalink": "https://www.instagram.com/stories/fitclick_ita/4057724561020430307"
     },
     {
       "id": "S20261223-67r4",
@@ -743,6 +747,59 @@
       "richieste": [],
       "creato": "2026-12-21T11:19:31.562Z",
       "aggiornato": "2026-12-22T09:20:38.635Z"
+    },
+    {
+      "id": "S20261225-0n9f",
+      "tipo": "storia",
+      "quando": "2026-12-25T11:00:00.000Z",
+      "etichetta": "ven 25/12 ore 12:00",
+      "stato": "in_attesa",
+      "tema": "soluzione",
+      "layout": "chat",
+      "spec": {
+        "layout": "chat",
+        "sfondo": "alone-destra",
+        "animazione": "tendina",
+        "parolaChiave": "",
+        "confronto": null,
+        "kicker": "Il cliente ti scrive",
+        "titolo": [
+          "I CREDITI LI",
+          "VEDE DA SOLO"
+        ],
+        "paroleVerdi": [
+          "SOLO"
+        ],
+        "testo": [
+          "Li trova nel suo portale.",
+          "Si scalano a ogni prenotazione."
+        ],
+        "righe": [],
+        "nota": "Tu non devi più contare a mano.",
+        "cta": "PROVA 14 GIORNI",
+        "messaggi": [
+          {
+            "da": "cliente",
+            "testo": "ciao scusa l'orario"
+          },
+          {
+            "da": "cliente",
+            "testo": "quante lezioni mi rimangono?"
+          },
+          {
+            "da": "cliente",
+            "testo": "così se serve rinnovo il pacchetto"
+          }
+        ],
+        "ora": "22:47"
+      },
+      "didascalia": "",
+      "file": "coda/S20261225-0n9f/storia.mp4",
+      "formato": "chat",
+      "versione": 1,
+      "richieste": [],
+      "creato": "2026-12-22T11:22:22.432Z",
+      "aggiornato": "2026-12-22T11:22:22.432Z"
     }
   ],
   "risposteLette": [
@@ -766,7 +823,7 @@
   ],
   "contatori": {
     "post": 2,
-    "storia": 12,
+    "storia": 13,
     "reel": 5
   }
 }

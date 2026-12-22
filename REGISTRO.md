@@ -57,3 +57,6 @@
 | 21/12/2026, 12:19:31 | Creato storia S20261224-2xnv per gio 24/12 ore 12:00 (formato reel, tema reel, layout reel, sfondo alone-basso, animazione zoom, versione 1): "Dove segni i carichi dei clienti?" – mandato da approvare |
 | 22/12/2026, 10:20:38 | Approvato R20261224-8r6i (gio 24/12 ore 12:00) dal CRM |
 | 22/12/2026, 10:20:38 | Approvato S20261224-2xnv (gio 24/12 ore 12:00) dal CRM |
+| 22/12/2026, 12:21:21 | PUBBLICATO post P20261222-cpas (mar 22/12 ore 12:00) – media 18426749764158783 – https://www.instagram.com/p/DhP7uFQmsvx/ |
+| 22/12/2026, 12:21:52 | PUBBLICATO storia S20261222-cd1f (mar 22/12 ore 12:00) – media 18077573516619745 – https://www.instagram.com/stories/fitclick_ita/4057724561020430307 |
+| 22/12/2026, 12:22:22 | Creato storia S20261225-0n9f per ven 25/12 ore 12:00 (formato chat, tema soluzione, layout chat, sfondo alone-destra, animazione tendina, versione 1): "I CREDITI LI VEDE DA SOLO" – mandato da approvare |

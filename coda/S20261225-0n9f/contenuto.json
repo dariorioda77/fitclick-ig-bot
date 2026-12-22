@@ -1,0 +1,40 @@
+{
+  "spec": {
+    "layout": "chat",
+    "sfondo": "alone-destra",
+    "animazione": "tendina",
+    "parolaChiave": "",
+    "confronto": null,
+    "kicker": "Il cliente ti scrive",
+    "titolo": [
+      "I CREDITI LI",
+      "VEDE DA SOLO"
+    ],
+    "paroleVerdi": [
+      "SOLO"
+    ],
+    "testo": [
+      "Li trova nel suo portale.",
+      "Si scalano a ogni prenotazione."
+    ],
+    "righe": [],
+    "nota": "Tu non devi più contare a mano.",
+    "cta": "PROVA 14 GIORNI",
+    "messaggi": [
+      {
+        "da": "cliente",
+        "testo": "ciao scusa l'orario"
+      },
+      {
+        "da": "cliente",
+        "testo": "quante lezioni mi rimangono?"
+      },
+      {
+        "da": "cliente",
+        "testo": "così se serve rinnovo il pacchetto"
+      }
+    ],
+    "ora": "22:47"
+  },
+  "didascalia": ""
+}
