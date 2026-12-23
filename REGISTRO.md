@@ -66,3 +66,5 @@
 | 23/12/2026, 12:24:03 | PUBBLICATO storia S20261223-67r4 (mer 23/12 ore 12:00) – media 17889151302524281 – https://www.instagram.com/stories/fitclick_ita/4058450422374991457 |
 | 23/12/2026, 12:24:03 | Preparato reel R20261226-il7r per sab 26/12 ore 12:00: "Aspetti che i clienti arrivino da soli?" (reel/006-guida, versione 1) – mandato da approvare |
 | 23/12/2026, 12:24:37 | Creato storia S20261226-jknu per sab 26/12 ore 12:00 (formato sondaggio, tema sondaggio, layout sondaggio, sfondo cornice, animazione zoom, versione 1): "LE SCHEDE COME LE MANDI AI CLIENTI?" – mandato da approvare |
+| 23/12/2026, 12:53:18 | Approvato R20261226-il7r (sab 26/12 ore 12:00) dal CRM |
+| 23/12/2026, 12:53:18 | Approvato S20261226-jknu (sab 26/12 ore 12:00) dal CRM |
