@@ -63,3 +63,6 @@
 | 22/12/2026, 13:21:21 | Rifaccio S20261225-0n9f con la richiesta: "cambia contnent, sempre crediti di lezioni parli" |
 | 22/12/2026, 13:22:01 | Creato storia S20261225-001w per ven 25/12 ore 12:00 (formato chat, tema soluzione, layout chat, sfondo alone-destra, animazione tendina, versione 2): "CREDITI GIÀ AGGIORNATI" – mandato da approvare |
 | 22/12/2026, 15:22:03 | Approvato S20261225-001w (ven 25/12 ore 12:00) dal CRM |
+| 23/12/2026, 12:24:03 | PUBBLICATO storia S20261223-67r4 (mer 23/12 ore 12:00) – media 17889151302524281 – https://www.instagram.com/stories/fitclick_ita/4058450422374991457 |
+| 23/12/2026, 12:24:03 | Preparato reel R20261226-il7r per sab 26/12 ore 12:00: "Aspetti che i clienti arrivino da soli?" (reel/006-guida, versione 1) – mandato da approvare |
+| 23/12/2026, 12:24:37 | Creato storia S20261226-jknu per sab 26/12 ore 12:00 (formato sondaggio, tema sondaggio, layout sondaggio, sfondo cornice, animazione zoom, versione 1): "LE SCHEDE COME LE MANDI AI CLIENTI?" – mandato da approvare |

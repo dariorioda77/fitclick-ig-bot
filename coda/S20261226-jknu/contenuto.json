@@ -1,0 +1,28 @@
+{
+  "spec": {
+    "layout": "sondaggio",
+    "sfondo": "cornice",
+    "animazione": "zoom",
+    "parolaChiave": "",
+    "confronto": null,
+    "kicker": "Tu come fai?",
+    "titolo": [
+      "LE SCHEDE COME",
+      "LE MANDI AI",
+      "CLIENTI?"
+    ],
+    "paroleVerdi": [
+      "SCHEDE"
+    ],
+    "testo": [],
+    "righe": [],
+    "nota": "Scrivimi solo il numero",
+    "cta": "RISPONDIMI IN DM",
+    "opzioni": [
+      "PDF in chat WhatsApp",
+      "Foglio stampato",
+      "Le spiego in sala"
+    ]
+  },
+  "didascalia": ""
+}
