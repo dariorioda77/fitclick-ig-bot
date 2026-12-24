@@ -68,3 +68,6 @@
 | 23/12/2026, 12:24:37 | Creato storia S20261226-jknu per sab 26/12 ore 12:00 (formato sondaggio, tema sondaggio, layout sondaggio, sfondo cornice, animazione zoom, versione 1): "LE SCHEDE COME LE MANDI AI CLIENTI?" – mandato da approvare |
 | 23/12/2026, 12:53:18 | Approvato R20261226-il7r (sab 26/12 ore 12:00) dal CRM |
 | 23/12/2026, 12:53:18 | Approvato S20261226-jknu (sab 26/12 ore 12:00) dal CRM |
+| 24/12/2026, 12:26:28 | Errore di pubblicazione R20261224-8r6i: Caricamento video fallito: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} (riprovo al prossimo giro) |
+| 24/12/2026, 12:26:58 | PUBBLICATO storia S20261224-2xnv (gio 24/12 ore 12:00) – media 18097594223204566 – https://www.instagram.com/stories/fitclick_ita/4059176679158154213 |
+| 24/12/2026, 12:27:40 | Creato storia S20261227-hzwe per dom 27/12 ore 12:00 (formato primadopo, tema soluzione, layout primadopo, sfondo diagonale, animazione sale, versione 1): "CREDITI CHE SI SCALANO DA SOLI" – mandato da approvare |

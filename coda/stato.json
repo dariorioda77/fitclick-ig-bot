@@ -714,14 +714,15 @@
       "versione": 1,
       "richieste": [],
       "creato": "2026-12-21T11:18:47.941Z",
-      "aggiornato": "2026-12-22T09:20:38.611Z"
+      "aggiornato": "2026-12-22T09:20:38.611Z",
+      "errore": "Caricamento video fallito: 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
     },
     {
       "id": "S20261224-2xnv",
       "tipo": "storia",
       "quando": "2026-12-24T11:00:00.000Z",
       "etichetta": "gio 24/12 ore 12:00",
-      "stato": "approvato",
+      "stato": "pubblicato",
       "tema": "reel",
       "layout": "reel",
       "spec": {
@@ -748,7 +749,9 @@
       "versione": 1,
       "richieste": [],
       "creato": "2026-12-21T11:19:31.562Z",
-      "aggiornato": "2026-12-22T09:20:38.635Z"
+      "aggiornato": "2026-12-22T09:20:38.635Z",
+      "igMediaId": "18097594223204566",
+      "permalink": "https://www.instagram.com/stories/fitclick_ita/4059176679158154213"
     },
     {
       "id": "S20261225-0n9f",
@@ -920,6 +923,61 @@
       "richieste": [],
       "creato": "2026-12-23T11:24:37.763Z",
       "aggiornato": "2026-12-23T11:53:18.748Z"
+    },
+    {
+      "id": "S20261227-hzwe",
+      "tipo": "storia",
+      "quando": "2026-12-27T11:00:00.000Z",
+      "etichetta": "dom 27/12 ore 12:00",
+      "stato": "in_attesa",
+      "tema": "soluzione",
+      "layout": "primadopo",
+      "spec": {
+        "layout": "primadopo",
+        "sfondo": "diagonale",
+        "animazione": "sale",
+        "parolaChiave": "",
+        "confronto": {
+          "colonnaPrima": "Su Excel",
+          "righe": [
+            {
+              "voce": "",
+              "prima": "Crediti segnati a mano",
+              "conFitclick": "Crediti scalati da soli"
+            },
+            {
+              "voce": "",
+              "prima": "Conti da rifare ogni mese",
+              "conFitclick": "A ogni prenotazione"
+            },
+            {
+              "voce": "",
+              "prima": "Il cliente chiede a te",
+              "conFitclick": "Saldo visibile nel portale"
+            }
+          ]
+        },
+        "kicker": "Crediti e abbonamenti",
+        "titolo": [
+          "CREDITI CHE SI",
+          "SCALANO DA SOLI"
+        ],
+        "paroleVerdi": [
+          "DA",
+          "SOLI"
+        ],
+        "testo": [],
+        "righe": [],
+        "nota": "Scrivi PROVA in DM",
+        "cta": "SCRIVIMI PROVA IN DM"
+      },
+      "didascalia": "",
+      "file": "coda/S20261227-hzwe/storia.mp4",
+      "formato": "primadopo",
+      "versione": 1,
+      "richieste": [],
+      "creato": "2026-12-24T11:27:40.961Z",
+      "aggiornato": "2026-12-24T11:27:40.961Z"
     }
   ],
   "risposteLette": [
@@ -947,7 +1005,7 @@
   ],
   "contatori": {
     "post": 2,
-    "storia": 14,
+    "storia": 15,
     "reel": 6
   }
 }

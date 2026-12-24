@@ -1,0 +1,42 @@
+{
+  "spec": {
+    "layout": "primadopo",
+    "sfondo": "diagonale",
+    "animazione": "sale",
+    "parolaChiave": "",
+    "confronto": {
+      "colonnaPrima": "Su Excel",
+      "righe": [
+        {
+          "voce": "",
+          "prima": "Crediti segnati a mano",
+          "conFitclick": "Crediti scalati da soli"
+        },
+        {
+          "voce": "",
+          "prima": "Conti da rifare ogni mese",
+          "conFitclick": "A ogni prenotazione"
+        },
+        {
+          "voce": "",
+          "prima": "Il cliente chiede a te",
+          "conFitclick": "Saldo visibile nel portale"
+        }
+      ]
+    },
+    "kicker": "Crediti e abbonamenti",
+    "titolo": [
+      "CREDITI CHE SI",
+      "SCALANO DA SOLI"
+    ],
+    "paroleVerdi": [
+      "DA",
+      "SOLI"
+    ],
+    "testo": [],
+    "righe": [],
+    "nota": "Scrivi PROVA in DM",
+    "cta": "SCRIVIMI PROVA IN DM"
+  },
+  "didascalia": ""
+}
