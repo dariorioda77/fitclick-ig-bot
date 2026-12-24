@@ -930,7 +930,7 @@
       "tipo": "storia",
       "quando": "2026-12-27T11:00:00.000Z",
       "etichetta": "dom 27/12 ore 12:00",
-      "stato": "in_attesa",
+      "stato": "approvato",
       "tema": "soluzione",
       "layout": "primadopo",
       "spec": {
@@ -978,7 +978,7 @@
       "versione": 1,
       "richieste": [],
       "creato": "2026-12-24T11:27:40.961Z",
-      "aggiornato": "2026-12-24T11:27:40.961Z"
+      "aggiornato": "2026-12-24T13:55:57.976Z"
     }
   ],
   "risposteLette": [
@@ -1002,7 +1002,8 @@
     "crm:S20261225-0n9f:1:2026-12-22T12:59:57+01:00",
     "crm:S20261225-001w:2:2026-12-22T15:04:39+01:00",
     "crm:R20261226-il7r:1:2026-12-23T12:37:35+01:00",
-    "crm:S20261226-jknu:1:2026-12-23T12:37:34+01:00"
+    "crm:S20261226-jknu:1:2026-12-23T12:37:34+01:00",
+    "crm:S20261227-hzwe:1:2026-12-24T14:31:07+01:00"
   ],
   "contatori": {
     "post": 2,

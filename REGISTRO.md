@@ -72,3 +72,4 @@
 | 24/12/2026, 12:26:58 | PUBBLICATO storia S20261224-2xnv (gio 24/12 ore 12:00) – media 18097594223204566 – https://www.instagram.com/stories/fitclick_ita/4059176679158154213 |
 | 24/12/2026, 12:27:40 | Creato storia S20261227-hzwe per dom 27/12 ore 12:00 (formato primadopo, tema soluzione, layout primadopo, sfondo diagonale, animazione sale, versione 1): "CREDITI CHE SI SCALANO DA SOLI" – mandato da approvare |
 | 24/12/2026, 12:56:38 | PUBBLICATO reel R20261224-8r6i (gio 24/12 ore 12:00) – media 18198350689358211 – https://www.instagram.com/reel/DhVJTf_qXzI/ |
+| 24/12/2026, 14:55:57 | Approvato S20261227-hzwe (dom 27/12 ore 12:00) dal CRM |
