@@ -699,7 +699,7 @@
       "tipo": "reel",
       "quando": "2026-12-24T11:00:00.000Z",
       "etichetta": "gio 24/12 ore 12:00",
-      "stato": "approvato",
+      "stato": "pubblicato",
       "tema": "Dove segni i carichi dei clienti?",
       "layout": "reel",
       "spec": {
@@ -715,7 +715,8 @@
       "richieste": [],
       "creato": "2026-12-21T11:18:47.941Z",
       "aggiornato": "2026-12-22T09:20:38.611Z",
-      "errore": "Caricamento video fallito: 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+      "igMediaId": "18198350689358211",
+      "permalink": "https://www.instagram.com/reel/DhVJTf_qXzI/"
     },
     {
       "id": "S20261224-2xnv",
