@@ -75,3 +75,4 @@
 | 24/12/2026, 14:55:57 | Approvato S20261227-hzwe (dom 27/12 ore 12:00) dal CRM |
 | 25/12/2026, 12:28:46 | PUBBLICATO storia S20261225-001w (ven 25/12 ore 12:00) – media 18479386993189903 – https://www.instagram.com/stories/fitclick_ita/4059902341530618073 |
 | 25/12/2026, 12:29:33 | Creato storia S20261228-w7pt per lun 28/12 ore 12:00 (formato consiglio, tema consiglio, layout list, sfondo alone-basso, animazione parola, versione 1): "SETTIMANA SOTTO CONTROLLO" – mandato da approvare |
+| 25/12/2026, 23:58:46 | Approvato S20261228-w7pt (lun 28/12 ore 12:00) dal CRM |
