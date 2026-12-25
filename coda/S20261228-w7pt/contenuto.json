@@ -1,0 +1,35 @@
+{
+  "spec": {
+    "layout": "list",
+    "sfondo": "alone-basso",
+    "animazione": "parola",
+    "parolaChiave": "",
+    "confronto": null,
+    "kicker": "Consiglio del lunedì",
+    "titolo": [
+      "SETTIMANA",
+      "SOTTO CONTROLLO"
+    ],
+    "paroleVerdi": [
+      "CONTROLLO"
+    ],
+    "testo": [],
+    "righe": [
+      {
+        "titolo": "BLOCCA LE PAUSE",
+        "descrizione": "Segna pause e ferie in calendario"
+      },
+      {
+        "titolo": "FISSA ORARI PRECISI",
+        "descrizione": "Offri solo le fasce che vuoi coprire"
+      },
+      {
+        "titolo": "RIVEDI OGNI SETTIMANA",
+        "descrizione": "Controlla appuntamenti e crediti"
+      }
+    ],
+    "nota": "Con FitClick è tutto in calendario",
+    "cta": "PROVA 14 GIORNI"
+  },
+  "didascalia": ""
+}

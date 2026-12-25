@@ -812,7 +812,7 @@
       "tipo": "storia",
       "quando": "2026-12-25T11:00:00.000Z",
       "etichetta": "ven 25/12 ore 12:00",
-      "stato": "approvato",
+      "stato": "pubblicato",
       "tema": "soluzione",
       "layout": "chat",
       "spec": {
@@ -860,7 +860,9 @@
         "cambia contnent, sempre crediti di lezioni parli"
       ],
       "creato": "2026-12-22T12:22:01.445Z",
-      "aggiornato": "2026-12-22T14:22:03.912Z"
+      "aggiornato": "2026-12-22T14:22:03.912Z",
+      "igMediaId": "18479386993189903",
+      "permalink": "https://www.instagram.com/stories/fitclick_ita/4059902341530618073"
     },
     {
       "id": "R20261226-il7r",
@@ -979,6 +981,54 @@
       "richieste": [],
       "creato": "2026-12-24T11:27:40.961Z",
       "aggiornato": "2026-12-24T13:55:57.976Z"
+    },
+    {
+      "id": "S20261228-w7pt",
+      "tipo": "storia",
+      "quando": "2026-12-28T11:00:00.000Z",
+      "etichetta": "lun 28/12 ore 12:00",
+      "stato": "in_attesa",
+      "tema": "consiglio",
+      "layout": "list",
+      "spec": {
+        "layout": "list",
+        "sfondo": "alone-basso",
+        "animazione": "parola",
+        "parolaChiave": "",
+        "confronto": null,
+        "kicker": "Consiglio del lunedì",
+        "titolo": [
+          "SETTIMANA",
+          "SOTTO CONTROLLO"
+        ],
+        "paroleVerdi": [
+          "CONTROLLO"
+        ],
+        "testo": [],
+        "righe": [
+          {
+            "titolo": "BLOCCA LE PAUSE",
+            "descrizione": "Segna pause e ferie in calendario"
+          },
+          {
+            "titolo": "FISSA ORARI PRECISI",
+            "descrizione": "Offri solo le fasce che vuoi coprire"
+          },
+          {
+            "titolo": "RIVEDI OGNI SETTIMANA",
+            "descrizione": "Controlla appuntamenti e crediti"
+          }
+        ],
+        "nota": "Con FitClick è tutto in calendario",
+        "cta": "PROVA 14 GIORNI"
+      },
+      "didascalia": "",
+      "file": "coda/S20261228-w7pt/storia.mp4",
+      "formato": "consiglio",
+      "versione": 1,
+      "richieste": [],
+      "creato": "2026-12-25T11:29:33.959Z",
+      "aggiornato": "2026-12-25T11:29:33.959Z"
     }
   ],
   "risposteLette": [
@@ -1007,7 +1057,7 @@
   ],
   "contatori": {
     "post": 2,
-    "storia": 15,
+    "storia": 16,
     "reel": 6
   }
 }
