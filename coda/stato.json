@@ -869,7 +869,7 @@
       "tipo": "reel",
       "quando": "2026-12-26T11:00:00.000Z",
       "etichetta": "sab 26/12 ore 12:00",
-      "stato": "approvato",
+      "stato": "pubblicato",
       "tema": "Aspetti che i clienti arrivino da soli?",
       "layout": "reel",
       "spec": {
@@ -885,7 +885,8 @@
       "richieste": [],
       "creato": "2026-12-23T11:24:03.971Z",
       "aggiornato": "2026-12-23T11:53:18.738Z",
-      "errore": "Caricamento video fallito: 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+      "igMediaId": "17896681119620948",
+      "permalink": "https://www.instagram.com/reel/Dhakhk7BaRE/"
     },
     {
       "id": "S20261226-jknu",
