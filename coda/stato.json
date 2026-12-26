@@ -885,7 +885,7 @@
       "richieste": [],
       "creato": "2026-12-23T11:24:03.971Z",
       "aggiornato": "2026-12-23T11:53:18.738Z",
-      "errore": "Caricamento video fallito: 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+      "errore": "La copertina non è ancora raggiungibile (503): https://raw.githubusercontent.com/dariorioda77/fitclick-ig-bot/main/reel/006-guida/copertina.jpg"
     },
     {
       "id": "S20261226-jknu",
