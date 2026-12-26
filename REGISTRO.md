@@ -84,3 +84,4 @@
 | 26/12/2026, 13:30:25 | Errore di pubblicazione R20261226-il7r: Caricamento video fallito: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} (riprovo al prossimo giro) |
 | 26/12/2026, 14:00:41 | Errore di pubblicazione R20261226-il7r: Caricamento video fallito: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} (riprovo al prossimo giro) |
 | 26/12/2026, 14:29:59 | Errore di pubblicazione R20261226-il7r: La copertina non è ancora raggiungibile (503): https://raw.githubusercontent.com/dariorioda77/fitclick-ig-bot/main/reel/006-guida/copertina.jpg (riprovo al prossimo giro) |
+| 26/12/2026, 15:00:50 | Errore di pubblicazione R20261226-il7r: Caricamento video fallito: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} (riprovo al prossimo giro) |
