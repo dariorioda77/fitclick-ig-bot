@@ -81,3 +81,4 @@
 | 26/12/2026, 12:31:19 | Creato post P20261229-gdjd per mar 29/12 ore 12:00 (tema consiglio, layout numbered, sfondo diagonale, versione 1): "SCRIVI LE REGOLE SULLE DISDETTE" – mandato da approvare |
 | 26/12/2026, 12:31:43 | Creato storia S20261229-pdmt per mar 29/12 ore 12:00 (formato ritrovi, tema problema, layout minimal, sfondo cornice, animazione sale, versione 1): "RISPONDI A DISDETTE ANCHE DI SERA?" – mandato da approvare |
 | 26/12/2026, 13:00:33 | Errore di pubblicazione R20261226-il7r: Caricamento video fallito: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} (riprovo al prossimo giro) |
+| 26/12/2026, 13:30:25 | Errore di pubblicazione R20261226-il7r: Caricamento video fallito: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} (riprovo al prossimo giro) |
