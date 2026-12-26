@@ -884,14 +884,15 @@
       "versione": 1,
       "richieste": [],
       "creato": "2026-12-23T11:24:03.971Z",
-      "aggiornato": "2026-12-23T11:53:18.738Z"
+      "aggiornato": "2026-12-23T11:53:18.738Z",
+      "errore": "Caricamento video fallito: 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
     },
     {
       "id": "S20261226-jknu",
       "tipo": "storia",
       "quando": "2026-12-26T11:00:00.000Z",
       "etichetta": "sab 26/12 ore 12:00",
-      "stato": "approvato",
+      "stato": "pubblicato",
       "tema": "sondaggio",
       "layout": "sondaggio",
       "spec": {
@@ -925,7 +926,9 @@
       "versione": 1,
       "richieste": [],
       "creato": "2026-12-23T11:24:37.763Z",
-      "aggiornato": "2026-12-23T11:53:18.748Z"
+      "aggiornato": "2026-12-23T11:53:18.748Z",
+      "igMediaId": "18156720988652361",
+      "permalink": "https://www.instagram.com/stories/fitclick_ita/4060628171834300454"
     },
     {
       "id": "S20261227-hzwe",
@@ -1029,6 +1032,92 @@
       "richieste": [],
       "creato": "2026-12-25T11:29:33.959Z",
       "aggiornato": "2026-12-25T22:58:46.956Z"
+    },
+    {
+      "id": "P20261229-gdjd",
+      "tipo": "post",
+      "quando": "2026-12-29T11:00:00.000Z",
+      "etichetta": "mar 29/12 ore 12:00",
+      "stato": "in_attesa",
+      "tema": "consiglio",
+      "layout": "numbered",
+      "spec": {
+        "layout": "numbered",
+        "sfondo": "diagonale",
+        "parolaChiave": "",
+        "kicker": "Consiglio di gestione",
+        "titolo": [
+          "SCRIVI LE",
+          "REGOLE SULLE",
+          "DISDETTE"
+        ],
+        "paroleVerdi": [
+          "REGOLE"
+        ],
+        "sottotitolo": "Tre passi per proteggere il tuo tempo e il tuo lavoro",
+        "voci": [
+          {
+            "titolo": "FISSA UN PREAVVISO",
+            "descrizione": "Stabilisci entro quando si può spostare o disdire"
+          },
+          {
+            "titolo": "METTILA PER ISCRITTO",
+            "descrizione": "Inviala al cliente prima della prima sessione"
+          },
+          {
+            "titolo": "APPLICALA SEMPRE",
+            "descrizione": "Una regola rispettata a metà non tutela nessuno"
+          }
+        ],
+        "confronto": null,
+        "cta": "PROVA 14 GIORNI"
+      },
+      "didascalia": "Le disdette dell'ultimo minuto non sono sfortuna: sono una regola che manca. Decidi un preavviso chiaro e scrivilo nero su bianco. Comunicalo a ogni nuovo cliente prima di iniziare. Poi applicalo sempre, con tutti, senza eccezioni. Con FitClick conferme, promemoria e crediti si gestiscono in automatico. Prova 14 giorni dal link in bio.\n\n#personaltrainer #gestionalept #consigliperpt #organizzazione",
+      "file": "coda/P20261229-gdjd/post.jpg",
+      "versione": 1,
+      "richieste": [],
+      "creato": "2026-12-26T11:31:19.319Z",
+      "aggiornato": "2026-12-26T11:31:19.319Z"
+    },
+    {
+      "id": "S20261229-pdmt",
+      "tipo": "storia",
+      "quando": "2026-12-29T11:00:00.000Z",
+      "etichetta": "mar 29/12 ore 12:00",
+      "stato": "in_attesa",
+      "tema": "problema",
+      "layout": "minimal",
+      "spec": {
+        "layout": "minimal",
+        "sfondo": "cornice",
+        "animazione": "sale",
+        "parolaChiave": "",
+        "confronto": null,
+        "kicker": "Ti ritrovi?",
+        "titolo": [
+          "RISPONDI A",
+          "DISDETTE",
+          "ANCHE DI SERA?"
+        ],
+        "paroleVerdi": [
+          "DISDETTE"
+        ],
+        "testo": [
+          "Il telefono vibra a cena.",
+          "«Domani non riesco, spostiamo?»",
+          "E riapri l'agenda, di nuovo."
+        ],
+        "righe": [],
+        "nota": "Con FitClick prenotano da soli.",
+        "cta": "PROVA 14 GIORNI"
+      },
+      "didascalia": "",
+      "file": "coda/S20261229-pdmt/storia.mp4",
+      "formato": "ritrovi",
+      "versione": 1,
+      "richieste": [],
+      "creato": "2026-12-26T11:31:43.419Z",
+      "aggiornato": "2026-12-26T11:31:43.419Z"
     }
   ],
   "risposteLette": [
@@ -1057,8 +1146,8 @@
     "crm:S20261228-w7pt:1:2026-12-25T23:57:04+01:00"
   ],
   "contatori": {
-    "post": 2,
-    "storia": 16,
+    "post": 3,
+    "storia": 17,
     "reel": 6
   }
 }

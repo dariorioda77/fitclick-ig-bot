@@ -1,0 +1,34 @@
+{
+  "spec": {
+    "layout": "numbered",
+    "sfondo": "diagonale",
+    "parolaChiave": "",
+    "kicker": "Consiglio di gestione",
+    "titolo": [
+      "SCRIVI LE",
+      "REGOLE SULLE",
+      "DISDETTE"
+    ],
+    "paroleVerdi": [
+      "REGOLE"
+    ],
+    "sottotitolo": "Tre passi per proteggere il tuo tempo e il tuo lavoro",
+    "voci": [
+      {
+        "titolo": "FISSA UN PREAVVISO",
+        "descrizione": "Stabilisci entro quando si può spostare o disdire"
+      },
+      {
+        "titolo": "METTILA PER ISCRITTO",
+        "descrizione": "Inviala al cliente prima della prima sessione"
+      },
+      {
+        "titolo": "APPLICALA SEMPRE",
+        "descrizione": "Una regola rispettata a metà non tutela nessuno"
+      }
+    ],
+    "confronto": null,
+    "cta": "PROVA 14 GIORNI"
+  },
+  "didascalia": "Le disdette dell'ultimo minuto non sono sfortuna: sono una regola che manca. Decidi un preavviso chiaro e scrivilo nero su bianco. Comunicalo a ogni nuovo cliente prima di iniziare. Poi applicalo sempre, con tutti, senza eccezioni. Con FitClick conferme, promemoria e crediti si gestiscono in automatico. Prova 14 giorni dal link in bio.\n\n#personaltrainer #gestionalept #consigliperpt #organizzazione"
+}

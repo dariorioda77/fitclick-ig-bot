@@ -1,0 +1,27 @@
+{
+  "spec": {
+    "layout": "minimal",
+    "sfondo": "cornice",
+    "animazione": "sale",
+    "parolaChiave": "",
+    "confronto": null,
+    "kicker": "Ti ritrovi?",
+    "titolo": [
+      "RISPONDI A",
+      "DISDETTE",
+      "ANCHE DI SERA?"
+    ],
+    "paroleVerdi": [
+      "DISDETTE"
+    ],
+    "testo": [
+      "Il telefono vibra a cena.",
+      "«Domani non riesco, spostiamo?»",
+      "E riapri l'agenda, di nuovo."
+    ],
+    "righe": [],
+    "nota": "Con FitClick prenotano da soli.",
+    "cta": "PROVA 14 GIORNI"
+  },
+  "didascalia": ""
+}
