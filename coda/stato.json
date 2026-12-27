@@ -936,7 +936,7 @@
       "tipo": "storia",
       "quando": "2026-12-27T11:00:00.000Z",
       "etichetta": "dom 27/12 ore 12:00",
-      "stato": "approvato",
+      "stato": "pubblicato",
       "tema": "soluzione",
       "layout": "primadopo",
       "spec": {
@@ -984,7 +984,9 @@
       "versione": 1,
       "richieste": [],
       "creato": "2026-12-24T11:27:40.961Z",
-      "aggiornato": "2026-12-24T13:55:57.976Z"
+      "aggiornato": "2026-12-24T13:55:57.976Z",
+      "igMediaId": "18115287221192003",
+      "permalink": "https://www.instagram.com/stories/fitclick_ita/4061338896187061692"
     },
     {
       "id": "S20261228-w7pt",
@@ -1119,6 +1121,51 @@
       "richieste": [],
       "creato": "2026-12-26T11:31:43.419Z",
       "aggiornato": "2026-12-26T11:31:43.419Z"
+    },
+    {
+      "id": "S20261230-mwdh",
+      "tipo": "storia",
+      "quando": "2026-12-30T11:00:00.000Z",
+      "etichetta": "mer 30/12 ore 12:00",
+      "stato": "in_attesa",
+      "tema": "funzione",
+      "layout": "app",
+      "spec": {
+        "layout": "app",
+        "sfondo": "alone-destra",
+        "animazione": "parola",
+        "parolaChiave": "",
+        "confronto": null,
+        "kicker": "Dentro l'app",
+        "titolo": [
+          "SAI CHI VIENE",
+          "A OGNI LEZIONE"
+        ],
+        "paroleVerdi": [
+          "CHI",
+          "VIENE"
+        ],
+        "testo": [
+          "Settimana a vista",
+          "Chi è prenotato",
+          "Posti in chiaro"
+        ],
+        "righe": [],
+        "nota": "Si aggiorna da solo",
+        "cta": "PROVA 14 GIORNI",
+        "schermata": {
+          "file": "app/app-prenotati.png",
+          "da": 0,
+          "a": 0.25
+        }
+      },
+      "didascalia": "",
+      "file": "coda/S20261230-mwdh/storia.mp4",
+      "formato": "app",
+      "versione": 1,
+      "richieste": [],
+      "creato": "2026-12-27T11:03:26.607Z",
+      "aggiornato": "2026-12-27T11:03:26.607Z"
     }
   ],
   "risposteLette": [
@@ -1149,7 +1196,7 @@
   ],
   "contatori": {
     "post": 3,
-    "storia": 17,
+    "storia": 18,
     "reel": 6
   }
 }

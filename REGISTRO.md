@@ -87,3 +87,5 @@
 | 26/12/2026, 15:00:50 | Errore di pubblicazione R20261226-il7r: Caricamento video fallito: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} (riprovo al prossimo giro) |
 | 26/12/2026, 15:30:41 | PUBBLICATO reel R20261226-il7r (sab 26/12 ore 12:00) – media 17896681119620948 – https://www.instagram.com/reel/Dhakhk7BaRE/ |
 | 27/12/2026, 01:00:52 | Approvato P20261229-gdjd (mar 29/12 ore 12:00) dal CRM |
+| 27/12/2026, 12:02:55 | PUBBLICATO storia S20261227-hzwe (dom 27/12 ore 12:00) – media 18115287221192003 – https://www.instagram.com/stories/fitclick_ita/4061338896187061692 |
+| 27/12/2026, 12:03:26 | Creato storia S20261230-mwdh per mer 30/12 ore 12:00 (formato app, tema funzione, layout app, sfondo alone-destra, animazione parola, versione 1): "SAI CHI VIENE A OGNI LEZIONE" – mandato da approvare |

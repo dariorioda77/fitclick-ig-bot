@@ -1,0 +1,32 @@
+{
+  "spec": {
+    "layout": "app",
+    "sfondo": "alone-destra",
+    "animazione": "parola",
+    "parolaChiave": "",
+    "confronto": null,
+    "kicker": "Dentro l'app",
+    "titolo": [
+      "SAI CHI VIENE",
+      "A OGNI LEZIONE"
+    ],
+    "paroleVerdi": [
+      "CHI",
+      "VIENE"
+    ],
+    "testo": [
+      "Settimana a vista",
+      "Chi è prenotato",
+      "Posti in chiaro"
+    ],
+    "righe": [],
+    "nota": "Si aggiorna da solo",
+    "cta": "PROVA 14 GIORNI",
+    "schermata": {
+      "file": "app/app-prenotati.png",
+      "da": 0,
+      "a": 0.25
+    }
+  },
+  "didascalia": ""
+}
