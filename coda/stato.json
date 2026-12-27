@@ -1087,7 +1087,7 @@
       "tipo": "storia",
       "quando": "2026-12-29T11:00:00.000Z",
       "etichetta": "mar 29/12 ore 12:00",
-      "stato": "in_attesa",
+      "stato": "approvato",
       "tema": "problema",
       "layout": "minimal",
       "spec": {
@@ -1120,14 +1120,14 @@
       "versione": 1,
       "richieste": [],
       "creato": "2026-12-26T11:31:43.419Z",
-      "aggiornato": "2026-12-26T11:31:43.419Z"
+      "aggiornato": "2026-12-27T14:02:03.534Z"
     },
     {
       "id": "S20261230-mwdh",
       "tipo": "storia",
       "quando": "2026-12-30T11:00:00.000Z",
       "etichetta": "mer 30/12 ore 12:00",
-      "stato": "in_attesa",
+      "stato": "approvato",
       "tema": "funzione",
       "layout": "app",
       "spec": {
@@ -1165,7 +1165,7 @@
       "versione": 1,
       "richieste": [],
       "creato": "2026-12-27T11:03:26.607Z",
-      "aggiornato": "2026-12-27T11:03:26.607Z"
+      "aggiornato": "2026-12-27T14:02:03.542Z"
     }
   ],
   "risposteLette": [
@@ -1192,7 +1192,9 @@
     "crm:S20261226-jknu:1:2026-12-23T12:37:34+01:00",
     "crm:S20261227-hzwe:1:2026-12-24T14:31:07+01:00",
     "crm:S20261228-w7pt:1:2026-12-25T23:57:04+01:00",
-    "crm:P20261229-gdjd:1:2026-12-27T00:38:38+01:00"
+    "crm:P20261229-gdjd:1:2026-12-27T00:38:38+01:00",
+    "crm:S20261229-pdmt:1:2026-12-27T14:32:45+01:00",
+    "crm:S20261230-mwdh:1:2026-12-27T14:32:55+01:00"
   ],
   "contatori": {
     "post": 3,

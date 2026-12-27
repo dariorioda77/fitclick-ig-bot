@@ -89,3 +89,5 @@
 | 27/12/2026, 01:00:52 | Approvato P20261229-gdjd (mar 29/12 ore 12:00) dal CRM |
 | 27/12/2026, 12:02:55 | PUBBLICATO storia S20261227-hzwe (dom 27/12 ore 12:00) – media 18115287221192003 – https://www.instagram.com/stories/fitclick_ita/4061338896187061692 |
 | 27/12/2026, 12:03:26 | Creato storia S20261230-mwdh per mer 30/12 ore 12:00 (formato app, tema funzione, layout app, sfondo alone-destra, animazione parola, versione 1): "SAI CHI VIENE A OGNI LEZIONE" – mandato da approvare |
+| 27/12/2026, 15:02:03 | Approvato S20261229-pdmt (mar 29/12 ore 12:00) dal CRM |
+| 27/12/2026, 15:02:03 | Approvato S20261230-mwdh (mer 30/12 ore 12:00) dal CRM |
