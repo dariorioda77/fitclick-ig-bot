@@ -1174,7 +1174,7 @@
       "tipo": "reel",
       "quando": "2026-12-31T11:00:00.000Z",
       "etichetta": "gio 31/12 ore 12:00",
-      "stato": "in_attesa",
+      "stato": "approvato",
       "tema": "Quante app usi per gestire l'attività?",
       "layout": "reel",
       "spec": {
@@ -1189,14 +1189,14 @@
       "versione": 1,
       "richieste": [],
       "creato": "2026-12-28T11:05:04.435Z",
-      "aggiornato": "2026-12-28T11:05:04.435Z"
+      "aggiornato": "2026-12-28T16:04:30.466Z"
     },
     {
       "id": "S20261231-68uf",
       "tipo": "storia",
       "quando": "2026-12-31T11:00:00.000Z",
       "etichetta": "gio 31/12 ore 12:00",
-      "stato": "in_attesa",
+      "stato": "approvato",
       "tema": "reel",
       "layout": "reel",
       "spec": {
@@ -1223,7 +1223,7 @@
       "versione": 1,
       "richieste": [],
       "creato": "2026-12-28T11:05:47.841Z",
-      "aggiornato": "2026-12-28T11:05:47.841Z"
+      "aggiornato": "2026-12-28T16:04:30.480Z"
     }
   ],
   "risposteLette": [
@@ -1252,7 +1252,9 @@
     "crm:S20261228-w7pt:1:2026-12-25T23:57:04+01:00",
     "crm:P20261229-gdjd:1:2026-12-27T00:38:38+01:00",
     "crm:S20261229-pdmt:1:2026-12-27T14:32:45+01:00",
-    "crm:S20261230-mwdh:1:2026-12-27T14:32:55+01:00"
+    "crm:S20261230-mwdh:1:2026-12-27T14:32:55+01:00",
+    "crm:R20261231-6fsq:1:2026-12-28T17:00:41+01:00",
+    "crm:S20261231-68uf:1:2026-12-28T17:01:20+01:00"
   ],
   "contatori": {
     "post": 3,

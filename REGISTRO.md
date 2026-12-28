@@ -94,3 +94,5 @@
 | 28/12/2026, 12:05:03 | PUBBLICATO storia S20261228-w7pt (lun 28/12 ore 12:00) – media 17895797121620928 – https://www.instagram.com/stories/fitclick_ita/4062064712908065003 |
 | 28/12/2026, 12:05:04 | Preparato reel R20261231-6fsq per gio 31/12 ore 12:00: "Quante app usi per gestire l'attività?" (reel/007-app4, versione 1) – mandato da approvare |
 | 28/12/2026, 12:05:47 | Creato storia S20261231-68uf per gio 31/12 ore 12:00 (formato reel, tema reel, layout reel, sfondo diagonale, animazione zoom, versione 1): "Quante app usi per gestire l'attività?" – mandato da approvare |
+| 28/12/2026, 17:04:30 | Approvato R20261231-6fsq (gio 31/12 ore 12:00) dal CRM |
+| 28/12/2026, 17:04:30 | Approvato S20261231-68uf (gio 31/12 ore 12:00) dal CRM |
