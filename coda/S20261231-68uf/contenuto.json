@@ -1,0 +1,20 @@
+{
+  "spec": {
+    "layout": "reel",
+    "sfondo": "diagonale",
+    "animazione": "zoom",
+    "kicker": "Nuovo reel",
+    "titolo": [
+      "Quante app usi per gestire l'attività?"
+    ],
+    "paroleVerdi": [],
+    "parolaChiave": "",
+    "testo": [],
+    "righe": [],
+    "confronto": null,
+    "nota": "Lo trovi nel profilo",
+    "cta": "GUARDA IL REEL",
+    "video": "https://raw.githubusercontent.com/dariorioda77/fitclick-ig-bot/main/reel/007-app4/video.mp4"
+  },
+  "didascalia": ""
+}

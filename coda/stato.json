@@ -993,7 +993,7 @@
       "tipo": "storia",
       "quando": "2026-12-28T11:00:00.000Z",
       "etichetta": "lun 28/12 ore 12:00",
-      "stato": "approvato",
+      "stato": "pubblicato",
       "tema": "consiglio",
       "layout": "list",
       "spec": {
@@ -1034,7 +1034,9 @@
       "versione": 1,
       "richieste": [],
       "creato": "2026-12-25T11:29:33.959Z",
-      "aggiornato": "2026-12-25T22:58:46.956Z"
+      "aggiornato": "2026-12-25T22:58:46.956Z",
+      "igMediaId": "17895797121620928",
+      "permalink": "https://www.instagram.com/stories/fitclick_ita/4062064712908065003"
     },
     {
       "id": "P20261229-gdjd",
@@ -1166,6 +1168,62 @@
       "richieste": [],
       "creato": "2026-12-27T11:03:26.607Z",
       "aggiornato": "2026-12-27T14:02:03.542Z"
+    },
+    {
+      "id": "R20261231-6fsq",
+      "tipo": "reel",
+      "quando": "2026-12-31T11:00:00.000Z",
+      "etichetta": "gio 31/12 ore 12:00",
+      "stato": "in_attesa",
+      "tema": "Quante app usi per gestire l'attività?",
+      "layout": "reel",
+      "spec": {
+        "titolo": [
+          "Quante app usi per gestire l'attività?"
+        ]
+      },
+      "didascalia": "WhatsApp, Excel, Calendar, Note… e alla fine non trovi più niente. 🤯\n\nFitClick mette tutto in un'unica piattaforma: calendario, clienti, pacchetti, schede e pagamenti.\n\nUno strumento da professionista, per lavorare da professionista.\n\n👉 Prova FitClick per 14 giorni: link in bio.\n\n#personaltrainer #gestionalepalestra #fitclick #organizzazione #coachonline",
+      "file": "reel/007-app4/video.mp4",
+      "copertina": "reel/007-app4/copertina.jpg",
+      "cartellaReel": "reel/007-app4",
+      "versione": 1,
+      "richieste": [],
+      "creato": "2026-12-28T11:05:04.435Z",
+      "aggiornato": "2026-12-28T11:05:04.435Z"
+    },
+    {
+      "id": "S20261231-68uf",
+      "tipo": "storia",
+      "quando": "2026-12-31T11:00:00.000Z",
+      "etichetta": "gio 31/12 ore 12:00",
+      "stato": "in_attesa",
+      "tema": "reel",
+      "layout": "reel",
+      "spec": {
+        "layout": "reel",
+        "sfondo": "diagonale",
+        "animazione": "zoom",
+        "kicker": "Nuovo reel",
+        "titolo": [
+          "Quante app usi per gestire l'attività?"
+        ],
+        "paroleVerdi": [],
+        "parolaChiave": "",
+        "testo": [],
+        "righe": [],
+        "confronto": null,
+        "nota": "Lo trovi nel profilo",
+        "cta": "GUARDA IL REEL",
+        "video": "https://raw.githubusercontent.com/dariorioda77/fitclick-ig-bot/main/reel/007-app4/video.mp4"
+      },
+      "didascalia": "",
+      "file": "coda/S20261231-68uf/storia.mp4",
+      "formato": "reel",
+      "cartellaReel": "reel/007-app4",
+      "versione": 1,
+      "richieste": [],
+      "creato": "2026-12-28T11:05:47.841Z",
+      "aggiornato": "2026-12-28T11:05:47.841Z"
     }
   ],
   "risposteLette": [
@@ -1198,7 +1256,7 @@
   ],
   "contatori": {
     "post": 3,
-    "storia": 18,
-    "reel": 6
+    "storia": 19,
+    "reel": 7
   }
 }
