@@ -1043,7 +1043,7 @@
       "tipo": "post",
       "quando": "2026-12-29T11:00:00.000Z",
       "etichetta": "mar 29/12 ore 12:00",
-      "stato": "approvato",
+      "stato": "pubblicato",
       "tema": "consiglio",
       "layout": "numbered",
       "spec": {
@@ -1082,14 +1082,16 @@
       "versione": 1,
       "richieste": [],
       "creato": "2026-12-26T11:31:19.319Z",
-      "aggiornato": "2026-12-27T00:00:52.685Z"
+      "aggiornato": "2026-12-27T00:00:52.685Z",
+      "igMediaId": "17934074052186233",
+      "permalink": "https://www.instagram.com/p/Dhh7iq0hglb/"
     },
     {
       "id": "S20261229-pdmt",
       "tipo": "storia",
       "quando": "2026-12-29T11:00:00.000Z",
       "etichetta": "mar 29/12 ore 12:00",
-      "stato": "approvato",
+      "stato": "pubblicato",
       "tema": "problema",
       "layout": "minimal",
       "spec": {
@@ -1122,7 +1124,9 @@
       "versione": 1,
       "richieste": [],
       "creato": "2026-12-26T11:31:43.419Z",
-      "aggiornato": "2026-12-27T14:02:03.534Z"
+      "aggiornato": "2026-12-27T14:02:03.534Z",
+      "igMediaId": "18168930715566584",
+      "permalink": "https://www.instagram.com/stories/fitclick_ita/4062790304652851595"
     },
     {
       "id": "S20261230-mwdh",
@@ -1224,6 +1228,55 @@
       "richieste": [],
       "creato": "2026-12-28T11:05:47.841Z",
       "aggiornato": "2026-12-28T16:04:30.480Z"
+    },
+    {
+      "id": "S20270101-umpg",
+      "tipo": "storia",
+      "quando": "2027-01-01T11:00:00.000Z",
+      "etichetta": "ven 01/01 ore 12:00",
+      "stato": "in_attesa",
+      "tema": "soluzione",
+      "layout": "chat",
+      "spec": {
+        "layout": "chat",
+        "sfondo": "griglia",
+        "animazione": "tendina",
+        "parolaChiave": "",
+        "confronto": null,
+        "kicker": "Il cliente ti scrive",
+        "titolo": [
+          "LA SCHEDA",
+          "È NEL PORTALE"
+        ],
+        "paroleVerdi": [
+          "PORTALE"
+        ],
+        "testo": [
+          "Il cliente la apre quando vuole.",
+          "Tu non rimandi più PDF."
+        ],
+        "righe": [],
+        "nota": "Schede salvate nel suo portale",
+        "cta": "PROVA 14 GIORNI",
+        "messaggi": [
+          {
+            "da": "cliente",
+            "testo": "ciao scusa mi rimandi la scheda?"
+          },
+          {
+            "da": "cliente",
+            "testo": "non la trovo più nella chat"
+          }
+        ],
+        "ora": "22:47"
+      },
+      "didascalia": "",
+      "file": "coda/S20270101-umpg/storia.mp4",
+      "formato": "chat",
+      "versione": 1,
+      "richieste": [],
+      "creato": "2026-12-29T11:07:20.050Z",
+      "aggiornato": "2026-12-29T11:07:20.050Z"
     }
   ],
   "risposteLette": [
@@ -1258,7 +1311,7 @@
   ],
   "contatori": {
     "post": 3,
-    "storia": 19,
+    "storia": 20,
     "reel": 7
   }
 }

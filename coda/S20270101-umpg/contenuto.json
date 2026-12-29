@@ -1,0 +1,36 @@
+{
+  "spec": {
+    "layout": "chat",
+    "sfondo": "griglia",
+    "animazione": "tendina",
+    "parolaChiave": "",
+    "confronto": null,
+    "kicker": "Il cliente ti scrive",
+    "titolo": [
+      "LA SCHEDA",
+      "È NEL PORTALE"
+    ],
+    "paroleVerdi": [
+      "PORTALE"
+    ],
+    "testo": [
+      "Il cliente la apre quando vuole.",
+      "Tu non rimandi più PDF."
+    ],
+    "righe": [],
+    "nota": "Schede salvate nel suo portale",
+    "cta": "PROVA 14 GIORNI",
+    "messaggi": [
+      {
+        "da": "cliente",
+        "testo": "ciao scusa mi rimandi la scheda?"
+      },
+      {
+        "da": "cliente",
+        "testo": "non la trovo più nella chat"
+      }
+    ],
+    "ora": "22:47"
+  },
+  "didascalia": ""
+}

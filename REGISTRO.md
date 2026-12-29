@@ -96,3 +96,6 @@
 | 28/12/2026, 12:05:47 | Creato storia S20261231-68uf per gio 31/12 ore 12:00 (formato reel, tema reel, layout reel, sfondo diagonale, animazione zoom, versione 1): "Quante app usi per gestire l'attività?" – mandato da approvare |
 | 28/12/2026, 17:04:30 | Approvato R20261231-6fsq (gio 31/12 ore 12:00) dal CRM |
 | 28/12/2026, 17:04:30 | Approvato S20261231-68uf (gio 31/12 ore 12:00) dal CRM |
+| 29/12/2026, 12:06:05 | PUBBLICATO post P20261229-gdjd (mar 29/12 ore 12:00) – media 17934074052186233 – https://www.instagram.com/p/Dhh7iq0hglb/ |
+| 29/12/2026, 12:06:35 | PUBBLICATO storia S20261229-pdmt (mar 29/12 ore 12:00) – media 18168930715566584 – https://www.instagram.com/stories/fitclick_ita/4062790304652851595 |
+| 29/12/2026, 12:07:20 | Creato storia S20270101-umpg per ven 01/01 ore 12:00 (formato chat, tema soluzione, layout chat, sfondo griglia, animazione tendina, versione 1): "LA SCHEDA È NEL PORTALE" – mandato da approvare |
