@@ -99,3 +99,4 @@
 | 29/12/2026, 12:06:05 | PUBBLICATO post P20261229-gdjd (mar 29/12 ore 12:00) – media 17934074052186233 – https://www.instagram.com/p/Dhh7iq0hglb/ |
 | 29/12/2026, 12:06:35 | PUBBLICATO storia S20261229-pdmt (mar 29/12 ore 12:00) – media 18168930715566584 – https://www.instagram.com/stories/fitclick_ita/4062790304652851595 |
 | 29/12/2026, 12:07:20 | Creato storia S20270101-umpg per ven 01/01 ore 12:00 (formato chat, tema soluzione, layout chat, sfondo griglia, animazione tendina, versione 1): "LA SCHEDA È NEL PORTALE" – mandato da approvare |
+| 29/12/2026, 23:06:54 | Approvato S20270101-umpg (ven 01/01 ore 12:00) dal CRM |
