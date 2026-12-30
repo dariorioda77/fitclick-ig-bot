@@ -1133,7 +1133,7 @@
       "tipo": "storia",
       "quando": "2026-12-30T11:00:00.000Z",
       "etichetta": "mer 30/12 ore 12:00",
-      "stato": "approvato",
+      "stato": "pubblicato",
       "tema": "funzione",
       "layout": "app",
       "spec": {
@@ -1171,7 +1171,9 @@
       "versione": 1,
       "richieste": [],
       "creato": "2026-12-27T11:03:26.607Z",
-      "aggiornato": "2026-12-27T14:02:03.542Z"
+      "aggiornato": "2026-12-27T14:02:03.542Z",
+      "igMediaId": "18004134426111269",
+      "permalink": "https://www.instagram.com/stories/fitclick_ita/4063516274535726230"
     },
     {
       "id": "R20261231-6fsq",
@@ -1277,6 +1279,69 @@
       "richieste": [],
       "creato": "2026-12-29T11:07:20.050Z",
       "aggiornato": "2026-12-29T22:06:54.120Z"
+    },
+    {
+      "id": "R20270102-tkm0",
+      "tipo": "reel",
+      "quando": "2027-01-02T11:00:00.000Z",
+      "etichetta": "sab 02/01 ore 12:00",
+      "stato": "in_attesa",
+      "tema": "Ti sei mai dimenticato un appuntamento?",
+      "layout": "reel",
+      "spec": {
+        "titolo": [
+          "Ti sei mai dimenticato un appuntamento?"
+        ]
+      },
+      "didascalia": "Il cliente fuori dalla palestra e tu non ci sei. Capita, ma non deve capitare. 😬\n\nCon FitClick hai il calendario aggiornato in tempo reale e i clienti ricevono un promemoria prima della lezione.\n\nAddio buchi e sovrapposizioni.\n\n👉 Prova FitClick per 14 giorni: link in bio.\n\n#personaltrainer #agenda #fitclick #gestionalepalestra #promemoria",
+      "file": "reel/008-dimenticato/video.mp4",
+      "copertina": "reel/008-dimenticato/copertina.jpg",
+      "cartellaReel": "reel/008-dimenticato",
+      "versione": 1,
+      "richieste": [],
+      "creato": "2026-12-30T11:09:01.014Z",
+      "aggiornato": "2026-12-30T11:09:01.014Z"
+    },
+    {
+      "id": "S20270102-04k7",
+      "tipo": "storia",
+      "quando": "2027-01-02T11:00:00.000Z",
+      "etichetta": "sab 02/01 ore 12:00",
+      "stato": "in_attesa",
+      "tema": "sondaggio",
+      "layout": "sondaggio",
+      "spec": {
+        "layout": "sondaggio",
+        "sfondo": "alone-basso",
+        "animazione": "parola",
+        "parolaChiave": "",
+        "confronto": null,
+        "kicker": "Tu come fai?",
+        "titolo": [
+          "LE PRENOTAZIONI",
+          "DOVE TI",
+          "ARRIVANO?"
+        ],
+        "paroleVerdi": [
+          "PRENOTAZIONI"
+        ],
+        "testo": [],
+        "righe": [],
+        "nota": "Scrivimi solo il numero",
+        "cta": "RISPONDIMI IN DM",
+        "opzioni": [
+          "Messaggi su WhatsApp",
+          "Telefonate e vocali",
+          "Di persona in palestra"
+        ]
+      },
+      "didascalia": "",
+      "file": "coda/S20270102-04k7/storia.mp4",
+      "formato": "sondaggio",
+      "versione": 1,
+      "richieste": [],
+      "creato": "2026-12-30T11:09:36.315Z",
+      "aggiornato": "2026-12-30T11:09:36.315Z"
     }
   ],
   "risposteLette": [
@@ -1312,7 +1377,7 @@
   ],
   "contatori": {
     "post": 3,
-    "storia": 20,
-    "reel": 7
+    "storia": 21,
+    "reel": 8
   }
 }

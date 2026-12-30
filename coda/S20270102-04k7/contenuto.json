@@ -1,0 +1,28 @@
+{
+  "spec": {
+    "layout": "sondaggio",
+    "sfondo": "alone-basso",
+    "animazione": "parola",
+    "parolaChiave": "",
+    "confronto": null,
+    "kicker": "Tu come fai?",
+    "titolo": [
+      "LE PRENOTAZIONI",
+      "DOVE TI",
+      "ARRIVANO?"
+    ],
+    "paroleVerdi": [
+      "PRENOTAZIONI"
+    ],
+    "testo": [],
+    "righe": [],
+    "nota": "Scrivimi solo il numero",
+    "cta": "RISPONDIMI IN DM",
+    "opzioni": [
+      "Messaggi su WhatsApp",
+      "Telefonate e vocali",
+      "Di persona in palestra"
+    ]
+  },
+  "didascalia": ""
+}

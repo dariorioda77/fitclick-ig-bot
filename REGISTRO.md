@@ -100,3 +100,6 @@
 | 29/12/2026, 12:06:35 | PUBBLICATO storia S20261229-pdmt (mar 29/12 ore 12:00) – media 18168930715566584 – https://www.instagram.com/stories/fitclick_ita/4062790304652851595 |
 | 29/12/2026, 12:07:20 | Creato storia S20270101-umpg per ven 01/01 ore 12:00 (formato chat, tema soluzione, layout chat, sfondo griglia, animazione tendina, versione 1): "LA SCHEDA È NEL PORTALE" – mandato da approvare |
 | 29/12/2026, 23:06:54 | Approvato S20270101-umpg (ven 01/01 ore 12:00) dal CRM |
+| 30/12/2026, 12:09:00 | PUBBLICATO storia S20261230-mwdh (mer 30/12 ore 12:00) – media 18004134426111269 – https://www.instagram.com/stories/fitclick_ita/4063516274535726230 |
+| 30/12/2026, 12:09:01 | Preparato reel R20270102-tkm0 per sab 02/01 ore 12:00: "Ti sei mai dimenticato un appuntamento?" (reel/008-dimenticato, versione 1) – mandato da approvare |
+| 30/12/2026, 12:09:36 | Creato storia S20270102-04k7 per sab 02/01 ore 12:00 (formato sondaggio, tema sondaggio, layout sondaggio, sfondo alone-basso, animazione parola, versione 1): "LE PRENOTAZIONI DOVE TI ARRIVANO?" – mandato da approvare |
