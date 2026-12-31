@@ -105,3 +105,6 @@
 | 30/12/2026, 12:09:36 | Creato storia S20270102-04k7 per sab 02/01 ore 12:00 (formato sondaggio, tema sondaggio, layout sondaggio, sfondo alone-basso, animazione parola, versione 1): "LE PRENOTAZIONI DOVE TI ARRIVANO?" – mandato da approvare |
 | 31/12/2026, 11:40:31 | Approvato R20270102-tkm0 (sab 02/01 ore 12:00) dal CRM |
 | 31/12/2026, 11:40:31 | Approvato S20270102-04k7 (sab 02/01 ore 12:00) dal CRM |
+| 31/12/2026, 12:11:13 | PUBBLICATO reel R20261231-6fsq (gio 31/12 ore 12:00) – media 18133527130842930 – https://www.instagram.com/reel/DhnFqp0tDnX/ |
+| 31/12/2026, 12:11:51 | PUBBLICATO storia S20261231-68uf (gio 31/12 ore 12:00) – media 18135249928913209 – https://www.instagram.com/stories/fitclick_ita/4064242440720582075 |
+| 31/12/2026, 12:12:39 | Creato storia S20270103-c9oz per dom 03/01 ore 12:00 (formato primadopo, tema soluzione, layout primadopo, sfondo griglia, animazione sale, versione 1): "SCHEDE SEMPRE NEL PORTALE" – mandato da approvare |

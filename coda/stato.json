@@ -1180,7 +1180,7 @@
       "tipo": "reel",
       "quando": "2026-12-31T11:00:00.000Z",
       "etichetta": "gio 31/12 ore 12:00",
-      "stato": "approvato",
+      "stato": "pubblicato",
       "tema": "Quante app usi per gestire l'attività?",
       "layout": "reel",
       "spec": {
@@ -1195,14 +1195,16 @@
       "versione": 1,
       "richieste": [],
       "creato": "2026-12-28T11:05:04.435Z",
-      "aggiornato": "2026-12-28T16:04:30.466Z"
+      "aggiornato": "2026-12-28T16:04:30.466Z",
+      "igMediaId": "18133527130842930",
+      "permalink": "https://www.instagram.com/reel/DhnFqp0tDnX/"
     },
     {
       "id": "S20261231-68uf",
       "tipo": "storia",
       "quando": "2026-12-31T11:00:00.000Z",
       "etichetta": "gio 31/12 ore 12:00",
-      "stato": "approvato",
+      "stato": "pubblicato",
       "tema": "reel",
       "layout": "reel",
       "spec": {
@@ -1229,7 +1231,9 @@
       "versione": 1,
       "richieste": [],
       "creato": "2026-12-28T11:05:47.841Z",
-      "aggiornato": "2026-12-28T16:04:30.480Z"
+      "aggiornato": "2026-12-28T16:04:30.480Z",
+      "igMediaId": "18135249928913209",
+      "permalink": "https://www.instagram.com/stories/fitclick_ita/4064242440720582075"
     },
     {
       "id": "S20270101-umpg",
@@ -1342,6 +1346,60 @@
       "richieste": [],
       "creato": "2026-12-30T11:09:36.315Z",
       "aggiornato": "2026-12-31T10:40:31.323Z"
+    },
+    {
+      "id": "S20270103-c9oz",
+      "tipo": "storia",
+      "quando": "2027-01-03T11:00:00.000Z",
+      "etichetta": "dom 03/01 ore 12:00",
+      "stato": "in_attesa",
+      "tema": "soluzione",
+      "layout": "primadopo",
+      "spec": {
+        "layout": "primadopo",
+        "sfondo": "griglia",
+        "animazione": "sale",
+        "parolaChiave": "",
+        "confronto": {
+          "colonnaPrima": "Su WhatsApp",
+          "righe": [
+            {
+              "voce": "",
+              "prima": "Scheda in PDF in chat",
+              "conFitclick": "Crei la scheda da template"
+            },
+            {
+              "voce": "",
+              "prima": "Il cliente non la ritrova",
+              "conFitclick": "La condividi nel portale"
+            },
+            {
+              "voce": "",
+              "prima": "La rimandi ogni settimana",
+              "conFitclick": "Il cliente la apre da solo"
+            }
+          ]
+        },
+        "kicker": "Schede di allenamento",
+        "titolo": [
+          "SCHEDE SEMPRE",
+          "NEL PORTALE"
+        ],
+        "paroleVerdi": [
+          "PORTALE"
+        ],
+        "testo": [],
+        "righe": [],
+        "nota": "Niente più PDF persi in chat",
+        "cta": "SCRIVIMI PROVA IN DM"
+      },
+      "didascalia": "",
+      "file": "coda/S20270103-c9oz/storia.mp4",
+      "formato": "primadopo",
+      "versione": 1,
+      "richieste": [],
+      "creato": "2026-12-31T11:12:39.783Z",
+      "aggiornato": "2026-12-31T11:12:39.783Z"
     }
   ],
   "risposteLette": [
@@ -1379,7 +1437,7 @@
   ],
   "contatori": {
     "post": 3,
-    "storia": 21,
+    "storia": 22,
     "reel": 8
   }
 }

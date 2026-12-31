@@ -1,0 +1,41 @@
+{
+  "spec": {
+    "layout": "primadopo",
+    "sfondo": "griglia",
+    "animazione": "sale",
+    "parolaChiave": "",
+    "confronto": {
+      "colonnaPrima": "Su WhatsApp",
+      "righe": [
+        {
+          "voce": "",
+          "prima": "Scheda in PDF in chat",
+          "conFitclick": "Crei la scheda da template"
+        },
+        {
+          "voce": "",
+          "prima": "Il cliente non la ritrova",
+          "conFitclick": "La condividi nel portale"
+        },
+        {
+          "voce": "",
+          "prima": "La rimandi ogni settimana",
+          "conFitclick": "Il cliente la apre da solo"
+        }
+      ]
+    },
+    "kicker": "Schede di allenamento",
+    "titolo": [
+      "SCHEDE SEMPRE",
+      "NEL PORTALE"
+    ],
+    "paroleVerdi": [
+      "PORTALE"
+    ],
+    "testo": [],
+    "righe": [],
+    "nota": "Niente più PDF persi in chat",
+    "cta": "SCRIVIMI PROVA IN DM"
+  },
+  "didascalia": ""
+}
