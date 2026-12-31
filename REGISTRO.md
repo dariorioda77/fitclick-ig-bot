@@ -103,3 +103,5 @@
 | 30/12/2026, 12:09:00 | PUBBLICATO storia S20261230-mwdh (mer 30/12 ore 12:00) – media 18004134426111269 – https://www.instagram.com/stories/fitclick_ita/4063516274535726230 |
 | 30/12/2026, 12:09:01 | Preparato reel R20270102-tkm0 per sab 02/01 ore 12:00: "Ti sei mai dimenticato un appuntamento?" (reel/008-dimenticato, versione 1) – mandato da approvare |
 | 30/12/2026, 12:09:36 | Creato storia S20270102-04k7 per sab 02/01 ore 12:00 (formato sondaggio, tema sondaggio, layout sondaggio, sfondo alone-basso, animazione parola, versione 1): "LE PRENOTAZIONI DOVE TI ARRIVANO?" – mandato da approvare |
+| 31/12/2026, 11:40:31 | Approvato R20270102-tkm0 (sab 02/01 ore 12:00) dal CRM |
+| 31/12/2026, 11:40:31 | Approvato S20270102-04k7 (sab 02/01 ore 12:00) dal CRM |

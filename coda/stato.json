@@ -1285,7 +1285,7 @@
       "tipo": "reel",
       "quando": "2027-01-02T11:00:00.000Z",
       "etichetta": "sab 02/01 ore 12:00",
-      "stato": "in_attesa",
+      "stato": "approvato",
       "tema": "Ti sei mai dimenticato un appuntamento?",
       "layout": "reel",
       "spec": {
@@ -1300,14 +1300,14 @@
       "versione": 1,
       "richieste": [],
       "creato": "2026-12-30T11:09:01.014Z",
-      "aggiornato": "2026-12-30T11:09:01.014Z"
+      "aggiornato": "2026-12-31T10:40:31.309Z"
     },
     {
       "id": "S20270102-04k7",
       "tipo": "storia",
       "quando": "2027-01-02T11:00:00.000Z",
       "etichetta": "sab 02/01 ore 12:00",
-      "stato": "in_attesa",
+      "stato": "approvato",
       "tema": "sondaggio",
       "layout": "sondaggio",
       "spec": {
@@ -1341,7 +1341,7 @@
       "versione": 1,
       "richieste": [],
       "creato": "2026-12-30T11:09:36.315Z",
-      "aggiornato": "2026-12-30T11:09:36.315Z"
+      "aggiornato": "2026-12-31T10:40:31.323Z"
     }
   ],
   "risposteLette": [
@@ -1373,7 +1373,9 @@
     "crm:S20261230-mwdh:1:2026-12-27T14:32:55+01:00",
     "crm:R20261231-6fsq:1:2026-12-28T17:00:41+01:00",
     "crm:S20261231-68uf:1:2026-12-28T17:01:20+01:00",
-    "crm:S20270101-umpg:1:2026-12-29T22:54:08+01:00"
+    "crm:S20270101-umpg:1:2026-12-29T22:54:08+01:00",
+    "crm:R20270102-tkm0:1:2026-12-31T11:38:32+01:00",
+    "crm:S20270102-04k7:1:2026-12-31T11:38:31+01:00"
   ],
   "contatori": {
     "post": 3,
