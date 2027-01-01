@@ -110,3 +110,5 @@
 | 31/12/2026, 12:12:39 | Creato storia S20270103-c9oz per dom 03/01 ore 12:00 (formato primadopo, tema soluzione, layout primadopo, sfondo griglia, animazione sale, versione 1): "SCHEDE SEMPRE NEL PORTALE" – mandato da approvare |
 | 01/01/2027, 12:12:54 | PUBBLICATO storia S20270101-umpg (ven 01/01 ore 12:00) – media 18126519326050697 – https://www.instagram.com/stories/fitclick_ita/4064967747424433123 |
 | 01/01/2027, 12:13:27 | Creato storia S20270104-rf3f per lun 04/01 ore 12:00 (formato consiglio, tema consiglio, layout list, sfondo diagonale, animazione tendina, versione 1): "PAGAMENTI SENZA IMBARAZZI" – mandato da approvare |
+| 01/01/2027, 13:40:41 | Approvato S20270103-c9oz (dom 03/01 ore 12:00) dal CRM |
+| 01/01/2027, 13:40:41 | Approvato S20270104-rf3f (lun 04/01 ore 12:00) dal CRM |
