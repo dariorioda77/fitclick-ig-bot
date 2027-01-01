@@ -1240,7 +1240,7 @@
       "tipo": "storia",
       "quando": "2027-01-01T11:00:00.000Z",
       "etichetta": "ven 01/01 ore 12:00",
-      "stato": "approvato",
+      "stato": "pubblicato",
       "tema": "soluzione",
       "layout": "chat",
       "spec": {
@@ -1282,7 +1282,9 @@
       "versione": 1,
       "richieste": [],
       "creato": "2026-12-29T11:07:20.050Z",
-      "aggiornato": "2026-12-29T22:06:54.120Z"
+      "aggiornato": "2026-12-29T22:06:54.120Z",
+      "igMediaId": "18126519326050697",
+      "permalink": "https://www.instagram.com/stories/fitclick_ita/4064967747424433123"
     },
     {
       "id": "R20270102-tkm0",
@@ -1400,6 +1402,54 @@
       "richieste": [],
       "creato": "2026-12-31T11:12:39.783Z",
       "aggiornato": "2026-12-31T11:12:39.783Z"
+    },
+    {
+      "id": "S20270104-rf3f",
+      "tipo": "storia",
+      "quando": "2027-01-04T11:00:00.000Z",
+      "etichetta": "lun 04/01 ore 12:00",
+      "stato": "in_attesa",
+      "tema": "consiglio",
+      "layout": "list",
+      "spec": {
+        "layout": "list",
+        "sfondo": "diagonale",
+        "animazione": "tendina",
+        "parolaChiave": "",
+        "confronto": null,
+        "kicker": "Consiglio del lunedì",
+        "titolo": [
+          "PAGAMENTI",
+          "SENZA IMBARAZZI"
+        ],
+        "paroleVerdi": [
+          "PAGAMENTI"
+        ],
+        "testo": [],
+        "righe": [
+          {
+            "titolo": "PACCHETTI PREPAGATI",
+            "descrizione": "Si paga prima, non a fine mese"
+          },
+          {
+            "titolo": "UN SOLO REGISTRO",
+            "descrizione": "Crediti e rate in un unico posto"
+          },
+          {
+            "titolo": "SALDO SEMPRE VISIBILE",
+            "descrizione": "Il cliente sa quante lezioni ha"
+          }
+        ],
+        "nota": "FitClick scala i crediti da solo",
+        "cta": "PROVA 14 GIORNI"
+      },
+      "didascalia": "",
+      "file": "coda/S20270104-rf3f/storia.mp4",
+      "formato": "consiglio",
+      "versione": 1,
+      "richieste": [],
+      "creato": "2027-01-01T11:13:27.973Z",
+      "aggiornato": "2027-01-01T11:13:27.973Z"
     }
   ],
   "risposteLette": [
@@ -1437,7 +1487,7 @@
   ],
   "contatori": {
     "post": 3,
-    "storia": 22,
+    "storia": 23,
     "reel": 8
   }
 }

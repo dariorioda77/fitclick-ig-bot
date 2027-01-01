@@ -1,0 +1,35 @@
+{
+  "spec": {
+    "layout": "list",
+    "sfondo": "diagonale",
+    "animazione": "tendina",
+    "parolaChiave": "",
+    "confronto": null,
+    "kicker": "Consiglio del lunedì",
+    "titolo": [
+      "PAGAMENTI",
+      "SENZA IMBARAZZI"
+    ],
+    "paroleVerdi": [
+      "PAGAMENTI"
+    ],
+    "testo": [],
+    "righe": [
+      {
+        "titolo": "PACCHETTI PREPAGATI",
+        "descrizione": "Si paga prima, non a fine mese"
+      },
+      {
+        "titolo": "UN SOLO REGISTRO",
+        "descrizione": "Crediti e rate in un unico posto"
+      },
+      {
+        "titolo": "SALDO SEMPRE VISIBILE",
+        "descrizione": "Il cliente sa quante lezioni ha"
+      }
+    ],
+    "nota": "FitClick scala i crediti da solo",
+    "cta": "PROVA 14 GIORNI"
+  },
+  "didascalia": ""
+}

@@ -108,3 +108,5 @@
 | 31/12/2026, 12:11:13 | PUBBLICATO reel R20261231-6fsq (gio 31/12 ore 12:00) – media 18133527130842930 – https://www.instagram.com/reel/DhnFqp0tDnX/ |
 | 31/12/2026, 12:11:51 | PUBBLICATO storia S20261231-68uf (gio 31/12 ore 12:00) – media 18135249928913209 – https://www.instagram.com/stories/fitclick_ita/4064242440720582075 |
 | 31/12/2026, 12:12:39 | Creato storia S20270103-c9oz per dom 03/01 ore 12:00 (formato primadopo, tema soluzione, layout primadopo, sfondo griglia, animazione sale, versione 1): "SCHEDE SEMPRE NEL PORTALE" – mandato da approvare |
+| 01/01/2027, 12:12:54 | PUBBLICATO storia S20270101-umpg (ven 01/01 ore 12:00) – media 18126519326050697 – https://www.instagram.com/stories/fitclick_ita/4064967747424433123 |
+| 01/01/2027, 12:13:27 | Creato storia S20270104-rf3f per lun 04/01 ore 12:00 (formato consiglio, tema consiglio, layout list, sfondo diagonale, animazione tendina, versione 1): "PAGAMENTI SENZA IMBARAZZI" – mandato da approvare |
