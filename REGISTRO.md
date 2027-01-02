@@ -116,3 +116,5 @@
 | 02/01/2027, 12:15:10 | PUBBLICATO storia S20270102-04k7 (sab 02/01 ore 12:00) – media 18154780126571654 – https://www.instagram.com/stories/fitclick_ita/4065693715337082742 |
 | 02/01/2027, 12:15:30 | Creato post P20270105-jyk8 per mar 05/01 ore 12:00 (tema funzione, layout hero, sfondo cornice, versione 1): "SCHEDE SEMPRE A PORTATA DEL CLIENTE" – mandato da approvare |
 | 02/01/2027, 12:16:00 | Creato storia S20270105-dypx per mar 05/01 ore 12:00 (formato ritrovi, tema problema, layout domanda, sfondo cornice, animazione zoom, versione 1): "MI RIMANDI LA SCHEDA?" – mandato da approvare |
+| 02/01/2027, 15:14:16 | Approvato P20270105-jyk8 (mar 05/01 ore 12:00) dal CRM |
+| 02/01/2027, 15:14:16 | Approvato S20270105-dypx (mar 05/01 ore 12:00) dal CRM |
