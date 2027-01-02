@@ -1,0 +1,34 @@
+{
+  "spec": {
+    "layout": "hero",
+    "sfondo": "cornice",
+    "parolaChiave": "",
+    "kicker": "Schede di allenamento",
+    "titolo": [
+      "SCHEDE SEMPRE",
+      "A PORTATA",
+      "DEL CLIENTE"
+    ],
+    "paroleVerdi": [
+      "SEMPRE"
+    ],
+    "sottotitolo": "Crea, personalizza e condividi le schede nel portale.",
+    "voci": [
+      {
+        "titolo": "DA TEMPLATE",
+        "descrizione": "Riutilizzi le schede che funzionano"
+      },
+      {
+        "titolo": "PRECOMPILATE",
+        "descrizione": "Scegli, personalizzi e invii"
+      },
+      {
+        "titolo": "NEL PORTALE",
+        "descrizione": "Il cliente la ritrova quando serve"
+      }
+    ],
+    "confronto": null,
+    "cta": "PROVA 14 GIORNI"
+  },
+  "didascalia": "Basta schede in PDF perse tra i messaggi della chat. Con FitClick crei la scheda al momento o parti da un template riutilizzabile. Puoi anche scegliere una scheda precompilata, adattarla al cliente e inviarla. Il cliente la trova nel suo portale, insieme allo storico e ai documenti. Prova 14 giorni dal link in bio.\n\n#personaltrainer #gestionalept #schedeallenamento #allenamento"
+}

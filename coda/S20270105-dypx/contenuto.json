@@ -1,0 +1,26 @@
+{
+  "spec": {
+    "layout": "domanda",
+    "sfondo": "cornice",
+    "animazione": "zoom",
+    "parolaChiave": "",
+    "confronto": null,
+    "kicker": "Ti ritrovi?",
+    "titolo": [
+      "MI RIMANDI",
+      "LA SCHEDA?"
+    ],
+    "paroleVerdi": [
+      "SCHEDA"
+    ],
+    "testo": [
+      "Il PDF è sepolto in chat.",
+      "Lui è già in sala e aspetta.",
+      "Tu la cerchi tra i messaggi."
+    ],
+    "righe": [],
+    "nota": "Con FitClick la trova nel portale.",
+    "cta": "PROVA 14 GIORNI"
+  },
+  "didascalia": ""
+}

@@ -112,3 +112,7 @@
 | 01/01/2027, 12:13:27 | Creato storia S20270104-rf3f per lun 04/01 ore 12:00 (formato consiglio, tema consiglio, layout list, sfondo diagonale, animazione tendina, versione 1): "PAGAMENTI SENZA IMBARAZZI" – mandato da approvare |
 | 01/01/2027, 13:40:41 | Approvato S20270103-c9oz (dom 03/01 ore 12:00) dal CRM |
 | 01/01/2027, 13:40:41 | Approvato S20270104-rf3f (lun 04/01 ore 12:00) dal CRM |
+| 02/01/2027, 12:14:39 | PUBBLICATO reel R20270102-tkm0 (sab 02/01 ore 12:00) – media 18006237354100371 – https://www.instagram.com/reel/DhsPp-PtFTj/ |
+| 02/01/2027, 12:15:10 | PUBBLICATO storia S20270102-04k7 (sab 02/01 ore 12:00) – media 18154780126571654 – https://www.instagram.com/stories/fitclick_ita/4065693715337082742 |
+| 02/01/2027, 12:15:30 | Creato post P20270105-jyk8 per mar 05/01 ore 12:00 (tema funzione, layout hero, sfondo cornice, versione 1): "SCHEDE SEMPRE A PORTATA DEL CLIENTE" – mandato da approvare |
+| 02/01/2027, 12:16:00 | Creato storia S20270105-dypx per mar 05/01 ore 12:00 (formato ritrovi, tema problema, layout domanda, sfondo cornice, animazione zoom, versione 1): "MI RIMANDI LA SCHEDA?" – mandato da approvare |

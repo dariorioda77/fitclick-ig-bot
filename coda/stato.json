@@ -1291,7 +1291,7 @@
       "tipo": "reel",
       "quando": "2027-01-02T11:00:00.000Z",
       "etichetta": "sab 02/01 ore 12:00",
-      "stato": "approvato",
+      "stato": "pubblicato",
       "tema": "Ti sei mai dimenticato un appuntamento?",
       "layout": "reel",
       "spec": {
@@ -1306,14 +1306,16 @@
       "versione": 1,
       "richieste": [],
       "creato": "2026-12-30T11:09:01.014Z",
-      "aggiornato": "2026-12-31T10:40:31.309Z"
+      "aggiornato": "2026-12-31T10:40:31.309Z",
+      "igMediaId": "18006237354100371",
+      "permalink": "https://www.instagram.com/reel/DhsPp-PtFTj/"
     },
     {
       "id": "S20270102-04k7",
       "tipo": "storia",
       "quando": "2027-01-02T11:00:00.000Z",
       "etichetta": "sab 02/01 ore 12:00",
-      "stato": "approvato",
+      "stato": "pubblicato",
       "tema": "sondaggio",
       "layout": "sondaggio",
       "spec": {
@@ -1347,7 +1349,9 @@
       "versione": 1,
       "richieste": [],
       "creato": "2026-12-30T11:09:36.315Z",
-      "aggiornato": "2026-12-31T10:40:31.323Z"
+      "aggiornato": "2026-12-31T10:40:31.323Z",
+      "igMediaId": "18154780126571654",
+      "permalink": "https://www.instagram.com/stories/fitclick_ita/4065693715337082742"
     },
     {
       "id": "S20270103-c9oz",
@@ -1450,6 +1454,91 @@
       "richieste": [],
       "creato": "2027-01-01T11:13:27.973Z",
       "aggiornato": "2027-01-01T12:40:41.373Z"
+    },
+    {
+      "id": "P20270105-jyk8",
+      "tipo": "post",
+      "quando": "2027-01-05T11:00:00.000Z",
+      "etichetta": "mar 05/01 ore 12:00",
+      "stato": "in_attesa",
+      "tema": "funzione",
+      "layout": "hero",
+      "spec": {
+        "layout": "hero",
+        "sfondo": "cornice",
+        "parolaChiave": "",
+        "kicker": "Schede di allenamento",
+        "titolo": [
+          "SCHEDE SEMPRE",
+          "A PORTATA",
+          "DEL CLIENTE"
+        ],
+        "paroleVerdi": [
+          "SEMPRE"
+        ],
+        "sottotitolo": "Crea, personalizza e condividi le schede nel portale.",
+        "voci": [
+          {
+            "titolo": "DA TEMPLATE",
+            "descrizione": "Riutilizzi le schede che funzionano"
+          },
+          {
+            "titolo": "PRECOMPILATE",
+            "descrizione": "Scegli, personalizzi e invii"
+          },
+          {
+            "titolo": "NEL PORTALE",
+            "descrizione": "Il cliente la ritrova quando serve"
+          }
+        ],
+        "confronto": null,
+        "cta": "PROVA 14 GIORNI"
+      },
+      "didascalia": "Basta schede in PDF perse tra i messaggi della chat. Con FitClick crei la scheda al momento o parti da un template riutilizzabile. Puoi anche scegliere una scheda precompilata, adattarla al cliente e inviarla. Il cliente la trova nel suo portale, insieme allo storico e ai documenti. Prova 14 giorni dal link in bio.\n\n#personaltrainer #gestionalept #schedeallenamento #allenamento",
+      "file": "coda/P20270105-jyk8/post.jpg",
+      "versione": 1,
+      "richieste": [],
+      "creato": "2027-01-02T11:15:30.011Z",
+      "aggiornato": "2027-01-02T11:15:30.011Z"
+    },
+    {
+      "id": "S20270105-dypx",
+      "tipo": "storia",
+      "quando": "2027-01-05T11:00:00.000Z",
+      "etichetta": "mar 05/01 ore 12:00",
+      "stato": "in_attesa",
+      "tema": "problema",
+      "layout": "domanda",
+      "spec": {
+        "layout": "domanda",
+        "sfondo": "cornice",
+        "animazione": "zoom",
+        "parolaChiave": "",
+        "confronto": null,
+        "kicker": "Ti ritrovi?",
+        "titolo": [
+          "MI RIMANDI",
+          "LA SCHEDA?"
+        ],
+        "paroleVerdi": [
+          "SCHEDA"
+        ],
+        "testo": [
+          "Il PDF è sepolto in chat.",
+          "Lui è già in sala e aspetta.",
+          "Tu la cerchi tra i messaggi."
+        ],
+        "righe": [],
+        "nota": "Con FitClick la trova nel portale.",
+        "cta": "PROVA 14 GIORNI"
+      },
+      "didascalia": "",
+      "file": "coda/S20270105-dypx/storia.mp4",
+      "formato": "ritrovi",
+      "versione": 1,
+      "richieste": [],
+      "creato": "2027-01-02T11:16:00.080Z",
+      "aggiornato": "2027-01-02T11:16:00.080Z"
     }
   ],
   "risposteLette": [
@@ -1488,8 +1577,8 @@
     "crm:S20270104-rf3f:1:2027-01-01T13:18:43+01:00"
   ],
   "contatori": {
-    "post": 3,
-    "storia": 23,
+    "post": 4,
+    "storia": 24,
     "reel": 8
   }
 }
